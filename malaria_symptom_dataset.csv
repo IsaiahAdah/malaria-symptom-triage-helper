@@ -1,0 +1,3001 @@
+Age,AgeGroup,Gender,PregnancyStatus,State,Fever,FeverDurationDays,Chills,Headache,Vomiting,Fatigue,JointPain,Sweating,MalariaPositive
+36,18-45,Male,No,Cross River,Yes,0,Yes,No,No,No,Yes,No,1
+18,18-45,Male,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+65,65+,Male,No,Kaduna,Yes,0,Yes,Yes,Yes,No,No,No,1
+16,5-17,Male,No,Plateau,Yes,1,Yes,No,Yes,No,Yes,Yes,1
+8,5-17,Female,No,Plateau,No,2,No,No,No,Yes,Yes,No,0
+6,5-17,Female,No,Niger,Yes,1,Yes,No,Yes,No,No,Yes,1
+51,46-64,Male,No,Oyo,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+44,18-45,Male,No,Rivers,Yes,3,No,Yes,No,Yes,No,Yes,1
+27,18-45,Female,No,Cross River,Yes,1,No,Yes,Yes,Yes,Yes,No,1
+36,18-45,Female,No,Kaduna,No,0,No,No,No,Yes,No,No,0
+32,18-45,Female,No,Kano North,Yes,0,Yes,No,Yes,Yes,No,Yes,1
+25,18-45,Male,No,Benue,Yes,2,Yes,Yes,Yes,No,Yes,Yes,1
+33,18-45,Female,Yes,Benue,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+11,5-17,Female,No,Plateau,No,0,No,Yes,No,Yes,No,No,0
+13,5-17,Female,No,Oyo,Yes,2,No,Yes,No,Yes,Yes,No,1
+31,18-45,Male,No,Rivers,Yes,5,No,No,No,Yes,Yes,No,1
+32,18-45,Female,No,Lagos,Yes,2,Yes,No,Yes,Yes,No,No,1
+35,18-45,Female,No,Delta,Yes,0,No,Yes,No,Yes,No,Yes,1
+21,18-45,Male,No,Rivers,Yes,3,Yes,No,No,Yes,No,No,1
+23,18-45,Male,No,Rivers,No,0,No,Yes,No,No,No,No,0
+9,5-17,Female,No,Lagos,Yes,4,Yes,No,No,Yes,Yes,Yes,1
+14,5-17,Female,No,Jos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+9,5-17,Female,No,Jos,No,1,No,Yes,No,No,No,No,0
+56,46-64,Female,No,Rivers,Yes,3,No,Yes,Yes,No,Yes,Yes,1
+13,5-17,Male,No,Lagos,Yes,0,Yes,No,No,Yes,No,Yes,1
+9,5-17,Male,No,Kano North,Yes,0,Yes,No,Yes,Yes,No,No,1
+17,5-17,Female,No,Cross River,No,0,Yes,No,No,No,No,No,0
+33,18-45,Female,No,Plateau,Yes,4,No,Yes,No,No,Yes,Yes,1
+17,5-17,Female,No,Kano,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+35,18-45,Male,No,Niger,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+43,18-45,Male,No,Niger,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+19,18-45,Male,No,Kaduna,Yes,2,Yes,Yes,Yes,No,No,No,1
+14,5-17,Male,No,Rivers,No,0,Yes,Yes,No,No,Yes,Yes,0
+18,18-45,Female,Yes,Jos,Yes,10,Yes,Yes,No,No,No,No,1
+14,5-17,Female,No,Enugu,Yes,5,Yes,Yes,Yes,Yes,Yes,Yes,1
+32,18-45,Male,No,Plateau,No,0,No,No,No,No,Yes,No,0
+30,18-45,Male,No,Rivers,No,0,No,No,No,No,No,No,0
+85,65+,Female,No,Kaduna,Yes,1,Yes,Yes,No,No,No,Yes,1
+48,46-64,Male,No,Jos,No,1,No,No,No,No,No,No,0
+55,46-64,Male,No,FCT,No,0,No,No,No,No,No,No,0
+26,18-45,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+6,5-17,Female,No,Oyo,Yes,3,Yes,No,No,Yes,No,Yes,1
+40,18-45,Male,No,Enugu,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+66,65+,Male,No,Oyo,No,2,Yes,No,No,No,No,No,0
+3,Under 5,Female,No,FCT,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+24,18-45,Female,No,Rivers,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+27,18-45,Male,No,Oyo,Yes,2,Yes,No,No,Yes,Yes,No,1
+14,5-17,Male,No,Benue,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+26,18-45,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+13,5-17,Female,No,Niger,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+19,18-45,Female,No,FCT,Yes,10,Yes,Yes,Yes,Yes,Yes,Yes,1
+16,5-17,Male,No,Niger,Yes,1,Yes,No,Yes,Yes,No,No,1
+16,5-17,Male,No,Kano North,No,0,No,No,No,Yes,No,No,0
+5,5-17,Female,No,Kano North,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+50,46-64,Male,No,Niger,Yes,2,Yes,Yes,Yes,No,No,No,1
+33,18-45,Female,No,Kano,Yes,2,No,Yes,No,Yes,Yes,Yes,1
+37,18-45,Female,No,Oyo,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+32,18-45,Female,Yes,Benue,Yes,0,No,Yes,Yes,Yes,No,No,1
+49,46-64,Female,No,Niger,Yes,0,Yes,Yes,No,No,No,Yes,1
+59,46-64,Male,No,Kaduna,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+29,18-45,Male,No,Oyo,No,0,No,No,No,Yes,No,No,0
+77,65+,Female,No,Oyo,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+15,5-17,Male,No,Niger,Yes,0,Yes,Yes,No,No,Yes,No,1
+12,5-17,Female,No,FCT,No,0,No,No,No,Yes,No,No,0
+9,5-17,Male,No,Kano,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+28,18-45,Male,No,Kano,Yes,1,Yes,No,Yes,Yes,No,Yes,1
+32,18-45,Male,No,Lagos,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+7,5-17,Female,No,Kano,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+17,5-17,Male,No,Benue,Yes,0,Yes,No,No,Yes,No,Yes,1
+39,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,No,No,Yes,1
+14,5-17,Female,No,Kaduna,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+25,18-45,Female,No,Lagos,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+8,5-17,Male,No,Delta,No,0,No,No,No,No,No,No,0
+71,65+,Male,No,Oyo,No,0,No,No,Yes,Yes,No,Yes,0
+7,5-17,Female,No,FCT,Yes,3,Yes,Yes,No,No,No,No,1
+39,18-45,Female,No,FCT,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+42,18-45,Female,No,Delta,Yes,1,Yes,No,Yes,No,Yes,Yes,1
+52,46-64,Male,No,Kano,Yes,2,No,Yes,No,Yes,No,No,1
+45,46-64,Male,No,Enugu,Yes,6,No,No,No,No,No,Yes,1
+7,5-17,Female,No,Rivers,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+46,46-64,Female,No,Lagos,Yes,5,Yes,No,No,No,No,No,1
+57,46-64,Male,No,Plateau,No,2,No,No,No,No,No,No,0
+20,18-45,Female,No,Cross River,Yes,0,No,Yes,No,No,Yes,No,0
+49,46-64,Male,No,Kano North,No,0,No,Yes,No,No,No,No,0
+15,5-17,Male,No,Oyo,Yes,1,Yes,No,No,No,No,Yes,1
+63,46-64,Female,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+16,5-17,Male,No,Lagos,No,1,No,No,No,No,No,No,0
+25,18-45,Female,Yes,Plateau,Yes,4,Yes,Yes,No,No,Yes,No,1
+5,5-17,Male,No,Benue,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+30,18-45,Male,No,Rivers,No,0,No,Yes,No,Yes,No,No,0
+13,5-17,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+56,46-64,Male,No,Kano North,No,1,No,No,No,Yes,No,No,0
+14,5-17,Female,No,Lagos,No,1,No,No,No,No,Yes,No,0
+54,46-64,Male,No,Oyo,Yes,1,No,Yes,No,Yes,No,Yes,1
+36,18-45,Male,No,FCT,No,3,Yes,No,No,No,No,No,0
+4,Under 5,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+33,18-45,Female,No,Enugu,Yes,0,Yes,No,No,No,Yes,Yes,1
+33,18-45,Female,No,Plateau,Yes,2,Yes,No,Yes,Yes,Yes,Yes,1
+18,18-45,Female,No,Niger,No,1,Yes,No,No,No,No,No,0
+85,65+,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+30,18-45,Female,No,Oyo,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+41,18-45,Female,No,FCT,No,1,No,No,No,No,Yes,No,0
+73,65+,Female,No,Jos,No,0,No,No,No,No,No,Yes,0
+8,5-17,Male,No,Rivers,Yes,1,Yes,Yes,Yes,No,Yes,No,1
+54,46-64,Female,No,Plateau,No,0,No,No,No,Yes,No,No,0
+60,46-64,Male,No,Rivers,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+72,65+,Female,No,Enugu,Yes,0,Yes,Yes,No,Yes,No,No,1
+31,18-45,Female,No,Cross River,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+16,5-17,Male,No,Kano,Yes,2,No,Yes,No,Yes,No,Yes,1
+66,65+,Female,No,Plateau,No,0,No,Yes,No,Yes,No,Yes,0
+8,5-17,Male,No,Cross River,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+27,18-45,Male,No,Lagos,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+39,18-45,Female,No,Delta,Yes,2,No,Yes,Yes,Yes,No,No,1
+19,18-45,Female,No,Rivers,No,1,No,No,No,Yes,No,No,0
+20,18-45,Male,No,Kaduna,Yes,3,No,Yes,No,No,Yes,No,1
+6,5-17,Male,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+29,18-45,Female,No,Niger,Yes,4,Yes,Yes,Yes,Yes,Yes,Yes,1
+50,46-64,Female,No,Enugu,Yes,3,No,Yes,Yes,Yes,No,No,1
+28,18-45,Male,No,Jos,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+47,46-64,Male,No,Jos,No,0,No,No,No,No,No,No,0
+35,18-45,Male,No,Delta,Yes,0,Yes,No,No,No,No,Yes,1
+8,5-17,Male,No,Oyo,No,0,No,No,No,No,No,No,0
+13,5-17,Female,No,Cross River,Yes,3,No,Yes,Yes,Yes,No,No,1
+31,18-45,Male,No,Niger,Yes,11,Yes,Yes,No,Yes,No,No,1
+17,5-17,Male,No,Jos,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+26,18-45,Male,No,Cross River,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+15,5-17,Female,No,Jos,No,1,No,No,No,No,Yes,No,0
+34,18-45,Male,No,Plateau,No,0,No,No,No,No,Yes,No,0
+33,18-45,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+44,18-45,Female,No,Rivers,Yes,2,Yes,Yes,No,Yes,No,No,1
+85,65+,Male,No,Enugu,Yes,0,Yes,Yes,No,Yes,No,No,1
+30,18-45,Female,No,Kano,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+37,18-45,Female,No,Kano North,No,0,No,Yes,Yes,No,No,No,0
+31,18-45,Female,No,Jos,No,0,No,Yes,Yes,No,No,No,0
+67,65+,Female,No,Kano,Yes,0,Yes,Yes,No,No,No,Yes,1
+61,46-64,Female,No,Kano North,Yes,1,No,Yes,Yes,Yes,No,Yes,1
+38,18-45,Male,No,Cross River,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+26,18-45,Female,No,Kaduna,Yes,2,No,Yes,No,Yes,No,Yes,1
+14,5-17,Female,No,Plateau,Yes,0,No,Yes,No,No,Yes,Yes,0
+21,18-45,Male,No,Benue,No,0,No,No,Yes,Yes,No,No,0
+27,18-45,Female,No,Oyo,Yes,11,No,No,No,Yes,Yes,Yes,1
+23,18-45,Male,No,Benue,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+26,18-45,Male,No,Kaduna,Yes,9,Yes,Yes,No,No,No,Yes,1
+22,18-45,Male,No,Benue,Yes,1,Yes,No,Yes,Yes,Yes,No,1
+47,46-64,Male,No,Enugu,Yes,6,Yes,No,No,No,No,No,1
+36,18-45,Male,No,Niger,No,0,No,Yes,No,No,No,No,0
+42,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+25,18-45,Male,No,Rivers,No,0,No,No,No,No,No,No,0
+10,5-17,Female,No,Kaduna,Yes,3,Yes,No,Yes,No,Yes,Yes,1
+13,5-17,Male,No,Oyo,Yes,1,Yes,No,No,Yes,Yes,No,1
+16,5-17,Male,No,Enugu,Yes,2,Yes,Yes,No,Yes,No,No,1
+45,46-64,Male,No,Kano North,Yes,2,Yes,No,Yes,No,No,Yes,1
+16,5-17,Male,No,Kaduna,Yes,4,No,No,Yes,Yes,No,Yes,1
+11,5-17,Female,No,FCT,No,3,No,No,No,Yes,No,No,0
+42,18-45,Male,No,Cross River,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+64,46-64,Male,No,Lagos,No,1,Yes,Yes,No,Yes,No,No,0
+25,18-45,Female,No,Plateau,Yes,0,No,No,No,Yes,No,Yes,0
+23,18-45,Female,No,Niger,Yes,0,No,Yes,Yes,No,No,Yes,1
+48,46-64,Female,No,Kano North,No,3,No,No,No,No,No,No,0
+55,46-64,Female,No,Cross River,Yes,0,No,Yes,No,Yes,No,No,1
+19,18-45,Female,No,Lagos,Yes,0,No,No,No,Yes,Yes,No,0
+27,18-45,Female,No,Rivers,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+21,18-45,Female,No,Jos,No,4,No,Yes,Yes,No,No,No,0
+26,18-45,Male,No,FCT,Yes,3,No,Yes,No,Yes,No,Yes,1
+37,18-45,Female,No,Lagos,Yes,2,No,Yes,No,No,Yes,No,1
+19,18-45,Male,No,Plateau,No,0,No,No,No,Yes,No,No,0
+32,18-45,Female,No,Kaduna,No,3,No,Yes,No,Yes,Yes,No,0
+8,5-17,Female,No,Jos,Yes,6,Yes,No,No,No,No,Yes,1
+16,5-17,Female,No,Cross River,Yes,0,Yes,Yes,No,No,Yes,No,1
+5,5-17,Female,No,FCT,No,0,Yes,No,No,No,Yes,No,0
+11,5-17,Male,No,Enugu,Yes,1,No,Yes,No,Yes,No,Yes,1
+30,18-45,Male,No,Rivers,Yes,5,Yes,No,Yes,Yes,Yes,Yes,1
+8,5-17,Male,No,Kano North,No,0,Yes,No,Yes,No,Yes,No,0
+36,18-45,Female,No,FCT,No,0,No,No,No,Yes,Yes,No,0
+16,5-17,Female,No,Rivers,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+28,18-45,Female,No,Kano North,No,0,Yes,No,No,Yes,Yes,No,0
+36,18-45,Male,No,Benue,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+60,46-64,Male,No,Rivers,Yes,1,Yes,Yes,No,No,No,No,1
+73,65+,Female,No,Delta,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+24,18-45,Male,No,Kaduna,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+61,46-64,Male,No,Delta,No,0,Yes,No,No,No,No,No,0
+24,18-45,Male,No,Kano North,Yes,1,Yes,No,No,Yes,No,Yes,1
+35,18-45,Female,No,Enugu,Yes,5,Yes,Yes,No,No,Yes,Yes,1
+28,18-45,Male,No,Niger,No,1,No,No,No,Yes,No,No,0
+32,18-45,Male,No,Cross River,No,0,No,Yes,Yes,No,No,No,0
+27,18-45,Male,No,Niger,Yes,2,No,Yes,No,No,Yes,Yes,1
+64,46-64,Male,No,Rivers,No,2,No,No,No,No,No,No,0
+65,65+,Male,No,Enugu,Yes,5,Yes,Yes,Yes,Yes,No,Yes,1
+14,5-17,Female,No,Cross River,Yes,4,Yes,Yes,Yes,Yes,No,Yes,1
+34,18-45,Female,Yes,Delta,No,0,No,No,No,No,Yes,No,0
+7,5-17,Female,No,Kaduna,No,0,Yes,No,No,Yes,No,No,0
+34,18-45,Male,No,Delta,Yes,4,Yes,No,No,Yes,No,No,1
+17,5-17,Male,No,Plateau,No,5,No,No,No,No,No,No,0
+15,5-17,Male,No,Cross River,Yes,4,Yes,No,Yes,Yes,No,Yes,1
+25,18-45,Male,No,Plateau,Yes,2,Yes,Yes,No,No,No,Yes,1
+71,65+,Female,No,Delta,Yes,2,Yes,Yes,No,Yes,No,No,1
+5,5-17,Male,No,Kaduna,Yes,1,No,Yes,Yes,Yes,Yes,Yes,1
+13,5-17,Male,No,Kano North,Yes,3,No,No,Yes,No,No,No,1
+36,18-45,Male,No,Benue,Yes,3,No,Yes,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Benue,No,1,No,No,No,Yes,No,No,0
+9,5-17,Male,No,Rivers,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+5,5-17,Female,No,Jos,No,0,No,No,No,Yes,No,Yes,0
+31,18-45,Female,No,Cross River,Yes,1,No,Yes,No,No,Yes,No,1
+45,46-64,Female,No,Kaduna,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+48,46-64,Male,No,Kano,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+54,46-64,Male,No,FCT,Yes,4,Yes,No,No,Yes,No,Yes,1
+85,65+,Male,No,Niger,Yes,0,Yes,No,No,No,No,No,0
+52,46-64,Male,No,Rivers,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Jos,No,1,No,Yes,No,No,No,No,0
+70,65+,Female,No,Benue,Yes,3,Yes,Yes,No,No,Yes,No,1
+7,5-17,Female,No,Delta,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+1,Under 5,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+68,65+,Male,No,Delta,Yes,3,No,Yes,Yes,Yes,Yes,No,1
+31,18-45,Female,No,Cross River,Yes,9,No,Yes,No,No,No,Yes,1
+13,5-17,Male,No,Jos,Yes,1,Yes,Yes,Yes,No,No,No,1
+30,18-45,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+69,65+,Male,No,Kano,Yes,6,Yes,Yes,No,No,Yes,Yes,1
+23,18-45,Male,No,Lagos,Yes,1,Yes,Yes,Yes,No,Yes,Yes,1
+24,18-45,Male,No,Benue,Yes,0,No,No,No,No,Yes,No,0
+33,18-45,Male,No,Lagos,Yes,0,Yes,No,Yes,No,No,No,1
+38,18-45,Male,No,Benue,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+68,65+,Female,No,Kaduna,Yes,6,Yes,Yes,Yes,Yes,No,No,1
+12,5-17,Male,No,Plateau,No,0,No,No,No,No,Yes,No,0
+5,5-17,Male,No,Rivers,No,0,No,No,No,No,No,No,0
+16,5-17,Female,Yes,FCT,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+6,5-17,Female,No,Rivers,Yes,1,No,No,No,Yes,No,Yes,0
+25,18-45,Male,No,Rivers,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+43,18-45,Female,No,Niger,Yes,0,Yes,No,No,Yes,No,Yes,1
+16,5-17,Female,No,Delta,Yes,1,No,Yes,Yes,Yes,No,No,1
+17,5-17,Female,No,Niger,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+28,18-45,Male,No,Oyo,Yes,0,No,Yes,No,Yes,Yes,No,1
+11,5-17,Female,No,Kano,Yes,1,Yes,No,No,No,No,Yes,1
+36,18-45,Female,No,Lagos,Yes,0,Yes,Yes,No,No,No,No,1
+27,18-45,Male,No,Oyo,Yes,3,Yes,Yes,Yes,No,Yes,No,1
+35,18-45,Male,No,Jos,No,0,No,Yes,No,No,No,No,0
+62,46-64,Male,No,FCT,No,0,No,No,No,No,No,No,0
+83,65+,Male,No,Rivers,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+12,5-17,Female,No,Benue,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+54,46-64,Female,No,Enugu,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+27,18-45,Male,No,Plateau,No,1,No,No,No,No,No,No,0
+23,18-45,Female,No,Oyo,Yes,0,Yes,No,Yes,Yes,No,No,1
+45,46-64,Male,No,Delta,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+33,18-45,Female,No,Kano North,No,0,Yes,No,No,No,No,No,0
+35,18-45,Female,No,Oyo,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+62,46-64,Female,No,Lagos,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+13,5-17,Male,No,Lagos,Yes,2,Yes,Yes,No,No,No,No,1
+43,18-45,Female,No,Enugu,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+21,18-45,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+46,46-64,Male,No,Jos,Yes,1,Yes,Yes,No,Yes,No,Yes,0
+44,18-45,Female,No,Kano,Yes,2,No,No,No,Yes,Yes,Yes,1
+5,5-17,Male,No,Jos,Yes,4,No,Yes,No,No,Yes,Yes,1
+26,18-45,Male,No,Jos,Yes,2,Yes,Yes,No,No,No,No,0
+69,65+,Male,No,Cross River,Yes,3,Yes,Yes,No,No,No,Yes,1
+49,46-64,Female,No,Kano,Yes,3,No,Yes,No,Yes,Yes,Yes,1
+17,5-17,Male,No,Rivers,Yes,3,Yes,No,No,No,No,No,1
+17,5-17,Female,No,Delta,Yes,0,No,Yes,No,No,Yes,No,0
+26,18-45,Male,No,Enugu,Yes,7,No,Yes,No,No,Yes,No,1
+11,5-17,Female,No,Plateau,No,1,No,No,No,Yes,No,No,0
+26,18-45,Male,No,Rivers,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+14,5-17,Female,No,Niger,No,0,No,No,No,No,Yes,No,0
+21,18-45,Male,No,Kano North,Yes,1,Yes,Yes,No,Yes,No,No,1
+7,5-17,Female,No,Niger,Yes,1,Yes,Yes,No,No,No,Yes,1
+12,5-17,Female,No,Niger,Yes,1,Yes,Yes,No,Yes,No,No,1
+31,18-45,Male,No,Jos,No,0,No,Yes,No,No,No,No,0
+70,65+,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+6,5-17,Male,No,Oyo,Yes,2,No,Yes,No,No,Yes,No,1
+41,18-45,Male,No,Plateau,Yes,1,Yes,Yes,No,No,No,No,0
+63,46-64,Female,No,Benue,Yes,1,Yes,Yes,No,No,No,No,1
+9,5-17,Male,No,Kano,No,2,No,No,Yes,Yes,No,Yes,0
+53,46-64,Female,No,FCT,Yes,6,Yes,Yes,No,Yes,No,No,1
+34,18-45,Female,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+24,18-45,Female,No,Lagos,Yes,4,Yes,No,No,Yes,No,No,1
+14,5-17,Male,No,Kaduna,Yes,0,Yes,Yes,No,No,Yes,No,1
+3,Under 5,Female,No,Rivers,Yes,7,No,Yes,No,Yes,Yes,No,1
+13,5-17,Male,No,Benue,Yes,6,Yes,Yes,No,Yes,No,No,1
+66,65+,Female,No,Niger,No,0,No,No,No,No,No,Yes,0
+22,18-45,Male,No,Kano,No,2,Yes,No,Yes,No,No,No,0
+21,18-45,Male,No,Kaduna,No,1,No,No,No,No,No,No,0
+19,18-45,Male,No,Kaduna,Yes,0,Yes,No,Yes,Yes,No,Yes,1
+13,5-17,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+13,5-17,Male,No,Enugu,Yes,1,Yes,No,No,No,No,No,1
+3,Under 5,Male,No,Niger,No,0,No,No,No,No,No,No,0
+21,18-45,Male,No,Kaduna,Yes,1,No,No,No,Yes,No,Yes,1
+50,46-64,Female,No,Niger,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+45,46-64,Male,No,Benue,Yes,3,Yes,No,No,Yes,No,Yes,1
+85,65+,Female,No,Jos,No,0,Yes,No,No,No,No,No,0
+13,5-17,Male,No,Kano North,No,2,No,No,Yes,No,No,No,0
+70,65+,Male,No,Lagos,Yes,4,Yes,Yes,Yes,Yes,No,No,1
+47,46-64,Male,No,Kaduna,Yes,4,No,No,No,No,Yes,Yes,1
+22,18-45,Female,No,Kano North,No,0,No,Yes,No,No,No,No,0
+30,18-45,Female,Yes,Cross River,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+19,18-45,Female,No,Delta,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+83,65+,Female,No,Kano North,No,0,Yes,No,No,Yes,No,No,0
+22,18-45,Male,No,Benue,Yes,0,No,Yes,No,Yes,Yes,No,1
+45,46-64,Male,No,Benue,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+39,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+4,Under 5,Female,No,Kano North,No,0,No,No,Yes,No,Yes,No,0
+30,18-45,Female,No,Kano,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+22,18-45,Female,Yes,Kano North,No,0,No,No,No,No,No,No,0
+43,18-45,Male,No,Kaduna,Yes,1,Yes,No,No,Yes,No,No,1
+29,18-45,Female,No,Kano,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+35,18-45,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+8,5-17,Female,No,Kano,No,1,No,Yes,No,No,Yes,No,0
+41,18-45,Female,No,Benue,Yes,1,No,No,No,No,No,Yes,0
+14,5-17,Female,No,FCT,Yes,5,Yes,Yes,No,No,Yes,Yes,1
+17,5-17,Female,No,Oyo,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+43,18-45,Female,No,Kano North,Yes,3,Yes,Yes,Yes,Yes,Yes,No,1
+21,18-45,Female,Yes,Kano,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+6,5-17,Female,No,Rivers,No,0,No,No,No,Yes,Yes,No,0
+18,18-45,Male,No,Niger,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+25,18-45,Female,No,Enugu,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+35,18-45,Male,No,Plateau,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+68,65+,Male,No,Kano North,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+28,18-45,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+60,46-64,Female,No,Jos,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+11,5-17,Male,No,Kaduna,No,2,No,Yes,No,No,No,No,0
+49,46-64,Female,No,Enugu,Yes,1,Yes,Yes,Yes,No,Yes,No,1
+47,46-64,Male,No,Cross River,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+5,5-17,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,No,No,1
+35,18-45,Male,No,Oyo,Yes,0,No,Yes,Yes,No,No,No,1
+11,5-17,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+15,5-17,Female,No,Lagos,Yes,0,Yes,Yes,No,No,Yes,No,1
+56,46-64,Female,No,Niger,No,0,No,No,No,No,Yes,Yes,0
+5,5-17,Female,No,Delta,Yes,3,Yes,Yes,No,No,No,No,1
+33,18-45,Female,No,FCT,No,0,Yes,No,Yes,No,No,No,0
+24,18-45,Male,No,Kaduna,Yes,0,Yes,No,Yes,Yes,No,Yes,0
+28,18-45,Male,No,Delta,Yes,11,Yes,Yes,No,Yes,Yes,No,1
+24,18-45,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+61,46-64,Female,No,Plateau,No,0,No,No,No,Yes,No,No,0
+14,5-17,Male,No,Delta,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+50,46-64,Male,No,Enugu,Yes,2,No,Yes,No,No,Yes,Yes,1
+45,46-64,Male,No,Kaduna,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+19,18-45,Female,No,Kaduna,Yes,1,No,Yes,No,No,Yes,Yes,1
+35,18-45,Female,No,Kano,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+22,18-45,Male,No,Cross River,Yes,2,Yes,No,No,Yes,No,Yes,1
+85,65+,Female,No,FCT,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+50,46-64,Male,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+22,18-45,Male,No,Enugu,No,1,No,No,No,No,No,No,0
+14,5-17,Male,No,Oyo,No,0,No,No,No,No,No,No,0
+34,18-45,Male,No,Niger,No,0,No,No,No,No,Yes,No,0
+22,18-45,Female,No,Kano,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+25,18-45,Male,No,Enugu,Yes,5,Yes,Yes,Yes,Yes,Yes,No,1
+36,18-45,Male,No,Oyo,Yes,1,Yes,Yes,Yes,No,Yes,Yes,1
+51,46-64,Male,No,Benue,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+15,5-17,Male,No,Enugu,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+5,5-17,Male,No,Delta,Yes,7,Yes,Yes,No,Yes,Yes,No,1
+10,5-17,Female,No,Kaduna,Yes,0,No,Yes,No,Yes,No,Yes,1
+8,5-17,Female,No,Lagos,Yes,1,Yes,No,Yes,Yes,Yes,No,1
+27,18-45,Male,No,Kano,Yes,9,Yes,No,Yes,No,Yes,Yes,1
+35,18-45,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+11,5-17,Female,No,Enugu,No,2,No,No,No,No,No,No,0
+4,Under 5,Male,No,Kano,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+27,18-45,Male,No,Jos,No,0,No,Yes,No,No,No,Yes,0
+12,5-17,Male,No,Delta,No,0,Yes,No,No,Yes,No,Yes,0
+12,5-17,Male,No,Kaduna,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+10,5-17,Male,No,Lagos,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+38,18-45,Male,No,Kaduna,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+12,5-17,Male,No,Enugu,Yes,4,No,No,Yes,No,Yes,Yes,1
+7,5-17,Female,No,Cross River,Yes,5,Yes,Yes,No,Yes,No,Yes,1
+85,65+,Male,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+24,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+36,18-45,Male,No,Enugu,Yes,2,Yes,Yes,No,No,Yes,No,1
+29,18-45,Male,No,Jos,No,1,No,Yes,No,No,No,No,0
+85,65+,Male,No,Kano North,Yes,4,No,Yes,No,Yes,No,No,1
+45,46-64,Male,No,Jos,No,1,No,No,No,Yes,No,No,0
+19,18-45,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,No,No,1
+16,5-17,Male,No,Jos,No,0,No,Yes,No,No,No,Yes,0
+47,46-64,Male,No,Rivers,Yes,4,Yes,No,No,No,No,Yes,1
+8,5-17,Male,No,Jos,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+2,Under 5,Female,No,Rivers,No,1,No,Yes,No,Yes,No,No,1
+13,5-17,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+45,46-64,Male,No,Kano North,No,1,No,No,No,No,Yes,No,0
+11,5-17,Female,No,Delta,Yes,0,No,Yes,No,Yes,Yes,No,1
+49,46-64,Female,No,Enugu,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+33,18-45,Female,Yes,Cross River,Yes,4,Yes,No,Yes,Yes,No,Yes,1
+28,18-45,Female,No,Enugu,Yes,1,Yes,No,No,No,No,No,0
+11,5-17,Male,No,Niger,Yes,6,Yes,Yes,Yes,Yes,No,Yes,1
+8,5-17,Female,No,Plateau,No,0,No,Yes,No,No,Yes,No,0
+31,18-45,Female,No,Kaduna,Yes,1,Yes,No,Yes,Yes,No,No,1
+11,5-17,Female,No,Delta,Yes,0,Yes,No,Yes,Yes,No,No,1
+35,18-45,Male,No,Jos,No,1,No,No,No,No,No,No,0
+85,65+,Male,No,Rivers,Yes,2,No,No,No,No,No,No,1
+48,46-64,Female,No,Kano,Yes,8,Yes,Yes,No,Yes,No,No,1
+39,18-45,Female,No,Kaduna,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+21,18-45,Female,Yes,Benue,Yes,0,No,Yes,Yes,No,Yes,Yes,1
+70,65+,Male,No,Cross River,Yes,0,Yes,No,No,Yes,No,Yes,1
+22,18-45,Male,No,FCT,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+7,5-17,Male,No,Lagos,No,0,No,No,No,No,No,No,0
+51,46-64,Female,No,Jos,No,0,Yes,Yes,No,No,No,No,0
+21,18-45,Female,No,Enugu,Yes,0,Yes,Yes,No,Yes,No,No,1
+41,18-45,Female,Yes,Plateau,No,0,Yes,No,No,No,Yes,No,0
+24,18-45,Female,No,Lagos,No,0,No,Yes,No,No,No,No,0
+7,5-17,Female,No,FCT,No,0,No,No,No,No,No,No,0
+4,Under 5,Male,No,FCT,No,2,No,No,No,No,No,Yes,0
+28,18-45,Male,No,Kano North,No,0,Yes,Yes,No,No,No,No,0
+38,18-45,Male,No,Niger,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+13,5-17,Female,No,Lagos,Yes,2,Yes,No,No,Yes,Yes,No,1
+17,5-17,Male,No,Kano North,Yes,2,Yes,Yes,Yes,No,No,No,1
+5,5-17,Female,No,Plateau,Yes,4,Yes,Yes,No,No,Yes,Yes,1
+22,18-45,Male,No,Cross River,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+20,18-45,Female,No,Kano,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+22,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,No,1
+72,65+,Female,No,Lagos,Yes,1,No,Yes,Yes,No,No,Yes,1
+29,18-45,Male,No,Cross River,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+17,5-17,Male,No,Cross River,No,0,No,No,No,No,No,No,0
+50,46-64,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+8,5-17,Female,No,Kano North,Yes,1,Yes,Yes,No,No,No,Yes,0
+10,5-17,Female,No,Rivers,Yes,7,No,Yes,Yes,Yes,Yes,No,1
+34,18-45,Female,No,Enugu,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+7,5-17,Male,No,FCT,Yes,2,No,Yes,No,No,Yes,No,0
+1,Under 5,Female,No,Benue,Yes,0,Yes,No,No,Yes,No,No,1
+33,18-45,Female,No,Kano North,Yes,8,Yes,Yes,No,Yes,Yes,Yes,1
+22,18-45,Male,No,Delta,Yes,0,No,Yes,Yes,Yes,No,Yes,1
+21,18-45,Female,No,Plateau,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+49,46-64,Female,No,Rivers,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+8,5-17,Male,No,Rivers,Yes,0,No,No,No,Yes,Yes,Yes,1
+6,5-17,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+15,5-17,Male,No,Niger,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+4,Under 5,Male,No,Jos,No,2,Yes,Yes,No,No,Yes,No,1
+17,5-17,Male,No,Lagos,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+37,18-45,Female,No,Oyo,No,0,No,No,No,No,No,No,0
+66,65+,Female,No,FCT,Yes,4,Yes,Yes,No,Yes,Yes,No,0
+39,18-45,Male,No,Plateau,No,0,No,No,No,No,No,Yes,0
+12,5-17,Female,No,Benue,No,3,No,No,No,No,No,No,0
+31,18-45,Female,No,Enugu,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+33,18-45,Female,No,Kano,Yes,2,Yes,Yes,Yes,No,Yes,Yes,1
+41,18-45,Female,No,Cross River,Yes,0,Yes,No,Yes,Yes,Yes,No,1
+28,18-45,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,No,No,1
+42,18-45,Female,No,Benue,Yes,3,No,No,No,No,Yes,Yes,0
+12,5-17,Female,No,Delta,Yes,4,Yes,Yes,No,No,No,Yes,1
+70,65+,Male,No,Niger,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+85,65+,Male,No,Jos,No,0,No,No,No,No,No,No,0
+32,18-45,Female,No,Kaduna,Yes,2,No,Yes,No,Yes,No,Yes,1
+30,18-45,Male,No,Oyo,Yes,1,No,Yes,Yes,Yes,Yes,Yes,1
+46,46-64,Female,No,Cross River,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+11,5-17,Male,No,Oyo,Yes,2,No,No,Yes,Yes,Yes,No,1
+4,Under 5,Female,No,FCT,No,2,No,No,No,No,No,No,0
+23,18-45,Male,No,Oyo,Yes,1,Yes,No,No,Yes,No,Yes,1
+24,18-45,Female,No,Cross River,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+4,Under 5,Female,No,FCT,No,0,No,No,No,No,No,No,0
+38,18-45,Female,No,Lagos,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+28,18-45,Female,No,Delta,Yes,14,Yes,Yes,No,No,Yes,Yes,1
+37,18-45,Female,No,Kaduna,Yes,2,Yes,No,No,Yes,No,Yes,1
+49,46-64,Male,No,Lagos,Yes,2,No,Yes,No,No,Yes,Yes,1
+18,18-45,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+46,46-64,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+11,5-17,Male,No,Enugu,No,0,No,Yes,No,No,No,No,0
+40,18-45,Male,No,Plateau,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+33,18-45,Male,No,Kaduna,Yes,6,No,Yes,No,Yes,No,No,1
+7,5-17,Male,No,Kano,No,0,No,No,No,No,No,No,0
+43,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+33,18-45,Female,No,Kano North,No,1,No,No,No,Yes,No,No,0
+31,18-45,Female,No,Lagos,Yes,0,Yes,No,Yes,No,No,Yes,1
+46,46-64,Male,No,Benue,Yes,3,Yes,No,No,Yes,Yes,Yes,1
+44,18-45,Female,Yes,Lagos,No,0,No,Yes,No,No,No,Yes,0
+42,18-45,Female,No,Oyo,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+25,18-45,Male,No,Delta,Yes,2,No,Yes,No,Yes,Yes,Yes,1
+20,18-45,Male,No,Jos,Yes,1,Yes,No,No,No,Yes,No,0
+27,18-45,Female,No,Jos,No,1,No,No,No,No,No,No,0
+40,18-45,Female,No,Jos,Yes,1,Yes,No,Yes,No,No,Yes,0
+10,5-17,Female,No,Kano North,No,0,No,No,No,Yes,No,No,0
+23,18-45,Female,No,Delta,No,0,Yes,No,No,Yes,No,Yes,0
+55,46-64,Female,No,Lagos,Yes,1,Yes,No,No,Yes,No,Yes,1
+36,18-45,Male,No,Lagos,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+34,18-45,Male,No,Oyo,No,0,Yes,No,No,No,No,No,0
+32,18-45,Female,No,Kano,Yes,2,No,Yes,Yes,Yes,No,Yes,1
+16,5-17,Male,No,FCT,Yes,6,No,No,Yes,No,No,Yes,1
+28,18-45,Female,No,Rivers,No,0,Yes,Yes,No,No,No,No,0
+26,18-45,Male,No,Jos,Yes,2,Yes,No,No,Yes,No,Yes,1
+32,18-45,Male,No,Rivers,Yes,0,Yes,Yes,No,No,No,Yes,1
+70,65+,Female,No,Kaduna,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+17,5-17,Male,No,Lagos,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+11,5-17,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+16,5-17,Female,No,Enugu,Yes,2,No,No,No,No,No,Yes,1
+34,18-45,Male,No,FCT,No,0,No,Yes,No,No,No,Yes,0
+51,46-64,Female,No,Kano,Yes,1,Yes,No,Yes,No,Yes,Yes,1
+50,46-64,Male,No,Lagos,Yes,1,No,Yes,Yes,No,Yes,Yes,1
+11,5-17,Female,No,Oyo,Yes,7,No,Yes,No,Yes,Yes,No,1
+46,46-64,Male,No,Plateau,Yes,14,No,No,No,Yes,Yes,Yes,1
+61,46-64,Female,No,Plateau,Yes,0,Yes,No,No,No,Yes,Yes,0
+16,5-17,Female,No,Niger,No,0,No,Yes,Yes,Yes,Yes,No,0
+15,5-17,Female,No,Lagos,Yes,5,Yes,Yes,Yes,Yes,No,Yes,1
+4,Under 5,Male,No,Lagos,No,0,No,No,No,No,No,No,0
+21,18-45,Female,No,Rivers,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+27,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+20,18-45,Male,No,Oyo,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+60,46-64,Male,No,Plateau,Yes,1,No,Yes,No,No,No,No,0
+28,18-45,Female,No,Niger,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+53,46-64,Male,No,FCT,No,0,Yes,No,No,No,No,No,0
+49,46-64,Male,No,Lagos,Yes,4,No,No,No,Yes,No,Yes,1
+26,18-45,Female,No,Benue,Yes,0,Yes,Yes,Yes,No,No,No,1
+50,46-64,Female,No,Kano North,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+57,46-64,Male,No,Kano North,No,0,No,No,No,No,No,Yes,0
+29,18-45,Male,No,Kano North,No,1,No,No,No,No,No,No,0
+17,5-17,Female,No,Benue,Yes,5,Yes,Yes,No,Yes,No,No,1
+21,18-45,Female,No,FCT,Yes,0,Yes,No,No,Yes,No,No,1
+11,5-17,Female,No,Kano,Yes,2,Yes,No,No,Yes,Yes,No,1
+9,5-17,Female,No,FCT,No,1,No,No,Yes,Yes,No,No,0
+44,18-45,Female,No,Jos,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+55,46-64,Female,No,Oyo,Yes,1,No,Yes,No,No,No,Yes,1
+5,5-17,Male,No,Plateau,Yes,0,Yes,Yes,No,No,No,No,0
+38,18-45,Female,No,Delta,Yes,3,Yes,No,No,Yes,No,Yes,1
+13,5-17,Female,No,Cross River,Yes,7,No,No,No,Yes,No,Yes,1
+10,5-17,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+42,18-45,Male,No,Kaduna,Yes,4,Yes,Yes,No,No,Yes,Yes,1
+30,18-45,Female,No,Benue,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+25,18-45,Female,No,Plateau,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+38,18-45,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+33,18-45,Male,No,Jos,Yes,4,Yes,No,Yes,Yes,Yes,No,1
+18,18-45,Female,No,FCT,No,0,Yes,No,No,No,No,No,0
+37,18-45,Female,No,Niger,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+12,5-17,Male,No,Kaduna,No,0,No,Yes,No,Yes,No,No,0
+3,Under 5,Male,No,Enugu,Yes,0,No,Yes,No,No,Yes,Yes,1
+50,46-64,Male,No,Delta,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+12,5-17,Female,No,Rivers,Yes,0,Yes,No,No,Yes,No,Yes,1
+28,18-45,Male,No,Plateau,No,2,No,No,No,No,Yes,No,0
+13,5-17,Female,No,Benue,Yes,0,Yes,Yes,No,No,Yes,No,1
+37,18-45,Male,No,Kaduna,Yes,2,Yes,Yes,Yes,No,No,Yes,1
+69,65+,Male,No,Delta,No,0,No,No,No,No,No,Yes,0
+19,18-45,Female,No,FCT,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+31,18-45,Female,No,Kano,Yes,1,No,Yes,Yes,Yes,No,No,1
+33,18-45,Female,No,FCT,No,0,No,Yes,No,No,No,Yes,0
+15,5-17,Female,No,Oyo,Yes,2,Yes,No,Yes,Yes,No,Yes,1
+19,18-45,Male,No,Kaduna,Yes,2,No,Yes,Yes,No,No,No,0
+13,5-17,Male,No,Cross River,Yes,5,No,No,Yes,Yes,No,Yes,1
+54,46-64,Female,No,Lagos,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+34,18-45,Male,No,Niger,No,1,No,No,No,No,No,No,0
+85,65+,Female,No,Niger,Yes,0,No,Yes,Yes,Yes,No,Yes,1
+26,18-45,Female,No,Benue,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+31,18-45,Female,No,Cross River,Yes,0,Yes,No,No,No,No,Yes,1
+17,5-17,Male,No,Cross River,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+22,18-45,Male,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+10,5-17,Female,No,Oyo,No,1,No,No,No,No,No,No,0
+16,5-17,Male,No,Benue,No,0,No,No,No,Yes,No,No,0
+8,5-17,Female,No,Kaduna,Yes,6,No,No,Yes,Yes,No,Yes,1
+30,18-45,Female,No,Oyo,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+12,5-17,Male,No,Niger,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+24,18-45,Male,No,Rivers,Yes,4,No,Yes,Yes,Yes,No,Yes,1
+85,65+,Female,No,Rivers,Yes,0,Yes,No,No,Yes,Yes,No,1
+16,5-17,Male,No,Kaduna,Yes,6,Yes,Yes,No,Yes,Yes,Yes,1
+18,18-45,Female,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+3,Under 5,Male,No,Kano North,No,0,No,No,No,No,No,Yes,0
+23,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+28,18-45,Female,No,Kano North,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+69,65+,Female,No,Benue,Yes,0,Yes,No,No,No,Yes,Yes,1
+9,5-17,Female,No,Jos,Yes,0,Yes,No,No,No,No,Yes,0
+18,18-45,Male,No,Cross River,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+15,5-17,Male,No,FCT,No,0,Yes,No,No,No,No,No,0
+35,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+17,5-17,Male,No,Kaduna,Yes,2,Yes,Yes,No,Yes,No,No,1
+19,18-45,Male,No,Cross River,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+20,18-45,Female,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+22,18-45,Female,No,Plateau,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+20,18-45,Female,No,Kano North,No,1,No,No,No,No,No,No,0
+23,18-45,Female,No,Enugu,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+31,18-45,Female,No,Oyo,Yes,3,Yes,Yes,Yes,No,No,Yes,1
+69,65+,Male,No,Niger,Yes,10,Yes,No,No,Yes,No,Yes,1
+64,46-64,Female,No,Jos,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+54,46-64,Female,No,Lagos,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+36,18-45,Male,No,Rivers,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+23,18-45,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+10,5-17,Female,No,Delta,No,0,Yes,No,No,No,No,No,0
+5,5-17,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,No,1
+17,5-17,Female,No,Jos,No,0,No,No,Yes,No,Yes,No,0
+20,18-45,Male,No,Kano North,No,0,No,No,No,No,No,Yes,0
+46,46-64,Female,No,Kaduna,No,2,No,No,No,No,Yes,Yes,0
+18,18-45,Female,No,Delta,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+28,18-45,Female,Yes,Kano,Yes,0,No,Yes,No,Yes,Yes,No,1
+26,18-45,Female,No,Benue,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+2,Under 5,Female,No,Kano,Yes,0,No,Yes,No,No,Yes,No,1
+4,Under 5,Female,No,Benue,No,0,No,No,No,No,No,No,0
+19,18-45,Female,No,FCT,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+59,46-64,Male,No,Jos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+30,18-45,Female,No,Oyo,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+11,5-17,Female,No,Plateau,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+26,18-45,Male,No,Enugu,Yes,2,Yes,No,Yes,Yes,No,Yes,1
+33,18-45,Male,No,FCT,No,0,Yes,No,No,No,No,No,0
+85,65+,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+18,18-45,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+33,18-45,Female,No,FCT,Yes,5,Yes,Yes,Yes,Yes,No,Yes,1
+33,18-45,Male,No,Enugu,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+6,5-17,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+6,5-17,Female,No,Niger,Yes,3,No,Yes,No,Yes,Yes,Yes,1
+19,18-45,Male,No,Kano,No,1,No,No,No,No,No,No,0
+12,5-17,Male,No,Cross River,No,3,No,No,No,No,No,No,0
+9,5-17,Male,No,Kano,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+44,18-45,Female,No,Rivers,No,2,No,No,No,No,No,No,0
+53,46-64,Male,No,Cross River,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+14,5-17,Male,No,Enugu,No,0,No,No,No,No,No,No,0
+62,46-64,Male,No,Cross River,Yes,3,Yes,No,No,Yes,No,Yes,1
+41,18-45,Female,No,Kano North,Yes,6,Yes,Yes,No,Yes,No,No,1
+24,18-45,Female,No,FCT,No,0,No,Yes,No,No,No,No,0
+8,5-17,Male,No,Benue,Yes,3,Yes,No,No,No,No,No,1
+35,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,No,Yes,No,1
+31,18-45,Female,No,Plateau,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+48,46-64,Male,No,Lagos,Yes,0,No,Yes,Yes,Yes,No,No,1
+59,46-64,Female,No,Kaduna,Yes,3,Yes,No,No,No,Yes,Yes,1
+24,18-45,Female,No,Jos,No,0,No,No,No,No,No,No,0
+27,18-45,Female,No,Kano North,No,1,No,No,No,Yes,No,No,0
+40,18-45,Male,No,Jos,No,0,No,No,No,No,No,Yes,0
+27,18-45,Male,No,Niger,Yes,1,Yes,Yes,Yes,No,Yes,No,1
+31,18-45,Male,No,Kano,Yes,3,No,Yes,Yes,Yes,No,Yes,1
+9,5-17,Female,No,Lagos,Yes,2,No,Yes,No,Yes,No,Yes,1
+12,5-17,Male,No,Lagos,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+45,46-64,Male,No,Lagos,No,0,No,Yes,No,No,No,No,0
+13,5-17,Male,No,Enugu,Yes,3,Yes,Yes,Yes,Yes,Yes,No,1
+26,18-45,Female,No,Plateau,Yes,7,Yes,Yes,No,Yes,No,Yes,1
+19,18-45,Female,No,Plateau,No,0,No,No,Yes,Yes,No,No,0
+42,18-45,Male,No,Oyo,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+28,18-45,Male,No,Lagos,Yes,3,Yes,No,No,Yes,No,Yes,1
+19,18-45,Female,No,Kano,Yes,5,No,Yes,No,Yes,No,Yes,1
+47,46-64,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Enugu,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+85,65+,Female,No,Delta,Yes,0,Yes,Yes,No,No,Yes,No,1
+18,18-45,Female,No,Kano,Yes,4,Yes,Yes,No,No,Yes,Yes,1
+30,18-45,Male,No,Enugu,Yes,0,No,Yes,No,Yes,Yes,No,1
+50,46-64,Male,No,Kano,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+40,18-45,Male,No,Benue,Yes,4,No,Yes,Yes,Yes,Yes,Yes,1
+4,Under 5,Male,No,Oyo,Yes,0,Yes,No,No,No,No,No,1
+11,5-17,Male,No,Benue,Yes,4,No,No,No,Yes,No,Yes,1
+40,18-45,Female,No,Kano North,Yes,0,No,Yes,No,Yes,Yes,No,0
+62,46-64,Female,No,Kaduna,Yes,0,No,Yes,No,Yes,No,No,1
+54,46-64,Male,No,Rivers,Yes,5,Yes,No,No,Yes,No,Yes,1
+59,46-64,Female,No,FCT,Yes,2,No,Yes,No,Yes,Yes,No,0
+48,46-64,Male,No,Rivers,Yes,2,Yes,No,Yes,Yes,No,No,1
+29,18-45,Male,No,Jos,No,1,No,No,No,No,Yes,No,0
+31,18-45,Male,No,Rivers,Yes,3,Yes,Yes,No,No,No,No,1
+10,5-17,Female,No,Plateau,No,0,No,No,No,Yes,Yes,No,0
+17,5-17,Male,No,Lagos,Yes,0,Yes,Yes,No,No,No,No,1
+23,18-45,Female,Yes,Kaduna,Yes,7,Yes,Yes,No,No,Yes,Yes,1
+26,18-45,Female,No,Plateau,No,0,No,No,No,Yes,No,No,0
+25,18-45,Male,No,Lagos,Yes,0,No,Yes,No,Yes,No,Yes,0
+28,18-45,Male,No,Cross River,Yes,2,Yes,Yes,Yes,No,No,Yes,1
+37,18-45,Male,No,Kaduna,Yes,0,Yes,No,No,Yes,Yes,No,1
+8,5-17,Female,No,Delta,Yes,6,Yes,Yes,No,No,Yes,No,1
+16,5-17,Female,Yes,Kano North,No,3,Yes,No,No,No,No,Yes,0
+15,5-17,Female,No,Oyo,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+14,5-17,Male,No,Jos,No,0,No,No,No,No,No,No,0
+9,5-17,Male,No,Delta,Yes,6,Yes,Yes,No,Yes,No,Yes,1
+30,18-45,Female,Yes,Plateau,No,0,Yes,No,No,No,No,No,0
+17,5-17,Female,No,Oyo,No,1,No,Yes,No,No,No,No,0
+5,5-17,Female,No,Kaduna,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+21,18-45,Male,No,Plateau,No,1,No,Yes,No,Yes,No,No,0
+10,5-17,Male,No,Oyo,No,0,No,No,No,No,No,Yes,0
+25,18-45,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+45,46-64,Male,No,Plateau,No,1,No,No,No,No,Yes,No,0
+33,18-45,Female,Yes,Niger,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+43,18-45,Male,No,Lagos,Yes,4,No,No,No,Yes,Yes,Yes,1
+38,18-45,Male,No,Rivers,Yes,3,Yes,No,Yes,Yes,Yes,Yes,1
+3,Under 5,Female,No,FCT,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+37,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+49,46-64,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+26,18-45,Male,No,Lagos,Yes,2,Yes,No,No,No,No,Yes,0
+39,18-45,Female,No,Kaduna,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+29,18-45,Male,No,Kaduna,No,0,Yes,Yes,No,No,No,No,0
+20,18-45,Male,No,Rivers,Yes,1,Yes,No,No,No,Yes,No,1
+1,Under 5,Female,No,FCT,No,0,No,Yes,No,No,No,No,0
+13,5-17,Male,No,Rivers,Yes,7,Yes,Yes,No,No,Yes,No,1
+21,18-45,Male,No,Cross River,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+28,18-45,Female,No,Oyo,Yes,7,Yes,Yes,No,No,No,No,1
+26,18-45,Female,Yes,Jos,Yes,1,No,Yes,No,No,No,Yes,0
+14,5-17,Female,No,Oyo,Yes,2,No,Yes,No,No,No,No,0
+54,46-64,Female,No,Jos,No,2,No,No,No,No,No,No,0
+18,18-45,Female,No,Cross River,Yes,6,Yes,Yes,No,Yes,Yes,Yes,1
+24,18-45,Female,No,Delta,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+10,5-17,Female,No,Oyo,Yes,3,No,Yes,No,No,No,Yes,1
+45,46-64,Male,No,Niger,No,0,No,Yes,No,No,No,No,0
+8,5-17,Female,No,Rivers,Yes,0,Yes,No,Yes,No,No,Yes,1
+13,5-17,Female,No,Jos,No,0,No,No,No,No,No,No,0
+25,18-45,Female,No,FCT,Yes,2,No,Yes,No,No,Yes,Yes,1
+26,18-45,Female,No,Jos,Yes,0,Yes,Yes,Yes,No,No,No,0
+31,18-45,Male,No,FCT,No,1,No,No,No,No,No,No,0
+31,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+22,18-45,Male,No,Cross River,Yes,2,Yes,No,Yes,Yes,No,No,1
+25,18-45,Male,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+5,5-17,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+35,18-45,Female,No,Kano,No,1,No,Yes,No,No,No,No,0
+29,18-45,Female,No,Cross River,Yes,4,Yes,Yes,Yes,No,No,No,1
+52,46-64,Female,No,Plateau,No,1,No,No,No,Yes,No,No,0
+0,Under 5,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,No,1
+43,18-45,Female,No,Delta,Yes,4,Yes,Yes,No,No,Yes,No,1
+29,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+79,65+,Male,No,Niger,Yes,3,Yes,No,Yes,Yes,Yes,Yes,1
+24,18-45,Female,Yes,Delta,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+2,Under 5,Female,No,Kano North,No,0,No,No,No,No,No,Yes,0
+28,18-45,Female,No,Kaduna,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+4,Under 5,Female,No,Kano,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+39,18-45,Male,No,Lagos,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+26,18-45,Male,No,Niger,No,0,No,No,No,Yes,No,No,0
+36,18-45,Male,No,Kano North,No,0,No,No,No,No,No,Yes,0
+28,18-45,Male,No,Oyo,No,0,No,No,No,No,No,No,0
+3,Under 5,Female,No,Lagos,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+12,5-17,Female,No,Kaduna,Yes,1,No,Yes,Yes,Yes,Yes,Yes,1
+66,65+,Male,No,FCT,No,1,No,No,No,Yes,Yes,No,0
+7,5-17,Male,No,Delta,Yes,2,Yes,No,No,Yes,Yes,Yes,1
+43,18-45,Male,No,Jos,Yes,2,Yes,No,Yes,Yes,Yes,Yes,1
+49,46-64,Male,No,Delta,Yes,1,Yes,Yes,No,No,No,No,1
+14,5-17,Male,No,Kano,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+43,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+4,Under 5,Male,No,Jos,No,0,No,No,No,No,No,No,0
+8,5-17,Male,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+8,5-17,Male,No,Kaduna,Yes,1,Yes,Yes,Yes,No,Yes,Yes,1
+12,5-17,Female,No,Oyo,Yes,0,No,No,Yes,Yes,Yes,No,1
+20,18-45,Female,No,Plateau,No,0,No,No,Yes,No,No,No,0
+19,18-45,Male,No,Rivers,No,1,No,No,No,No,No,No,0
+32,18-45,Female,No,Benue,Yes,3,No,No,Yes,Yes,Yes,Yes,1
+13,5-17,Male,No,Delta,No,0,No,No,Yes,No,No,No,0
+19,18-45,Male,No,Delta,Yes,2,No,Yes,No,Yes,Yes,Yes,1
+16,5-17,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,No,No,1
+85,65+,Male,No,Delta,No,0,No,No,No,No,No,No,0
+46,46-64,Female,No,Enugu,Yes,1,Yes,Yes,Yes,No,No,No,1
+4,Under 5,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+71,65+,Male,No,Delta,Yes,3,Yes,No,No,No,Yes,Yes,1
+11,5-17,Female,No,Kano North,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+12,5-17,Female,No,Niger,Yes,3,Yes,No,No,No,Yes,No,1
+35,18-45,Female,No,Rivers,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+35,18-45,Female,No,Niger,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+37,18-45,Male,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+13,5-17,Female,No,FCT,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+19,18-45,Male,No,Kano North,Yes,1,No,Yes,No,No,Yes,No,0
+14,5-17,Female,No,Delta,Yes,3,Yes,Yes,Yes,No,No,Yes,1
+24,18-45,Female,No,Enugu,Yes,4,No,Yes,Yes,No,No,Yes,1
+35,18-45,Male,No,Kaduna,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+83,65+,Female,No,Delta,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+25,18-45,Male,No,FCT,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+23,18-45,Male,No,Delta,Yes,11,Yes,Yes,No,No,Yes,No,1
+9,5-17,Male,No,Jos,Yes,1,Yes,Yes,No,No,Yes,No,0
+24,18-45,Female,No,Kaduna,No,0,No,No,No,No,No,No,0
+28,18-45,Female,No,Kano,Yes,0,Yes,No,Yes,Yes,No,No,1
+40,18-45,Male,No,Benue,No,0,No,No,No,No,No,Yes,0
+17,5-17,Female,No,Oyo,Yes,0,Yes,No,Yes,Yes,Yes,No,1
+10,5-17,Male,No,Oyo,Yes,4,Yes,Yes,Yes,Yes,Yes,Yes,1
+13,5-17,Female,No,Kano,Yes,0,No,Yes,No,Yes,No,Yes,1
+37,18-45,Male,No,Kano North,Yes,14,Yes,Yes,Yes,Yes,No,Yes,1
+37,18-45,Female,Yes,Kano North,Yes,3,Yes,No,Yes,Yes,No,Yes,1
+34,18-45,Female,Yes,FCT,Yes,0,Yes,No,Yes,No,Yes,No,1
+3,Under 5,Male,No,Niger,Yes,3,Yes,No,Yes,No,Yes,Yes,1
+46,46-64,Male,No,Rivers,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+28,18-45,Female,Yes,Cross River,Yes,4,Yes,Yes,Yes,Yes,Yes,No,1
+26,18-45,Male,No,Enugu,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+14,5-17,Female,No,Kano,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+60,46-64,Female,No,Jos,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+15,5-17,Female,No,Cross River,Yes,0,Yes,No,Yes,No,No,No,1
+52,46-64,Female,No,Oyo,Yes,2,No,Yes,No,Yes,Yes,Yes,1
+46,46-64,Male,No,Lagos,No,0,No,No,No,No,No,No,0
+5,5-17,Male,No,Lagos,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+48,46-64,Female,No,Oyo,Yes,0,Yes,No,No,No,Yes,Yes,1
+52,46-64,Female,No,Oyo,Yes,4,Yes,Yes,No,No,No,No,1
+13,5-17,Female,No,Cross River,Yes,1,No,Yes,No,No,Yes,Yes,1
+36,18-45,Male,No,Enugu,Yes,4,No,Yes,No,No,Yes,No,1
+26,18-45,Male,No,Benue,Yes,10,Yes,Yes,No,No,Yes,No,1
+22,18-45,Male,No,Oyo,No,0,No,No,No,No,Yes,Yes,0
+70,65+,Male,No,Rivers,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+3,Under 5,Female,No,Niger,No,0,No,No,No,No,Yes,No,0
+32,18-45,Female,No,Rivers,No,0,Yes,No,No,Yes,No,No,0
+26,18-45,Female,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,No,Jos,No,1,No,Yes,No,No,No,No,0
+5,5-17,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+55,46-64,Male,No,Oyo,Yes,2,Yes,No,No,Yes,Yes,No,0
+31,18-45,Female,No,Niger,Yes,6,Yes,No,No,No,Yes,No,1
+38,18-45,Male,No,Cross River,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+69,65+,Female,No,Lagos,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+28,18-45,Male,No,Plateau,No,0,No,No,No,Yes,No,No,0
+41,18-45,Female,Yes,Niger,Yes,4,Yes,No,No,No,No,Yes,1
+7,5-17,Female,No,Cross River,Yes,0,Yes,No,No,Yes,No,No,0
+47,46-64,Female,No,Delta,Yes,0,No,Yes,No,No,No,No,0
+51,46-64,Male,No,Cross River,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+25,18-45,Female,No,Enugu,Yes,4,Yes,No,No,No,Yes,Yes,1
+16,5-17,Male,No,Delta,Yes,2,Yes,Yes,No,No,No,Yes,1
+49,46-64,Female,No,Jos,No,1,No,No,No,Yes,No,No,0
+31,18-45,Male,No,Oyo,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+21,18-45,Male,No,Kano North,No,2,Yes,Yes,Yes,No,No,No,0
+65,65+,Male,No,Plateau,No,1,No,No,No,No,No,No,0
+17,5-17,Female,No,Jos,No,0,Yes,No,Yes,Yes,No,No,0
+46,46-64,Female,No,Oyo,Yes,1,No,Yes,Yes,No,No,No,1
+34,18-45,Female,No,Jos,No,0,No,No,No,No,No,No,0
+57,46-64,Female,No,Enugu,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+55,46-64,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+46,46-64,Female,No,Kano North,No,2,No,No,No,Yes,No,No,0
+85,65+,Male,No,FCT,No,0,No,No,No,No,No,No,0
+49,46-64,Male,No,Delta,Yes,1,No,Yes,No,No,Yes,Yes,1
+33,18-45,Male,No,Plateau,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+80,65+,Female,No,Lagos,Yes,0,No,No,No,No,Yes,No,0
+78,65+,Female,No,Jos,No,2,No,No,No,Yes,No,No,0
+34,18-45,Male,No,Kano,No,0,No,No,No,No,Yes,No,0
+52,46-64,Female,No,Niger,No,3,No,No,No,No,No,No,0
+20,18-45,Female,No,Kaduna,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+9,5-17,Male,No,Cross River,Yes,0,Yes,No,No,Yes,No,Yes,1
+53,46-64,Male,No,Lagos,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+27,18-45,Male,No,Cross River,Yes,2,No,No,No,No,Yes,No,0
+11,5-17,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+22,18-45,Female,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+66,65+,Female,No,Lagos,Yes,1,Yes,Yes,No,Yes,No,No,1
+22,18-45,Female,No,Lagos,No,0,No,No,No,No,No,No,0
+12,5-17,Male,No,Kaduna,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+29,18-45,Female,No,Kaduna,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+41,18-45,Female,No,Cross River,Yes,4,Yes,No,No,No,Yes,No,1
+5,5-17,Female,No,FCT,Yes,0,No,Yes,No,No,Yes,No,0
+23,18-45,Female,No,Kano North,No,0,No,No,No,No,No,Yes,0
+15,5-17,Female,No,FCT,No,3,Yes,No,No,No,No,No,0
+6,5-17,Male,No,Oyo,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+20,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+28,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Lagos,Yes,2,Yes,Yes,Yes,No,Yes,Yes,1
+48,46-64,Female,No,Niger,Yes,3,No,Yes,No,No,No,Yes,1
+75,65+,Female,No,Niger,Yes,0,No,Yes,Yes,Yes,No,No,1
+18,18-45,Female,Yes,Kano,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+13,5-17,Male,No,Rivers,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+11,5-17,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+10,5-17,Female,No,Jos,Yes,0,No,No,No,Yes,Yes,Yes,0
+22,18-45,Female,No,Kano North,No,0,No,Yes,No,Yes,Yes,No,0
+47,46-64,Female,No,FCT,No,0,No,No,No,No,No,No,0
+14,5-17,Male,No,Niger,Yes,2,Yes,No,Yes,Yes,Yes,Yes,1
+9,5-17,Male,No,Kano North,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+85,65+,Male,No,Rivers,Yes,1,No,Yes,No,No,No,No,0
+17,5-17,Male,No,FCT,Yes,4,No,Yes,Yes,Yes,No,No,0
+11,5-17,Female,No,Jos,No,0,No,Yes,Yes,No,Yes,No,0
+39,18-45,Male,No,Benue,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+19,18-45,Male,No,Delta,No,0,Yes,No,No,No,No,No,0
+27,18-45,Female,Yes,Delta,Yes,1,Yes,Yes,No,Yes,No,No,1
+31,18-45,Male,No,Cross River,No,0,No,No,No,No,No,No,0
+11,5-17,Female,No,Lagos,Yes,7,Yes,Yes,Yes,No,No,Yes,1
+29,18-45,Female,No,Lagos,Yes,5,No,No,No,Yes,No,Yes,1
+25,18-45,Male,No,Cross River,Yes,0,No,No,Yes,No,No,Yes,1
+39,18-45,Female,No,Kaduna,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+46,46-64,Female,No,Enugu,Yes,3,Yes,Yes,No,Yes,No,No,1
+22,18-45,Male,No,Oyo,Yes,5,No,Yes,No,Yes,Yes,Yes,1
+71,65+,Male,No,Lagos,Yes,8,Yes,No,No,Yes,No,No,1
+41,18-45,Female,No,Plateau,No,4,No,No,No,No,No,No,0
+24,18-45,Female,No,Kano North,No,0,No,No,No,Yes,Yes,No,0
+16,5-17,Male,No,Benue,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+39,18-45,Female,No,Delta,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+30,18-45,Female,No,Plateau,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+56,46-64,Female,No,Enugu,Yes,7,No,No,Yes,Yes,Yes,Yes,1
+44,18-45,Male,No,Kaduna,No,1,No,No,No,Yes,No,No,0
+35,18-45,Male,No,Niger,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+1,Under 5,Female,No,Plateau,No,0,Yes,No,No,No,No,No,0
+10,5-17,Male,No,Cross River,Yes,0,Yes,No,Yes,No,No,Yes,1
+21,18-45,Male,No,Delta,Yes,0,No,Yes,No,No,Yes,Yes,0
+3,Under 5,Male,No,FCT,Yes,2,Yes,Yes,No,No,No,Yes,1
+65,65+,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,No,No,1
+74,65+,Male,No,Plateau,Yes,1,No,Yes,No,Yes,Yes,No,1
+11,5-17,Female,No,Kaduna,Yes,0,Yes,Yes,No,No,No,Yes,1
+63,46-64,Male,No,Kano North,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+34,18-45,Male,No,Kano North,No,0,No,Yes,No,No,Yes,No,0
+85,65+,Female,No,Kano,Yes,2,Yes,No,Yes,Yes,No,No,1
+22,18-45,Female,No,Cross River,Yes,4,Yes,No,Yes,Yes,No,Yes,1
+7,5-17,Female,No,Kaduna,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+3,Under 5,Male,No,Niger,Yes,2,Yes,No,No,Yes,Yes,No,1
+8,5-17,Male,No,Kano North,No,0,Yes,No,No,No,No,No,0
+41,18-45,Female,No,Rivers,No,1,No,Yes,No,No,No,No,0
+22,18-45,Male,No,Enugu,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+42,18-45,Male,No,Rivers,No,0,No,No,No,No,No,No,0
+20,18-45,Female,No,Delta,Yes,0,Yes,No,Yes,No,No,Yes,1
+28,18-45,Female,No,Kano North,No,2,No,No,No,Yes,Yes,No,0
+58,46-64,Male,No,Kaduna,Yes,4,No,No,No,No,No,No,1
+85,65+,Male,No,Oyo,Yes,5,Yes,Yes,No,No,No,Yes,1
+30,18-45,Male,No,Enugu,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+16,5-17,Female,No,Kano North,Yes,6,No,Yes,No,No,No,Yes,0
+5,5-17,Female,No,Jos,Yes,2,No,No,Yes,Yes,No,Yes,1
+45,46-64,Female,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+37,18-45,Female,No,Niger,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+22,18-45,Male,No,Benue,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+19,18-45,Male,No,Jos,No,0,No,No,No,No,Yes,No,0
+29,18-45,Female,No,Jos,No,1,No,No,No,Yes,No,No,0
+14,5-17,Female,No,Delta,Yes,0,Yes,No,No,No,No,No,1
+41,18-45,Female,Yes,Niger,Yes,4,No,Yes,No,Yes,Yes,No,1
+33,18-45,Male,No,Kaduna,Yes,0,Yes,No,No,Yes,No,Yes,1
+24,18-45,Male,No,Kano,Yes,7,Yes,No,No,Yes,No,No,1
+46,46-64,Female,No,Oyo,Yes,2,Yes,Yes,Yes,Yes,Yes,Yes,1
+48,46-64,Male,No,Lagos,Yes,1,Yes,No,No,No,No,Yes,1
+21,18-45,Female,Yes,Enugu,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+17,5-17,Female,No,Oyo,Yes,7,Yes,Yes,No,Yes,Yes,No,1
+7,5-17,Male,No,Delta,Yes,0,Yes,No,Yes,Yes,Yes,No,1
+19,18-45,Female,No,FCT,No,2,No,No,No,Yes,No,No,0
+11,5-17,Female,No,FCT,No,1,No,No,No,No,No,No,0
+12,5-17,Male,No,FCT,Yes,0,Yes,No,No,Yes,Yes,No,0
+3,Under 5,Female,No,Cross River,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+7,5-17,Female,No,Benue,Yes,0,Yes,No,Yes,No,Yes,Yes,0
+44,18-45,Female,No,Rivers,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+33,18-45,Male,No,Kano,Yes,0,No,Yes,No,No,Yes,Yes,1
+17,5-17,Male,No,Oyo,No,0,No,No,No,Yes,No,No,0
+41,18-45,Female,No,Rivers,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+13,5-17,Male,No,Oyo,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+34,18-45,Male,No,Kano,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+6,5-17,Male,No,Jos,No,1,Yes,No,No,No,No,No,0
+21,18-45,Male,No,Cross River,Yes,1,No,No,Yes,No,Yes,No,1
+31,18-45,Male,No,FCT,No,0,No,No,No,No,No,Yes,0
+73,65+,Male,No,Cross River,Yes,1,No,Yes,No,Yes,No,Yes,1
+20,18-45,Female,No,Lagos,No,1,No,No,No,No,No,No,0
+11,5-17,Female,No,Benue,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+14,5-17,Male,No,Enugu,Yes,2,No,Yes,No,Yes,No,Yes,1
+33,18-45,Female,No,Kano North,Yes,1,No,Yes,Yes,Yes,No,No,1
+19,18-45,Female,Yes,Kano,Yes,1,Yes,No,Yes,Yes,No,Yes,1
+47,46-64,Male,No,Lagos,No,0,No,Yes,No,No,No,No,0
+70,65+,Male,No,Lagos,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+31,18-45,Male,No,Delta,Yes,2,Yes,No,Yes,Yes,Yes,Yes,1
+4,Under 5,Male,No,Rivers,Yes,5,Yes,No,No,Yes,No,Yes,1
+15,5-17,Female,No,Niger,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+28,18-45,Male,No,Benue,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+18,18-45,Male,No,Rivers,Yes,0,Yes,No,No,Yes,No,Yes,1
+62,46-64,Male,No,Lagos,Yes,3,Yes,No,Yes,Yes,Yes,No,1
+31,18-45,Male,No,Rivers,Yes,4,No,No,No,Yes,Yes,No,1
+13,5-17,Male,No,Benue,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+85,65+,Female,No,Enugu,Yes,3,Yes,No,No,No,No,Yes,1
+26,18-45,Female,No,Enugu,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+31,18-45,Female,No,Niger,Yes,4,No,Yes,No,No,Yes,Yes,1
+37,18-45,Male,No,Jos,Yes,0,No,Yes,Yes,Yes,No,Yes,1
+16,5-17,Male,No,Kano North,Yes,7,Yes,Yes,No,Yes,No,Yes,1
+65,65+,Male,No,Enugu,Yes,1,No,No,Yes,Yes,Yes,Yes,1
+11,5-17,Female,No,Kaduna,No,0,No,No,No,No,No,No,0
+14,5-17,Male,No,Cross River,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+16,5-17,Female,No,Cross River,Yes,5,No,Yes,No,No,No,Yes,1
+36,18-45,Female,No,Kano,Yes,5,Yes,No,No,Yes,Yes,No,1
+41,18-45,Female,No,Delta,No,0,Yes,No,No,No,No,No,0
+39,18-45,Male,No,Cross River,Yes,8,Yes,Yes,No,Yes,Yes,Yes,1
+8,5-17,Male,No,Kaduna,Yes,3,Yes,No,No,No,Yes,Yes,1
+35,18-45,Male,No,Rivers,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+42,18-45,Male,No,Rivers,Yes,3,Yes,No,Yes,No,Yes,Yes,1
+17,5-17,Male,No,Kaduna,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+13,5-17,Male,No,Oyo,Yes,1,No,No,No,No,No,No,0
+18,18-45,Male,No,Delta,Yes,1,Yes,Yes,Yes,No,No,No,1
+37,18-45,Female,No,Jos,No,0,No,No,No,No,No,No,0
+29,18-45,Female,Yes,Lagos,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,No,Plateau,Yes,1,Yes,No,No,No,Yes,No,1
+5,5-17,Male,No,Enugu,Yes,0,Yes,Yes,No,No,No,No,1
+12,5-17,Male,No,Rivers,No,1,No,Yes,No,No,No,No,0
+11,5-17,Male,No,Plateau,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+46,46-64,Female,No,Rivers,Yes,4,Yes,Yes,No,No,No,No,1
+13,5-17,Female,No,Kaduna,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+18,18-45,Male,No,Lagos,Yes,0,Yes,Yes,No,No,No,Yes,1
+11,5-17,Female,No,Lagos,No,0,No,No,No,Yes,No,No,0
+12,5-17,Male,No,Benue,Yes,1,No,No,No,Yes,Yes,No,1
+37,18-45,Male,No,Benue,No,4,No,Yes,No,No,No,No,0
+65,65+,Male,No,Delta,Yes,0,No,Yes,Yes,Yes,No,No,1
+56,46-64,Male,No,Jos,Yes,1,Yes,Yes,No,No,Yes,No,0
+48,46-64,Male,No,Lagos,Yes,2,Yes,No,Yes,Yes,No,No,1
+10,5-17,Female,No,Lagos,Yes,5,Yes,Yes,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+6,5-17,Male,No,Plateau,No,1,No,No,Yes,No,No,No,0
+38,18-45,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,No,1
+8,5-17,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+39,18-45,Female,No,FCT,No,1,No,No,No,Yes,No,No,0
+34,18-45,Female,No,Lagos,Yes,0,Yes,No,No,Yes,Yes,No,1
+13,5-17,Female,No,Lagos,Yes,0,Yes,Yes,No,No,No,No,1
+43,18-45,Female,No,Niger,Yes,1,No,No,No,Yes,No,Yes,1
+35,18-45,Female,No,Niger,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+32,18-45,Male,No,Kaduna,Yes,1,Yes,Yes,No,No,No,No,0
+16,5-17,Male,No,Plateau,No,2,No,No,No,No,No,No,0
+42,18-45,Female,No,Rivers,No,0,Yes,Yes,No,No,No,No,0
+12,5-17,Male,No,Benue,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+27,18-45,Male,No,Kano,Yes,0,No,Yes,No,Yes,No,Yes,1
+30,18-45,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,No,No,1
+8,5-17,Female,No,Kaduna,Yes,0,Yes,No,No,Yes,Yes,No,1
+35,18-45,Female,No,Rivers,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+6,5-17,Male,No,Benue,No,0,No,Yes,No,No,No,No,0
+30,18-45,Female,No,Kaduna,Yes,0,No,No,No,Yes,Yes,Yes,1
+16,5-17,Male,No,Enugu,No,0,No,No,No,No,No,No,0
+26,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+48,46-64,Female,No,Lagos,Yes,0,No,No,Yes,Yes,No,Yes,1
+17,5-17,Male,No,Lagos,Yes,1,Yes,No,Yes,Yes,Yes,Yes,1
+30,18-45,Male,No,Delta,Yes,5,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,No,Rivers,No,1,No,No,No,No,No,No,0
+43,18-45,Male,No,FCT,Yes,14,Yes,Yes,Yes,No,No,No,1
+21,18-45,Female,No,FCT,No,1,No,No,No,No,No,No,0
+5,5-17,Male,No,Oyo,No,1,No,Yes,No,Yes,No,No,0
+29,18-45,Male,No,Lagos,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+9,5-17,Female,No,Delta,Yes,3,Yes,Yes,Yes,No,No,No,1
+56,46-64,Female,No,Delta,Yes,0,No,Yes,Yes,Yes,No,No,1
+2,Under 5,Female,No,Benue,Yes,4,No,Yes,Yes,No,Yes,Yes,1
+39,18-45,Female,Yes,Benue,Yes,12,Yes,Yes,No,No,No,Yes,1
+37,18-45,Male,No,Kano North,No,3,No,No,No,No,No,No,0
+20,18-45,Female,No,Enugu,Yes,0,No,Yes,No,Yes,No,Yes,1
+17,5-17,Female,No,Kano North,Yes,2,Yes,No,Yes,Yes,Yes,Yes,1
+18,18-45,Male,No,Jos,No,1,No,Yes,No,No,No,No,0
+52,46-64,Female,No,Rivers,Yes,0,Yes,No,No,No,No,Yes,1
+10,5-17,Male,No,Benue,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+41,18-45,Female,No,Kano North,No,2,No,No,No,No,No,Yes,0
+75,65+,Female,No,Rivers,Yes,1,Yes,No,No,Yes,No,No,0
+20,18-45,Female,No,Plateau,No,1,Yes,Yes,No,No,No,No,0
+10,5-17,Male,No,Cross River,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+45,46-64,Male,No,Niger,Yes,2,No,No,Yes,Yes,Yes,Yes,1
+37,18-45,Male,No,Enugu,Yes,1,Yes,Yes,No,Yes,No,No,1
+40,18-45,Female,No,Delta,Yes,4,No,Yes,Yes,Yes,Yes,Yes,1
+23,18-45,Female,No,Benue,Yes,0,Yes,No,No,Yes,No,No,1
+10,5-17,Female,No,Plateau,No,1,No,No,No,No,No,No,0
+5,5-17,Female,No,Kano North,Yes,5,Yes,No,No,Yes,Yes,Yes,1
+39,18-45,Male,No,FCT,Yes,3,Yes,Yes,No,Yes,No,No,1
+35,18-45,Female,No,Oyo,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+43,18-45,Female,Yes,Kano North,No,0,No,Yes,No,No,No,No,0
+49,46-64,Female,No,Jos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+39,18-45,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,No,No,1
+85,65+,Female,No,Enugu,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+36,18-45,Male,No,Jos,No,1,No,No,No,No,Yes,No,0
+17,5-17,Female,No,Cross River,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+36,18-45,Male,No,Kano,Yes,4,No,Yes,Yes,No,No,Yes,1
+9,5-17,Female,No,Rivers,Yes,8,Yes,Yes,Yes,No,No,No,1
+38,18-45,Male,No,Lagos,Yes,1,No,Yes,Yes,Yes,Yes,Yes,1
+15,5-17,Female,No,Benue,No,1,Yes,No,No,No,No,No,0
+15,5-17,Male,No,Oyo,No,0,No,No,No,No,No,No,0
+32,18-45,Male,No,Oyo,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+1,Under 5,Male,No,Plateau,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+28,18-45,Female,No,Niger,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+29,18-45,Male,No,Kano North,No,0,No,No,Yes,Yes,No,No,0
+31,18-45,Male,No,Plateau,No,0,Yes,Yes,No,No,No,Yes,0
+13,5-17,Male,No,Lagos,Yes,5,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,No,1
+25,18-45,Female,No,Delta,Yes,0,Yes,No,No,No,Yes,Yes,1
+23,18-45,Female,No,Rivers,No,0,No,No,No,No,No,No,0
+50,46-64,Male,No,Kaduna,No,0,No,No,No,No,Yes,Yes,0
+17,5-17,Female,No,Delta,Yes,0,Yes,No,No,No,Yes,Yes,1
+35,18-45,Female,No,Kano,Yes,2,No,Yes,No,Yes,No,Yes,1
+28,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+54,46-64,Male,No,Cross River,Yes,4,Yes,Yes,No,Yes,No,No,1
+13,5-17,Male,No,Kano North,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+18,18-45,Female,No,Cross River,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+12,5-17,Female,No,Oyo,Yes,1,Yes,No,Yes,No,Yes,Yes,1
+11,5-17,Female,No,Lagos,Yes,6,No,Yes,No,Yes,Yes,No,1
+10,5-17,Male,No,Jos,No,0,No,No,No,No,No,No,0
+65,65+,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+10,5-17,Male,No,Oyo,Yes,4,Yes,No,Yes,Yes,No,No,1
+37,18-45,Male,No,Benue,Yes,2,Yes,No,Yes,Yes,No,No,1
+22,18-45,Male,No,Rivers,Yes,10,Yes,Yes,No,Yes,No,Yes,1
+36,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,No,1
+34,18-45,Female,No,Kaduna,Yes,7,No,Yes,Yes,Yes,No,Yes,1
+6,5-17,Female,No,Plateau,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+14,5-17,Male,No,Niger,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+27,18-45,Male,No,FCT,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+55,46-64,Male,No,Delta,No,0,No,No,No,Yes,No,No,0
+69,65+,Female,No,Lagos,Yes,1,No,No,Yes,Yes,Yes,Yes,1
+5,5-17,Female,No,Rivers,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+26,18-45,Female,No,Delta,Yes,1,No,No,No,Yes,Yes,Yes,1
+26,18-45,Female,Yes,Niger,No,0,No,No,No,No,No,Yes,0
+4,Under 5,Female,No,Benue,Yes,0,Yes,No,No,No,No,Yes,1
+5,5-17,Female,No,Benue,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+21,18-45,Female,Yes,Niger,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+58,46-64,Female,No,Jos,No,0,No,No,No,No,No,No,0
+33,18-45,Female,No,Plateau,Yes,5,No,No,No,No,Yes,Yes,0
+41,18-45,Male,No,Oyo,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+77,65+,Female,No,Plateau,Yes,7,Yes,No,No,Yes,Yes,No,1
+81,65+,Male,No,Jos,Yes,4,Yes,No,No,Yes,No,Yes,1
+14,5-17,Male,No,Benue,Yes,1,No,Yes,No,No,Yes,Yes,1
+33,18-45,Female,No,Enugu,Yes,2,No,Yes,No,Yes,No,Yes,1
+56,46-64,Female,No,Benue,No,0,No,Yes,No,No,No,No,0
+56,46-64,Female,No,Kano North,No,5,No,No,No,Yes,No,No,0
+38,18-45,Male,No,Lagos,No,0,Yes,Yes,No,No,No,No,0
+84,65+,Male,No,Niger,Yes,1,No,No,No,No,Yes,Yes,0
+27,18-45,Female,No,FCT,No,0,No,No,No,Yes,No,No,0
+57,46-64,Female,No,Rivers,Yes,0,No,Yes,Yes,No,No,Yes,1
+20,18-45,Male,No,Lagos,Yes,0,Yes,No,No,No,No,Yes,1
+13,5-17,Male,No,Delta,Yes,1,Yes,No,Yes,Yes,Yes,Yes,1
+55,46-64,Male,No,Kano,Yes,1,No,No,Yes,Yes,No,Yes,1
+66,65+,Male,No,Lagos,No,1,No,Yes,No,No,No,Yes,0
+18,18-45,Male,No,Kano,Yes,1,Yes,Yes,Yes,No,Yes,Yes,1
+11,5-17,Male,No,Jos,Yes,2,Yes,Yes,No,No,Yes,Yes,0
+73,65+,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+16,5-17,Male,No,Benue,Yes,0,Yes,Yes,No,No,No,Yes,1
+68,65+,Male,No,Delta,Yes,2,Yes,Yes,No,Yes,No,No,1
+6,5-17,Male,No,Niger,Yes,2,Yes,Yes,Yes,No,Yes,Yes,1
+85,65+,Male,No,Jos,No,1,No,No,No,No,No,No,0
+16,5-17,Female,No,Lagos,Yes,1,No,Yes,No,No,Yes,No,1
+16,5-17,Female,No,Lagos,Yes,7,Yes,Yes,Yes,No,No,No,1
+24,18-45,Male,No,Delta,No,1,No,Yes,No,Yes,No,No,0
+31,18-45,Female,Yes,Kano,Yes,0,Yes,No,No,No,No,Yes,1
+9,5-17,Male,No,Kano North,No,1,No,No,No,Yes,No,No,0
+15,5-17,Female,No,Delta,No,1,No,Yes,Yes,No,No,No,0
+8,5-17,Male,No,Rivers,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+13,5-17,Male,No,Jos,No,1,No,No,No,No,No,No,0
+49,46-64,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,No,No,1
+13,5-17,Female,No,Enugu,No,1,No,No,No,No,No,Yes,0
+37,18-45,Female,No,Jos,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+12,5-17,Male,No,Lagos,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+14,5-17,Female,No,Niger,No,0,No,No,No,No,No,No,0
+28,18-45,Male,No,Enugu,Yes,3,Yes,Yes,Yes,Yes,No,No,1
+17,5-17,Male,No,Benue,No,0,No,No,No,No,No,No,0
+39,18-45,Female,Yes,Jos,No,0,No,No,No,Yes,No,No,0
+28,18-45,Female,No,Enugu,Yes,3,Yes,Yes,Yes,Yes,Yes,Yes,1
+48,46-64,Female,No,Kano,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+78,65+,Male,No,Rivers,No,0,No,Yes,No,No,No,No,0
+44,18-45,Female,No,Delta,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+54,46-64,Male,No,Lagos,No,0,No,No,No,No,No,No,0
+21,18-45,Male,No,Lagos,No,0,No,No,No,No,No,No,0
+30,18-45,Male,No,Niger,Yes,0,Yes,No,Yes,No,No,No,1
+28,18-45,Female,No,Lagos,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+11,5-17,Male,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+52,46-64,Female,No,Niger,Yes,3,Yes,Yes,No,Yes,No,No,1
+5,5-17,Male,No,Lagos,Yes,6,Yes,No,Yes,Yes,No,Yes,1
+45,46-64,Male,No,Delta,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+35,18-45,Female,No,Cross River,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+22,18-45,Male,No,Cross River,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+56,46-64,Female,No,Oyo,No,0,No,No,No,No,No,No,0
+7,5-17,Female,No,Cross River,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+45,46-64,Male,No,Kaduna,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+30,18-45,Male,No,Plateau,No,0,No,Yes,No,No,Yes,No,0
+36,18-45,Male,No,Plateau,No,0,No,Yes,No,Yes,No,No,0
+0,Under 5,Female,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+32,18-45,Female,Yes,Delta,Yes,5,Yes,Yes,Yes,Yes,No,Yes,1
+24,18-45,Male,No,Benue,Yes,3,Yes,No,No,No,No,No,1
+69,65+,Female,No,Kano,Yes,7,Yes,Yes,Yes,Yes,No,No,1
+19,18-45,Male,No,Benue,Yes,13,Yes,No,No,Yes,No,No,1
+10,5-17,Female,No,Rivers,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+13,5-17,Male,No,Jos,No,0,No,Yes,No,No,No,No,0
+50,46-64,Female,No,Kano,Yes,4,No,Yes,No,Yes,No,No,1
+55,46-64,Male,No,FCT,Yes,1,No,Yes,Yes,No,No,Yes,0
+36,18-45,Female,Yes,Rivers,Yes,1,Yes,No,No,Yes,No,Yes,1
+15,5-17,Female,Yes,Enugu,Yes,5,Yes,No,Yes,Yes,No,Yes,1
+25,18-45,Male,No,Jos,No,1,No,No,No,No,No,No,0
+10,5-17,Male,No,Kano North,Yes,9,Yes,No,Yes,Yes,Yes,Yes,1
+32,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+42,18-45,Male,No,Lagos,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+22,18-45,Male,No,Kano North,No,0,No,No,No,Yes,Yes,No,0
+10,5-17,Male,No,Delta,No,0,No,No,No,Yes,No,No,0
+20,18-45,Male,No,Lagos,Yes,0,Yes,Yes,No,No,Yes,No,1
+54,46-64,Female,No,Niger,Yes,3,No,Yes,No,No,Yes,Yes,1
+50,46-64,Male,No,FCT,No,0,No,No,No,No,No,No,0
+12,5-17,Female,No,Enugu,Yes,3,Yes,Yes,No,No,Yes,No,1
+20,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,No,Yes,No,1
+24,18-45,Male,No,Oyo,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+24,18-45,Female,No,Plateau,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+36,18-45,Female,No,Cross River,No,1,No,Yes,No,No,No,No,0
+54,46-64,Male,No,Niger,Yes,0,No,Yes,Yes,No,No,No,1
+50,46-64,Female,No,Delta,Yes,2,Yes,Yes,No,No,Yes,No,1
+10,5-17,Male,No,Lagos,Yes,0,Yes,No,No,No,Yes,Yes,1
+10,5-17,Female,No,Rivers,Yes,0,Yes,No,No,No,No,Yes,1
+10,5-17,Male,No,Enugu,Yes,11,Yes,No,Yes,Yes,Yes,No,1
+18,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+49,46-64,Male,No,Kano North,No,1,No,No,No,No,No,No,0
+34,18-45,Female,No,Rivers,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+6,5-17,Female,No,Enugu,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+63,46-64,Female,No,Kaduna,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+22,18-45,Male,No,Delta,No,0,No,No,No,No,No,No,0
+44,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+26,18-45,Male,No,Benue,Yes,0,Yes,No,Yes,Yes,Yes,No,1
+5,5-17,Male,No,Plateau,No,0,Yes,No,Yes,No,No,No,0
+79,65+,Female,No,Jos,Yes,1,Yes,Yes,No,No,No,No,0
+53,46-64,Female,No,Jos,No,0,No,No,No,No,No,No,0
+54,46-64,Female,No,Plateau,No,1,No,No,No,No,Yes,No,0
+70,65+,Female,No,Plateau,Yes,3,Yes,Yes,Yes,No,Yes,No,1
+26,18-45,Female,No,Kano North,Yes,1,No,No,No,No,Yes,No,0
+38,18-45,Male,No,Kaduna,Yes,0,Yes,No,Yes,Yes,No,No,1
+35,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,No,No,1
+10,5-17,Female,No,Oyo,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+30,18-45,Male,No,Benue,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+54,46-64,Female,No,Kano,No,0,No,Yes,No,No,No,No,0
+27,18-45,Female,No,Enugu,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+50,46-64,Female,No,Kaduna,No,3,No,No,No,No,No,No,0
+73,65+,Male,No,Jos,No,0,No,No,No,No,No,No,0
+16,5-17,Male,No,Plateau,Yes,2,Yes,No,No,No,Yes,Yes,0
+26,18-45,Male,No,Plateau,No,0,Yes,No,No,Yes,No,No,0
+21,18-45,Female,No,Niger,Yes,1,Yes,No,No,No,Yes,Yes,1
+37,18-45,Female,No,Kaduna,Yes,1,Yes,No,Yes,Yes,No,Yes,1
+51,46-64,Female,No,Delta,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+13,5-17,Female,No,Lagos,Yes,0,No,Yes,No,Yes,Yes,No,1
+17,5-17,Female,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+15,5-17,Female,No,Plateau,No,2,No,No,No,No,No,No,0
+16,5-17,Male,No,Benue,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+38,18-45,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+27,18-45,Female,Yes,FCT,Yes,1,Yes,Yes,Yes,No,No,No,1
+15,5-17,Male,No,Kano,No,1,No,No,No,No,No,No,0
+17,5-17,Female,No,Benue,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+33,18-45,Male,No,Cross River,Yes,4,Yes,No,No,No,Yes,No,1
+34,18-45,Male,No,Kano North,Yes,1,No,Yes,No,Yes,No,No,0
+35,18-45,Female,No,Kano,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+69,65+,Male,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+24,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+41,18-45,Female,No,Cross River,Yes,7,Yes,No,No,No,Yes,Yes,1
+51,46-64,Male,No,Rivers,Yes,2,Yes,Yes,Yes,Yes,Yes,Yes,1
+35,18-45,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+21,18-45,Male,No,Kano,Yes,0,No,No,Yes,Yes,Yes,No,1
+26,18-45,Female,No,Niger,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+51,46-64,Male,No,Delta,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+25,18-45,Female,No,Oyo,No,0,No,No,No,No,No,No,0
+49,46-64,Male,No,Niger,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+24,18-45,Male,No,Kano,No,2,Yes,No,No,Yes,No,No,0
+46,46-64,Male,No,Kano North,No,1,No,No,No,No,Yes,No,0
+6,5-17,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+8,5-17,Male,No,Kaduna,Yes,4,No,No,Yes,Yes,No,Yes,1
+30,18-45,Male,No,Plateau,Yes,0,Yes,Yes,No,No,Yes,Yes,0
+40,18-45,Male,No,Niger,No,0,No,No,No,Yes,Yes,No,0
+18,18-45,Male,No,Cross River,Yes,1,Yes,No,Yes,No,Yes,No,1
+11,5-17,Female,No,Oyo,Yes,2,Yes,No,No,No,Yes,No,1
+20,18-45,Male,No,Enugu,No,0,Yes,No,No,No,No,Yes,0
+29,18-45,Male,No,Kano North,No,0,No,No,No,Yes,No,No,0
+9,5-17,Female,No,Rivers,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+45,46-64,Female,No,FCT,No,0,No,No,No,No,No,No,0
+73,65+,Male,No,Cross River,No,1,No,No,No,No,No,No,0
+30,18-45,Male,No,FCT,No,0,No,No,No,Yes,No,No,0
+33,18-45,Male,No,Kano North,No,0,No,No,Yes,No,No,No,0
+10,5-17,Male,No,Lagos,Yes,0,No,Yes,Yes,No,Yes,Yes,1
+7,5-17,Male,No,Enugu,Yes,0,No,Yes,Yes,No,No,Yes,1
+30,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+47,46-64,Male,No,Niger,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+53,46-64,Male,No,Niger,No,1,No,No,No,No,Yes,No,0
+47,46-64,Male,No,FCT,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+25,18-45,Female,No,Delta,Yes,3,Yes,No,Yes,No,No,Yes,1
+18,18-45,Female,No,Kano,Yes,3,No,Yes,No,Yes,No,Yes,0
+30,18-45,Male,No,Cross River,Yes,0,No,Yes,No,Yes,No,Yes,1
+85,65+,Male,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+24,18-45,Male,No,Oyo,No,1,No,No,No,No,No,No,0
+60,46-64,Male,No,Kaduna,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+23,18-45,Female,No,Niger,Yes,0,Yes,Yes,No,No,No,No,1
+59,46-64,Male,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,No,Kano North,No,2,Yes,No,No,Yes,No,No,0
+46,46-64,Male,No,Niger,Yes,3,Yes,No,No,Yes,Yes,Yes,1
+7,5-17,Female,No,Kaduna,Yes,6,No,Yes,No,Yes,Yes,No,1
+37,18-45,Male,No,Lagos,Yes,0,Yes,No,No,Yes,No,Yes,1
+51,46-64,Male,No,Cross River,Yes,1,Yes,No,No,Yes,Yes,No,1
+47,46-64,Female,No,Cross River,Yes,2,No,Yes,No,Yes,Yes,Yes,1
+22,18-45,Male,No,Delta,No,0,No,Yes,Yes,No,Yes,No,0
+11,5-17,Female,No,FCT,Yes,1,No,Yes,No,Yes,Yes,No,0
+54,46-64,Male,No,Enugu,Yes,0,Yes,No,Yes,Yes,No,No,1
+4,Under 5,Female,No,Rivers,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+34,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+36,18-45,Female,No,Kano,Yes,3,Yes,No,Yes,Yes,No,Yes,1
+6,5-17,Female,No,Benue,Yes,2,No,Yes,Yes,Yes,Yes,No,1
+11,5-17,Male,No,Cross River,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+44,18-45,Male,No,Rivers,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+55,46-64,Male,No,Benue,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+28,18-45,Male,No,Kaduna,No,0,No,Yes,No,Yes,No,No,0
+15,5-17,Male,No,Niger,Yes,4,Yes,No,No,Yes,Yes,Yes,1
+8,5-17,Female,No,Cross River,Yes,3,Yes,Yes,No,No,No,No,1
+67,65+,Female,No,Rivers,Yes,0,Yes,No,Yes,Yes,No,No,1
+9,5-17,Female,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+5,5-17,Male,No,Oyo,Yes,5,No,Yes,No,Yes,Yes,No,1
+32,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+38,18-45,Male,No,Benue,Yes,5,Yes,Yes,No,Yes,No,Yes,1
+11,5-17,Male,No,Niger,Yes,2,Yes,Yes,No,No,No,No,1
+43,18-45,Female,Yes,Lagos,Yes,4,Yes,No,No,Yes,No,Yes,1
+30,18-45,Male,No,Benue,Yes,5,Yes,Yes,No,No,Yes,Yes,1
+85,65+,Male,No,FCT,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+10,5-17,Male,No,Benue,No,0,No,No,No,No,Yes,No,0
+26,18-45,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+46,46-64,Male,No,Plateau,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+85,65+,Male,No,Jos,No,0,Yes,No,No,Yes,No,No,0
+22,18-45,Male,No,Kano,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+11,5-17,Female,No,Benue,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+25,18-45,Male,No,Niger,Yes,9,Yes,Yes,No,No,No,Yes,1
+20,18-45,Female,No,Delta,No,2,Yes,Yes,No,No,No,No,0
+30,18-45,Female,No,Cross River,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+24,18-45,Female,No,Kaduna,Yes,2,No,Yes,Yes,No,No,Yes,1
+11,5-17,Male,No,Kano North,No,0,No,No,No,Yes,No,No,0
+32,18-45,Male,No,Enugu,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+32,18-45,Male,No,Jos,No,0,No,No,No,Yes,No,No,0
+63,46-64,Male,No,Lagos,Yes,2,Yes,Yes,Yes,No,Yes,Yes,1
+33,18-45,Female,No,Delta,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+10,5-17,Female,No,Kano North,No,0,No,Yes,No,Yes,No,No,0
+53,46-64,Female,No,Oyo,No,0,No,No,No,No,No,No,0
+47,46-64,Female,No,FCT,No,0,No,No,No,Yes,No,No,0
+14,5-17,Female,No,Cross River,Yes,7,No,No,No,Yes,No,Yes,1
+13,5-17,Male,No,Plateau,No,0,No,Yes,No,No,No,No,0
+48,46-64,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+23,18-45,Female,No,Delta,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+9,5-17,Male,No,Kano North,No,0,No,No,Yes,Yes,No,No,0
+28,18-45,Female,No,Lagos,No,1,No,No,Yes,No,No,No,0
+7,5-17,Female,No,Oyo,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+39,18-45,Male,No,Enugu,No,4,No,Yes,No,Yes,No,No,0
+9,5-17,Female,No,Niger,Yes,2,Yes,No,No,No,No,No,1
+29,18-45,Male,No,Enugu,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+53,46-64,Male,No,Benue,Yes,2,Yes,No,No,No,No,Yes,1
+30,18-45,Male,No,Kano North,Yes,5,Yes,No,Yes,Yes,No,Yes,1
+35,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+56,46-64,Female,No,FCT,No,0,No,Yes,No,No,Yes,Yes,0
+18,18-45,Female,No,Enugu,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+23,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+40,18-45,Female,No,Cross River,Yes,0,No,Yes,Yes,No,No,Yes,1
+12,5-17,Male,No,Plateau,No,0,Yes,No,No,No,No,No,0
+27,18-45,Female,No,Rivers,Yes,0,No,No,Yes,Yes,No,Yes,0
+21,18-45,Male,No,Delta,Yes,0,Yes,No,Yes,Yes,Yes,No,1
+15,5-17,Male,No,Kano,Yes,1,Yes,No,No,No,Yes,Yes,1
+77,65+,Male,No,Kano,Yes,0,No,Yes,Yes,Yes,No,No,1
+24,18-45,Male,No,Lagos,Yes,5,Yes,Yes,Yes,Yes,Yes,No,1
+17,5-17,Male,No,Cross River,No,0,No,Yes,No,Yes,No,No,0
+6,5-17,Female,No,FCT,No,0,No,No,No,Yes,No,No,0
+22,18-45,Female,No,Jos,Yes,0,No,Yes,No,Yes,No,Yes,1
+13,5-17,Male,No,Kano,Yes,2,No,No,No,No,No,Yes,0
+14,5-17,Female,No,Rivers,Yes,1,No,Yes,No,No,Yes,Yes,1
+42,18-45,Female,No,Cross River,Yes,0,Yes,Yes,Yes,No,No,No,1
+22,18-45,Female,No,Kaduna,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+4,Under 5,Male,No,FCT,No,0,No,No,No,No,Yes,No,0
+31,18-45,Male,No,Oyo,No,0,No,No,Yes,No,No,No,0
+6,5-17,Female,No,Enugu,No,0,No,No,No,No,No,No,0
+17,5-17,Male,No,Kano North,Yes,5,Yes,No,No,Yes,No,Yes,0
+23,18-45,Male,No,Delta,Yes,2,Yes,Yes,Yes,Yes,Yes,Yes,1
+36,18-45,Female,No,Rivers,No,2,Yes,No,No,No,No,Yes,0
+25,18-45,Female,Yes,Enugu,Yes,0,No,Yes,No,No,No,Yes,1
+11,5-17,Female,No,Cross River,No,1,Yes,No,Yes,No,No,No,0
+9,5-17,Male,No,Benue,Yes,1,No,No,No,Yes,Yes,Yes,1
+52,46-64,Female,No,FCT,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+33,18-45,Female,No,Cross River,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+18,18-45,Male,No,Kano,Yes,0,Yes,No,No,Yes,No,Yes,1
+9,5-17,Female,No,Oyo,Yes,0,No,Yes,Yes,Yes,No,Yes,1
+47,46-64,Female,No,Niger,Yes,1,Yes,No,No,No,Yes,No,1
+35,18-45,Female,No,Oyo,Yes,2,No,Yes,Yes,Yes,No,No,1
+27,18-45,Female,No,Oyo,Yes,1,Yes,Yes,No,No,No,No,1
+85,65+,Female,No,Enugu,Yes,2,Yes,No,No,Yes,No,Yes,1
+34,18-45,Female,Yes,Lagos,Yes,1,Yes,No,No,Yes,No,Yes,1
+20,18-45,Male,No,Delta,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+36,18-45,Female,No,Lagos,Yes,0,Yes,No,No,Yes,No,Yes,1
+16,5-17,Male,No,Delta,Yes,0,Yes,No,Yes,No,Yes,No,1
+1,Under 5,Female,No,Jos,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+22,18-45,Male,No,Niger,No,1,No,No,No,No,No,No,0
+22,18-45,Female,No,Kano,Yes,3,Yes,No,No,Yes,Yes,Yes,1
+17,5-17,Male,No,FCT,No,2,No,No,No,No,Yes,No,0
+85,65+,Male,No,Delta,No,3,No,Yes,No,No,No,No,0
+22,18-45,Male,No,Delta,Yes,3,No,No,No,No,Yes,No,1
+20,18-45,Male,No,Oyo,No,0,No,Yes,No,Yes,No,No,0
+28,18-45,Female,No,Plateau,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+37,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+50,46-64,Female,No,Kano,Yes,5,Yes,Yes,No,No,No,No,1
+18,18-45,Female,No,Lagos,Yes,2,No,Yes,Yes,No,No,No,1
+85,65+,Female,No,Kano,Yes,1,No,No,No,Yes,Yes,No,1
+5,5-17,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+18,18-45,Male,No,Lagos,No,0,No,No,No,No,No,Yes,0
+15,5-17,Female,No,FCT,No,1,No,No,No,No,No,No,0
+22,18-45,Female,No,Niger,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+20,18-45,Male,No,Enugu,No,2,Yes,No,No,Yes,No,No,0
+25,18-45,Male,No,Delta,No,2,No,No,No,No,No,No,0
+6,5-17,Male,No,Rivers,Yes,4,Yes,No,Yes,Yes,Yes,No,1
+31,18-45,Female,No,Lagos,No,0,Yes,No,No,No,No,Yes,0
+85,65+,Female,No,Plateau,No,3,No,Yes,No,No,No,No,0
+32,18-45,Female,No,Niger,Yes,0,No,Yes,No,No,Yes,No,1
+20,18-45,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+17,5-17,Male,No,Kano,Yes,0,Yes,No,No,Yes,No,Yes,1
+18,18-45,Male,No,Kano,No,0,Yes,No,No,No,Yes,No,0
+24,18-45,Female,No,Jos,Yes,2,No,Yes,No,Yes,No,No,0
+40,18-45,Female,Yes,Kano North,Yes,2,Yes,Yes,No,No,No,Yes,1
+13,5-17,Female,No,Kaduna,Yes,3,Yes,Yes,No,Yes,No,No,1
+43,18-45,Female,No,Rivers,Yes,0,No,No,No,Yes,Yes,No,0
+35,18-45,Female,No,Oyo,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+12,5-17,Female,No,Kaduna,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+38,18-45,Male,No,Cross River,No,0,No,No,No,No,No,No,0
+50,46-64,Male,No,Rivers,Yes,1,Yes,Yes,No,No,No,No,1
+49,46-64,Male,No,Kano North,Yes,1,Yes,Yes,No,No,No,No,0
+17,5-17,Male,No,Enugu,Yes,0,Yes,Yes,Yes,No,No,No,1
+16,5-17,Female,No,FCT,No,4,Yes,Yes,No,No,No,No,0
+20,18-45,Female,Yes,Niger,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+73,65+,Male,No,Kano North,Yes,2,Yes,Yes,No,Yes,No,No,1
+21,18-45,Male,No,Kano North,No,3,Yes,No,No,No,Yes,No,0
+65,65+,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+66,65+,Male,No,Cross River,Yes,5,Yes,Yes,Yes,Yes,No,No,1
+16,5-17,Male,No,Lagos,Yes,4,Yes,Yes,No,No,No,Yes,1
+33,18-45,Male,No,Oyo,Yes,0,Yes,Yes,No,No,No,Yes,1
+20,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+5,5-17,Female,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+15,5-17,Female,No,Enugu,No,1,No,No,No,No,Yes,No,0
+12,5-17,Female,No,Benue,No,1,No,No,No,Yes,No,No,0
+14,5-17,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+12,5-17,Female,No,Oyo,Yes,3,Yes,Yes,Yes,Yes,Yes,Yes,1
+37,18-45,Male,No,Kano,No,0,No,No,No,No,No,No,0
+15,5-17,Male,No,Kano North,Yes,4,Yes,Yes,No,Yes,No,No,1
+26,18-45,Male,No,Rivers,Yes,1,No,Yes,No,No,No,No,0
+31,18-45,Male,No,Benue,Yes,9,Yes,No,Yes,No,No,No,1
+24,18-45,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+41,18-45,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,No,No,1
+18,18-45,Female,No,Rivers,Yes,7,Yes,Yes,No,Yes,Yes,Yes,1
+41,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+26,18-45,Male,No,Kaduna,Yes,3,Yes,No,Yes,No,Yes,Yes,1
+42,18-45,Male,No,Benue,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+11,5-17,Male,No,Benue,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+32,18-45,Male,No,Lagos,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Lagos,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+49,46-64,Male,No,Lagos,No,2,No,No,No,No,No,No,0
+24,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+55,46-64,Female,No,Lagos,Yes,6,Yes,Yes,Yes,No,No,No,1
+85,65+,Female,No,Kaduna,Yes,2,No,No,No,No,No,Yes,1
+11,5-17,Female,No,Oyo,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+8,5-17,Male,No,Niger,Yes,0,No,Yes,Yes,No,No,Yes,1
+53,46-64,Male,No,Jos,No,0,No,Yes,No,No,No,Yes,0
+14,5-17,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,No,No,1
+13,5-17,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+24,18-45,Female,No,Delta,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+11,5-17,Male,No,Kano,Yes,11,Yes,Yes,Yes,Yes,No,Yes,1
+32,18-45,Male,No,Kaduna,No,0,No,No,No,No,No,No,0
+4,Under 5,Female,No,Delta,Yes,8,Yes,Yes,No,No,No,No,1
+82,65+,Male,No,Oyo,Yes,0,No,No,No,No,No,No,0
+23,18-45,Female,No,Enugu,No,0,No,No,No,Yes,No,No,0
+17,5-17,Female,No,Rivers,Yes,5,Yes,Yes,Yes,No,Yes,Yes,1
+10,5-17,Male,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,Yes,Niger,Yes,10,Yes,Yes,No,No,Yes,Yes,1
+11,5-17,Male,No,Delta,Yes,0,No,No,No,No,No,No,0
+40,18-45,Female,No,Cross River,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+34,18-45,Male,No,Oyo,No,0,No,No,No,Yes,No,No,0
+19,18-45,Female,No,Niger,Yes,2,No,Yes,No,Yes,No,Yes,1
+85,65+,Female,No,Oyo,Yes,2,No,No,No,No,Yes,Yes,1
+25,18-45,Male,No,Kano North,Yes,1,Yes,Yes,Yes,No,Yes,No,1
+23,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+2,Under 5,Female,No,Lagos,No,0,Yes,No,No,No,No,No,0
+62,46-64,Female,No,Benue,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+21,18-45,Male,No,Plateau,Yes,7,No,Yes,No,Yes,Yes,Yes,1
+1,Under 5,Female,No,Delta,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+61,46-64,Male,No,Lagos,Yes,2,Yes,No,No,Yes,Yes,Yes,1
+43,18-45,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+16,5-17,Female,Yes,Rivers,Yes,2,Yes,No,Yes,Yes,Yes,No,1
+28,18-45,Male,No,Kano North,No,1,No,No,No,No,No,No,0
+56,46-64,Male,No,Kano North,No,0,No,No,No,No,Yes,No,0
+32,18-45,Female,Yes,Rivers,No,0,Yes,No,No,No,No,No,0
+7,5-17,Male,No,Rivers,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+22,18-45,Male,No,Jos,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+74,65+,Male,No,Jos,No,1,No,No,No,No,No,No,0
+12,5-17,Female,No,Kano North,No,0,No,No,Yes,No,No,No,0
+39,18-45,Female,No,Rivers,Yes,9,Yes,No,No,Yes,No,No,1
+9,5-17,Male,No,Plateau,Yes,1,No,Yes,No,Yes,No,Yes,1
+35,18-45,Male,No,Jos,No,0,Yes,No,No,Yes,No,No,0
+13,5-17,Female,No,Rivers,Yes,6,Yes,No,No,Yes,No,No,1
+14,5-17,Male,No,Rivers,Yes,0,No,No,No,Yes,Yes,Yes,1
+45,46-64,Male,No,Jos,Yes,4,No,Yes,No,No,No,Yes,0
+3,Under 5,Male,No,FCT,Yes,3,Yes,No,No,Yes,No,No,1
+62,46-64,Male,No,Delta,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+35,18-45,Female,No,Rivers,Yes,1,Yes,No,No,No,Yes,No,1
+8,5-17,Male,No,Jos,Yes,1,Yes,Yes,No,No,No,No,0
+9,5-17,Female,No,Kano,Yes,0,Yes,No,No,No,No,No,1
+16,5-17,Female,No,Rivers,Yes,2,No,Yes,Yes,No,No,Yes,1
+67,65+,Female,No,Plateau,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+22,18-45,Male,No,Kano,Yes,2,Yes,No,No,No,Yes,No,1
+42,18-45,Female,No,Plateau,Yes,0,Yes,Yes,No,Yes,No,Yes,0
+32,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+67,65+,Female,No,Rivers,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+21,18-45,Male,No,Benue,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+51,46-64,Male,No,Jos,Yes,0,No,Yes,No,No,No,Yes,0
+11,5-17,Male,No,Delta,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+19,18-45,Female,Yes,Kaduna,Yes,9,No,Yes,No,Yes,Yes,Yes,1
+36,18-45,Female,Yes,Benue,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+23,18-45,Male,No,Lagos,No,0,No,No,No,Yes,No,No,0
+18,18-45,Female,No,Jos,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+11,5-17,Male,No,FCT,No,0,No,No,No,No,No,No,0
+55,46-64,Male,No,FCT,No,0,No,No,No,No,Yes,No,0
+26,18-45,Male,No,Kano,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+48,46-64,Female,No,Oyo,Yes,7,Yes,No,No,Yes,No,No,1
+26,18-45,Female,No,Kaduna,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+5,5-17,Female,No,Lagos,Yes,3,Yes,No,No,Yes,Yes,No,1
+18,18-45,Female,No,FCT,No,4,No,No,No,No,No,No,0
+13,5-17,Female,No,Plateau,Yes,1,Yes,Yes,No,Yes,No,No,1
+60,46-64,Male,No,Delta,Yes,0,Yes,No,Yes,No,No,Yes,1
+27,18-45,Female,No,Plateau,No,1,No,No,No,No,No,No,0
+12,5-17,Male,No,Kaduna,Yes,0,No,No,No,Yes,No,Yes,0
+24,18-45,Female,No,Rivers,Yes,13,Yes,No,Yes,No,Yes,Yes,1
+33,18-45,Female,No,Enugu,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+38,18-45,Male,No,Kano,Yes,9,Yes,Yes,Yes,Yes,No,Yes,1
+20,18-45,Male,No,Delta,Yes,1,Yes,No,No,Yes,No,No,1
+52,46-64,Male,No,Kano North,Yes,9,Yes,Yes,No,Yes,No,No,1
+40,18-45,Female,No,Lagos,Yes,6,Yes,Yes,Yes,Yes,Yes,No,1
+21,18-45,Male,No,Kaduna,Yes,7,Yes,No,No,No,No,Yes,1
+35,18-45,Male,No,Benue,No,0,No,No,No,Yes,No,No,0
+77,65+,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+25,18-45,Male,No,Jos,No,1,No,Yes,Yes,No,No,No,0
+12,5-17,Male,No,Cross River,Yes,0,Yes,Yes,No,No,No,Yes,1
+21,18-45,Female,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+18,18-45,Female,No,Niger,Yes,1,Yes,Yes,No,No,No,No,1
+17,5-17,Male,No,Oyo,Yes,6,Yes,Yes,Yes,No,No,Yes,1
+50,46-64,Male,No,Kano North,No,0,No,Yes,No,No,No,Yes,0
+27,18-45,Female,No,Rivers,Yes,4,No,Yes,No,Yes,No,Yes,1
+19,18-45,Male,No,Cross River,Yes,5,Yes,No,No,No,Yes,Yes,1
+32,18-45,Male,No,Kaduna,Yes,4,No,Yes,Yes,Yes,Yes,No,1
+82,65+,Male,No,Oyo,Yes,3,Yes,No,Yes,No,Yes,Yes,1
+35,18-45,Female,No,Cross River,Yes,1,No,Yes,No,No,No,No,0
+18,18-45,Female,No,Enugu,No,0,No,No,No,No,Yes,No,0
+23,18-45,Female,No,Kaduna,Yes,2,No,Yes,No,Yes,Yes,Yes,1
+28,18-45,Male,No,Delta,Yes,3,Yes,No,No,No,Yes,Yes,1
+38,18-45,Male,No,FCT,Yes,3,No,No,No,Yes,No,Yes,0
+19,18-45,Male,No,FCT,No,1,Yes,No,No,No,No,No,0
+30,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+35,18-45,Male,No,Kaduna,No,0,No,Yes,No,No,Yes,No,0
+0,Under 5,Male,No,Jos,No,0,No,Yes,No,No,No,No,0
+57,46-64,Male,No,Kano North,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+33,18-45,Female,No,Benue,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+27,18-45,Female,Yes,Delta,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+38,18-45,Male,No,Niger,Yes,11,Yes,Yes,Yes,Yes,No,Yes,1
+37,18-45,Female,Yes,Delta,Yes,0,Yes,Yes,No,Yes,No,No,1
+11,5-17,Female,No,Rivers,Yes,6,Yes,Yes,No,No,No,Yes,1
+22,18-45,Female,No,Delta,Yes,1,Yes,No,No,No,Yes,Yes,1
+21,18-45,Male,No,FCT,No,0,Yes,No,No,No,No,No,0
+41,18-45,Female,No,Rivers,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+39,18-45,Female,No,Jos,No,0,No,Yes,No,Yes,No,No,0
+35,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,No,1
+46,46-64,Male,No,Kaduna,Yes,0,No,No,Yes,Yes,No,No,1
+12,5-17,Female,No,Cross River,Yes,4,Yes,Yes,Yes,Yes,No,Yes,1
+28,18-45,Female,No,Jos,Yes,0,No,No,No,Yes,Yes,Yes,0
+11,5-17,Male,No,Kaduna,Yes,6,Yes,Yes,Yes,Yes,Yes,Yes,1
+27,18-45,Female,No,Jos,No,1,No,No,Yes,No,No,No,0
+73,65+,Female,No,Plateau,No,0,No,Yes,Yes,No,No,No,0
+30,18-45,Male,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+3,Under 5,Male,No,FCT,No,2,Yes,Yes,No,No,No,No,0
+13,5-17,Female,No,Plateau,No,0,No,Yes,No,No,No,No,0
+12,5-17,Female,No,Lagos,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+26,18-45,Female,No,Lagos,Yes,3,Yes,Yes,Yes,Yes,No,No,1
+47,46-64,Male,No,Kano,Yes,1,Yes,Yes,No,No,Yes,No,1
+85,65+,Female,No,Niger,Yes,2,No,Yes,Yes,Yes,No,Yes,1
+27,18-45,Male,No,Kano North,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+32,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+40,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,No,1
+32,18-45,Female,No,Enugu,No,0,No,No,No,Yes,No,No,0
+46,46-64,Male,No,Plateau,No,3,No,No,No,Yes,No,No,0
+27,18-45,Male,No,Benue,Yes,2,Yes,Yes,No,No,No,Yes,1
+26,18-45,Female,No,Lagos,Yes,5,No,Yes,No,No,Yes,No,1
+45,46-64,Female,No,Enugu,Yes,7,Yes,Yes,No,Yes,No,No,1
+17,5-17,Male,No,Enugu,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+8,5-17,Male,No,Rivers,Yes,11,Yes,Yes,No,Yes,No,Yes,1
+24,18-45,Female,No,Kano,Yes,3,No,Yes,Yes,No,No,No,1
+25,18-45,Female,No,Kano North,No,1,No,No,No,No,No,No,0
+30,18-45,Male,No,Kano,Yes,1,Yes,No,Yes,No,No,No,1
+37,18-45,Male,No,Jos,Yes,7,Yes,Yes,Yes,Yes,Yes,No,1
+46,46-64,Male,No,Delta,Yes,2,Yes,Yes,No,Yes,No,No,1
+37,18-45,Female,No,Oyo,No,0,Yes,Yes,No,No,No,No,0
+20,18-45,Male,No,Enugu,Yes,5,Yes,Yes,Yes,Yes,No,No,1
+17,5-17,Male,No,Rivers,Yes,1,No,Yes,Yes,No,No,Yes,1
+28,18-45,Female,No,Oyo,Yes,1,Yes,No,No,Yes,No,No,1
+61,46-64,Female,No,Plateau,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+27,18-45,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+27,18-45,Male,No,Kaduna,Yes,1,Yes,Yes,No,No,No,Yes,1
+15,5-17,Female,No,Kano,Yes,3,No,Yes,No,Yes,Yes,Yes,1
+43,18-45,Male,No,Plateau,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+21,18-45,Male,No,Enugu,Yes,4,Yes,No,No,Yes,Yes,Yes,1
+8,5-17,Female,No,Lagos,Yes,0,No,Yes,Yes,Yes,No,Yes,1
+27,18-45,Male,No,Lagos,No,1,No,No,No,No,No,No,0
+11,5-17,Female,No,Plateau,Yes,1,Yes,No,No,No,No,Yes,0
+74,65+,Female,No,Cross River,Yes,0,Yes,No,No,Yes,Yes,No,1
+40,18-45,Male,No,Cross River,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+13,5-17,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+38,18-45,Male,No,Kaduna,Yes,6,Yes,Yes,Yes,No,Yes,Yes,1
+16,5-17,Female,No,Enugu,Yes,2,Yes,No,No,Yes,No,Yes,1
+14,5-17,Female,No,Oyo,Yes,1,No,Yes,Yes,No,No,No,1
+68,65+,Female,No,Rivers,Yes,0,Yes,Yes,No,Yes,No,No,1
+35,18-45,Male,No,FCT,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+9,5-17,Female,No,Plateau,No,1,No,No,No,Yes,No,No,0
+53,46-64,Male,No,Delta,Yes,6,Yes,Yes,No,Yes,Yes,Yes,1
+13,5-17,Male,No,Lagos,Yes,2,No,Yes,No,Yes,Yes,Yes,1
+22,18-45,Female,No,Enugu,Yes,4,No,Yes,No,Yes,Yes,Yes,1
+59,46-64,Female,No,Kano North,Yes,4,No,Yes,No,Yes,Yes,Yes,1
+81,65+,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+53,46-64,Female,No,Kano,Yes,1,Yes,Yes,No,No,Yes,No,1
+83,65+,Female,No,Delta,No,0,No,No,Yes,No,No,No,0
+25,18-45,Male,No,Kaduna,Yes,4,No,Yes,No,Yes,Yes,Yes,1
+10,5-17,Female,No,Kano North,No,1,No,Yes,No,No,No,No,0
+19,18-45,Male,No,Jos,Yes,0,Yes,No,Yes,Yes,Yes,No,0
+9,5-17,Male,No,Niger,Yes,0,Yes,Yes,Yes,No,No,No,1
+9,5-17,Female,No,Enugu,Yes,3,Yes,No,No,Yes,No,No,0
+35,18-45,Male,No,Oyo,Yes,1,Yes,Yes,No,Yes,No,No,1
+48,46-64,Male,No,Oyo,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+73,65+,Male,No,Kaduna,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+9,5-17,Male,No,Delta,Yes,1,Yes,Yes,No,No,No,Yes,1
+29,18-45,Female,No,Delta,No,1,No,No,No,Yes,No,No,0
+37,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,No,Yes,No,1
+28,18-45,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+50,46-64,Male,No,Kaduna,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+79,65+,Female,No,Niger,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+28,18-45,Female,Yes,Niger,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+10,5-17,Female,No,Benue,Yes,10,Yes,Yes,Yes,Yes,Yes,Yes,1
+21,18-45,Female,No,Oyo,Yes,6,Yes,Yes,No,Yes,No,No,1
+16,5-17,Female,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+11,5-17,Male,No,Plateau,Yes,1,Yes,Yes,No,No,No,Yes,1
+12,5-17,Female,No,Delta,Yes,8,Yes,Yes,Yes,No,Yes,Yes,1
+51,46-64,Male,No,Rivers,No,2,Yes,No,No,No,No,No,0
+55,46-64,Female,No,FCT,No,0,No,No,No,No,Yes,Yes,0
+26,18-45,Female,No,Jos,Yes,0,Yes,No,No,Yes,No,Yes,0
+70,65+,Male,No,Benue,Yes,5,Yes,Yes,Yes,No,No,No,1
+46,46-64,Female,No,Plateau,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+49,46-64,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+20,18-45,Male,No,Cross River,Yes,3,No,No,No,No,No,No,0
+39,18-45,Female,No,Benue,Yes,7,Yes,No,No,Yes,No,No,1
+10,5-17,Female,No,Benue,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+7,5-17,Female,No,Oyo,No,0,No,Yes,No,Yes,No,No,0
+85,65+,Female,No,Lagos,No,1,No,No,No,No,Yes,No,0
+24,18-45,Female,No,Kaduna,Yes,5,Yes,No,No,Yes,No,No,1
+36,18-45,Female,Yes,Niger,Yes,9,No,Yes,No,No,No,No,1
+39,18-45,Male,No,Lagos,Yes,0,Yes,No,No,Yes,No,Yes,1
+50,46-64,Female,No,Kano North,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+38,18-45,Male,No,Kano North,Yes,2,Yes,Yes,Yes,No,No,Yes,1
+22,18-45,Female,No,Niger,Yes,0,No,No,No,Yes,Yes,Yes,1
+21,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+51,46-64,Male,No,Kaduna,Yes,1,Yes,No,Yes,Yes,No,No,1
+46,46-64,Male,No,Delta,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+32,18-45,Female,No,Niger,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+14,5-17,Male,No,Kaduna,Yes,0,No,Yes,No,Yes,No,Yes,1
+41,18-45,Male,No,Jos,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+13,5-17,Female,No,Kano North,Yes,1,No,No,No,No,Yes,Yes,0
+29,18-45,Male,No,Benue,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+26,18-45,Female,No,Cross River,Yes,11,Yes,No,No,Yes,No,Yes,1
+12,5-17,Male,No,Kano,No,0,No,No,No,No,No,No,0
+64,46-64,Male,No,FCT,No,1,No,No,No,No,Yes,No,0
+5,5-17,Female,No,Enugu,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+12,5-17,Male,No,FCT,No,0,No,No,No,No,Yes,No,0
+30,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+22,18-45,Male,No,Kaduna,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+67,65+,Female,No,Kano North,No,1,Yes,Yes,No,No,No,No,0
+7,5-17,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+5,5-17,Male,No,Plateau,No,2,No,No,Yes,Yes,Yes,No,0
+67,65+,Female,No,Jos,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+45,46-64,Female,Yes,Lagos,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,No,FCT,Yes,5,Yes,Yes,No,Yes,Yes,Yes,1
+61,46-64,Male,No,Enugu,Yes,1,No,Yes,No,Yes,No,Yes,1
+56,46-64,Male,No,Delta,Yes,0,Yes,No,No,Yes,Yes,No,1
+16,5-17,Female,Yes,Kano,Yes,3,Yes,Yes,Yes,Yes,Yes,No,1
+6,5-17,Female,No,Niger,No,0,No,No,No,No,Yes,No,0
+27,18-45,Female,No,Cross River,Yes,3,Yes,Yes,No,Yes,No,No,1
+20,18-45,Male,No,Kano,Yes,2,No,Yes,Yes,No,No,Yes,1
+33,18-45,Male,No,Enugu,Yes,3,Yes,No,No,Yes,Yes,Yes,1
+38,18-45,Female,No,FCT,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+2,Under 5,Female,No,Jos,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+73,65+,Male,No,Kaduna,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+34,18-45,Female,No,Rivers,Yes,0,Yes,Yes,No,Yes,No,No,1
+21,18-45,Female,No,Kano North,No,1,Yes,No,No,No,No,Yes,0
+42,18-45,Male,No,Jos,Yes,1,Yes,No,Yes,Yes,Yes,Yes,1
+22,18-45,Male,No,Jos,Yes,1,Yes,Yes,No,No,No,No,0
+19,18-45,Female,No,Rivers,No,0,Yes,Yes,No,No,No,No,0
+85,65+,Female,No,FCT,No,0,No,No,Yes,No,No,No,0
+35,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+44,18-45,Male,No,Enugu,Yes,1,No,No,No,No,Yes,Yes,1
+28,18-45,Female,No,Oyo,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+13,5-17,Female,No,Enugu,No,0,No,No,No,No,No,Yes,0
+13,5-17,Female,No,Jos,No,3,No,No,No,Yes,No,No,0
+28,18-45,Male,No,Cross River,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+71,65+,Female,No,Cross River,No,1,No,Yes,No,Yes,No,No,0
+14,5-17,Male,No,Kaduna,No,0,No,No,No,Yes,No,No,0
+35,18-45,Female,No,FCT,No,1,No,No,No,No,No,No,0
+8,5-17,Male,No,Lagos,Yes,4,Yes,Yes,Yes,Yes,Yes,No,1
+3,Under 5,Female,No,Oyo,Yes,0,Yes,No,No,No,No,Yes,1
+28,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+44,18-45,Male,No,Lagos,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+60,46-64,Female,No,Plateau,No,0,No,Yes,No,No,No,No,0
+29,18-45,Male,No,Kaduna,Yes,0,Yes,No,Yes,No,Yes,Yes,1
+40,18-45,Female,No,Cross River,Yes,5,Yes,Yes,Yes,Yes,Yes,Yes,1
+23,18-45,Female,No,Jos,No,2,Yes,Yes,No,No,No,No,0
+10,5-17,Male,No,FCT,No,0,Yes,No,No,No,No,No,0
+21,18-45,Male,No,Kaduna,Yes,1,Yes,Yes,Yes,No,No,No,1
+85,65+,Female,No,Kano North,No,0,Yes,No,No,No,No,No,0
+34,18-45,Female,No,Cross River,Yes,4,No,Yes,Yes,No,Yes,No,1
+10,5-17,Male,No,Kaduna,Yes,8,Yes,No,No,No,Yes,No,1
+21,18-45,Male,No,Oyo,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+63,46-64,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+50,46-64,Female,No,Kaduna,Yes,5,Yes,No,Yes,Yes,No,No,1
+13,5-17,Female,No,Kano,Yes,1,Yes,No,No,No,No,Yes,1
+18,18-45,Male,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+11,5-17,Male,No,Benue,Yes,1,Yes,No,No,Yes,Yes,No,1
+12,5-17,Male,No,Plateau,No,0,No,Yes,No,Yes,No,No,0
+24,18-45,Male,No,Niger,Yes,0,No,Yes,No,No,No,Yes,1
+37,18-45,Female,No,Oyo,Yes,0,Yes,No,No,Yes,No,Yes,1
+44,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+65,65+,Male,No,Kano North,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+76,65+,Male,No,Lagos,Yes,4,No,Yes,No,Yes,No,No,1
+21,18-45,Female,No,FCT,No,1,Yes,No,No,Yes,No,No,0
+37,18-45,Male,No,FCT,No,0,No,Yes,Yes,No,No,No,0
+7,5-17,Male,No,Cross River,Yes,2,Yes,Yes,Yes,No,No,No,1
+30,18-45,Female,No,Kano North,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+17,5-17,Male,No,Jos,Yes,6,Yes,Yes,No,Yes,No,Yes,1
+37,18-45,Male,No,FCT,Yes,2,No,Yes,Yes,Yes,No,No,1
+4,Under 5,Female,No,Lagos,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+72,65+,Female,No,Cross River,Yes,0,Yes,Yes,No,No,No,Yes,1
+30,18-45,Female,No,Enugu,Yes,1,No,No,Yes,Yes,Yes,Yes,1
+44,18-45,Male,No,Benue,Yes,0,No,Yes,No,No,Yes,No,1
+22,18-45,Male,No,Enugu,Yes,3,Yes,Yes,No,No,No,Yes,1
+23,18-45,Female,No,FCT,Yes,4,Yes,Yes,No,No,No,No,1
+20,18-45,Female,No,Kano,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+11,5-17,Male,No,Kaduna,Yes,0,Yes,No,Yes,No,Yes,No,1
+46,46-64,Male,No,Benue,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+17,5-17,Male,No,Niger,Yes,7,Yes,Yes,Yes,No,Yes,Yes,1
+13,5-17,Female,No,Benue,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+29,18-45,Female,No,Kano,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+85,65+,Female,No,Niger,Yes,14,Yes,Yes,Yes,Yes,Yes,No,1
+21,18-45,Male,No,Benue,Yes,6,Yes,No,Yes,Yes,No,Yes,1
+28,18-45,Female,Yes,Kano,Yes,4,Yes,Yes,Yes,No,No,Yes,1
+31,18-45,Male,No,Cross River,No,1,No,No,No,No,No,No,0
+30,18-45,Male,No,Cross River,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+51,46-64,Male,No,FCT,No,1,No,Yes,No,Yes,No,No,0
+25,18-45,Male,No,Lagos,No,0,No,No,No,No,No,Yes,0
+12,5-17,Female,No,Kano,Yes,2,No,Yes,Yes,No,Yes,Yes,1
+71,65+,Male,No,Benue,Yes,8,Yes,Yes,Yes,Yes,Yes,Yes,1
+21,18-45,Male,No,Kano,No,2,No,Yes,No,Yes,No,No,0
+52,46-64,Female,No,Oyo,Yes,5,Yes,Yes,No,Yes,No,Yes,1
+41,18-45,Female,No,FCT,No,0,No,No,No,Yes,Yes,No,0
+11,5-17,Female,No,Oyo,No,0,No,No,No,Yes,No,No,0
+53,46-64,Female,No,Kano,Yes,0,Yes,No,No,No,No,Yes,1
+26,18-45,Male,No,Plateau,No,1,No,No,No,No,Yes,No,0
+11,5-17,Female,No,Benue,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+29,18-45,Male,No,Cross River,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+58,46-64,Female,No,Rivers,Yes,0,Yes,Yes,No,No,No,No,1
+29,18-45,Female,No,Lagos,Yes,0,Yes,No,No,Yes,No,No,0
+7,5-17,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+53,46-64,Female,No,Benue,Yes,3,Yes,Yes,Yes,Yes,Yes,No,1
+37,18-45,Male,No,Jos,No,1,Yes,No,No,Yes,No,No,0
+14,5-17,Female,No,Benue,Yes,8,No,Yes,Yes,Yes,No,Yes,1
+40,18-45,Male,No,Plateau,No,1,No,No,No,Yes,No,No,0
+20,18-45,Female,No,Kano,Yes,1,Yes,No,No,Yes,No,No,1
+6,5-17,Female,No,Jos,No,2,No,No,Yes,No,No,No,0
+44,18-45,Female,No,Benue,No,1,No,No,Yes,No,No,No,0
+19,18-45,Male,No,Enugu,Yes,0,No,Yes,No,Yes,No,No,1
+31,18-45,Male,No,Kaduna,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+52,46-64,Female,No,Delta,Yes,0,Yes,No,No,Yes,No,Yes,1
+10,5-17,Male,No,Oyo,Yes,0,Yes,Yes,No,No,Yes,No,1
+63,46-64,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+18,18-45,Female,No,Kano,Yes,5,Yes,No,Yes,No,Yes,Yes,1
+75,65+,Male,No,FCT,Yes,4,No,Yes,No,No,No,Yes,0
+53,46-64,Male,No,FCT,No,1,No,No,No,No,Yes,Yes,0
+35,18-45,Male,No,Enugu,Yes,0,No,Yes,No,No,No,Yes,1
+4,Under 5,Female,No,Plateau,No,0,No,Yes,No,No,No,No,0
+30,18-45,Female,Yes,Kaduna,Yes,0,Yes,Yes,No,No,Yes,No,1
+26,18-45,Female,No,Niger,No,0,No,No,No,No,No,No,0
+82,65+,Male,No,FCT,Yes,2,No,No,Yes,Yes,No,No,0
+33,18-45,Male,No,Niger,Yes,4,Yes,No,Yes,No,No,No,1
+29,18-45,Male,No,Enugu,Yes,1,Yes,No,No,No,No,Yes,1
+9,5-17,Male,No,Enugu,Yes,4,Yes,Yes,No,No,No,No,1
+22,18-45,Female,Yes,Kano,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+46,46-64,Male,No,Niger,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+22,18-45,Female,No,Niger,Yes,0,Yes,Yes,No,Yes,No,No,1
+20,18-45,Female,No,Enugu,Yes,3,Yes,No,No,Yes,Yes,Yes,1
+33,18-45,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+5,5-17,Male,No,Jos,Yes,2,No,No,No,Yes,Yes,No,0
+9,5-17,Male,No,Delta,Yes,5,Yes,No,No,No,Yes,Yes,1
+38,18-45,Male,No,Niger,Yes,1,Yes,Yes,Yes,No,Yes,Yes,1
+66,65+,Male,No,Kano North,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+26,18-45,Male,No,Kano,Yes,0,Yes,No,No,Yes,No,No,1
+9,5-17,Female,No,Plateau,No,0,No,Yes,No,No,No,No,0
+16,5-17,Male,No,Lagos,No,0,No,Yes,No,No,No,No,0
+30,18-45,Female,No,Kano North,No,0,No,Yes,No,Yes,No,No,0
+17,5-17,Female,No,Enugu,No,0,No,No,No,No,No,No,0
+42,18-45,Female,Yes,FCT,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+21,18-45,Female,No,Lagos,Yes,8,No,No,Yes,No,No,No,1
+23,18-45,Female,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+30,18-45,Male,No,Lagos,Yes,1,Yes,No,Yes,Yes,Yes,No,1
+31,18-45,Female,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+11,5-17,Female,No,Cross River,No,0,No,No,Yes,Yes,No,No,0
+25,18-45,Male,No,Kaduna,No,0,No,No,No,No,No,No,0
+36,18-45,Female,Yes,FCT,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+49,46-64,Male,No,Plateau,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+48,46-64,Male,No,Kaduna,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+11,5-17,Female,No,Enugu,No,0,No,No,No,No,No,No,0
+22,18-45,Female,No,Jos,No,1,No,Yes,No,Yes,No,No,0
+59,46-64,Female,No,Cross River,Yes,2,Yes,Yes,No,Yes,No,No,1
+22,18-45,Male,No,Jos,No,2,No,No,No,No,No,No,0
+65,65+,Female,No,Delta,Yes,4,No,No,No,Yes,Yes,No,1
+26,18-45,Male,No,Rivers,Yes,3,Yes,No,Yes,No,Yes,No,1
+9,5-17,Female,No,Kano,No,1,No,No,No,No,No,No,0
+73,65+,Male,No,Lagos,Yes,9,Yes,Yes,No,Yes,No,Yes,1
+34,18-45,Male,No,Jos,No,3,No,Yes,No,No,No,No,0
+17,5-17,Female,Yes,FCT,No,0,No,Yes,No,No,No,No,0
+11,5-17,Male,No,Lagos,Yes,2,No,No,No,No,Yes,No,0
+27,18-45,Male,No,Lagos,No,1,No,Yes,No,No,No,No,0
+21,18-45,Male,No,Cross River,Yes,2,Yes,No,Yes,Yes,No,Yes,1
+8,5-17,Male,No,Kano,Yes,9,Yes,Yes,Yes,Yes,Yes,Yes,1
+8,5-17,Female,No,Lagos,Yes,3,Yes,No,No,No,Yes,No,1
+83,65+,Male,No,Rivers,No,1,Yes,Yes,Yes,No,No,No,0
+3,Under 5,Male,No,Kano North,Yes,0,No,No,No,Yes,No,No,0
+21,18-45,Female,Yes,Delta,Yes,2,No,No,Yes,Yes,Yes,No,1
+63,46-64,Female,No,Enugu,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+52,46-64,Male,No,Jos,Yes,8,Yes,No,No,Yes,No,No,1
+28,18-45,Male,No,Delta,Yes,2,No,Yes,No,Yes,Yes,No,1
+57,46-64,Female,No,Enugu,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+46,46-64,Male,No,Plateau,No,1,No,Yes,No,Yes,No,No,0
+13,5-17,Female,No,FCT,Yes,3,Yes,No,Yes,Yes,Yes,Yes,1
+12,5-17,Male,No,Oyo,Yes,1,No,Yes,No,No,No,Yes,1
+85,65+,Female,No,Niger,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+85,65+,Female,No,Cross River,No,1,Yes,Yes,No,No,No,No,0
+48,46-64,Female,No,Rivers,Yes,1,Yes,No,No,No,No,No,0
+43,18-45,Male,No,Enugu,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+21,18-45,Male,No,Oyo,Yes,8,Yes,Yes,No,Yes,No,Yes,1
+12,5-17,Female,No,Lagos,Yes,0,Yes,No,No,Yes,Yes,No,1
+4,Under 5,Female,No,Rivers,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+36,18-45,Female,No,Enugu,No,5,Yes,No,No,No,No,No,0
+2,Under 5,Female,No,Jos,No,0,Yes,No,No,No,No,Yes,0
+15,5-17,Male,No,Cross River,Yes,2,Yes,Yes,No,No,Yes,No,1
+47,46-64,Male,No,Delta,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+35,18-45,Female,No,FCT,No,1,No,No,No,Yes,No,No,0
+5,5-17,Male,No,Niger,Yes,14,No,Yes,No,Yes,Yes,Yes,1
+31,18-45,Female,Yes,Benue,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+58,46-64,Female,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+27,18-45,Male,No,Enugu,No,1,Yes,No,No,No,No,No,0
+16,5-17,Male,No,Enugu,No,1,No,No,No,No,No,Yes,0
+61,46-64,Female,No,Kano,Yes,7,Yes,Yes,Yes,Yes,Yes,Yes,1
+43,18-45,Female,No,Jos,No,0,No,No,No,Yes,No,No,0
+10,5-17,Female,No,Delta,Yes,6,No,No,No,Yes,No,No,1
+21,18-45,Female,Yes,Kaduna,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+21,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+45,46-64,Male,No,Kano,No,0,No,Yes,No,No,No,No,0
+15,5-17,Male,No,Niger,Yes,2,Yes,No,No,Yes,No,No,1
+41,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+12,5-17,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+54,46-64,Female,No,Plateau,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+16,5-17,Female,No,FCT,Yes,1,Yes,No,No,Yes,No,No,0
+39,18-45,Female,No,Enugu,Yes,4,Yes,No,No,Yes,Yes,Yes,1
+18,18-45,Female,No,Jos,No,0,No,No,No,Yes,No,No,0
+8,5-17,Female,No,Jos,No,1,Yes,No,No,No,No,No,0
+20,18-45,Female,No,Benue,Yes,2,Yes,No,No,Yes,Yes,No,1
+42,18-45,Male,No,Enugu,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+61,46-64,Female,No,Lagos,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+16,5-17,Female,No,Oyo,Yes,5,Yes,Yes,No,Yes,Yes,Yes,1
+22,18-45,Male,No,Oyo,Yes,0,Yes,No,No,Yes,Yes,No,1
+28,18-45,Female,Yes,Jos,No,0,No,No,No,No,No,No,0
+40,18-45,Female,No,Delta,Yes,0,Yes,Yes,Yes,No,No,No,1
+74,65+,Male,No,Delta,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+47,46-64,Female,No,Delta,Yes,1,No,No,No,Yes,Yes,Yes,0
+25,18-45,Male,No,Plateau,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+14,5-17,Male,No,Rivers,Yes,1,Yes,No,No,No,No,Yes,1
+38,18-45,Male,No,Plateau,No,0,No,Yes,No,No,No,No,0
+48,46-64,Female,No,FCT,No,1,No,No,No,No,No,No,0
+71,65+,Male,No,Jos,No,0,Yes,Yes,No,No,No,Yes,0
+85,65+,Male,No,Cross River,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+45,46-64,Male,No,Niger,Yes,0,No,Yes,Yes,No,Yes,No,1
+15,5-17,Female,Yes,Lagos,Yes,0,Yes,No,No,No,Yes,Yes,1
+75,65+,Female,No,FCT,No,0,No,No,No,No,No,No,0
+29,18-45,Female,No,Niger,Yes,0,Yes,No,No,Yes,No,Yes,1
+21,18-45,Female,No,Cross River,Yes,0,Yes,No,Yes,Yes,Yes,No,1
+17,5-17,Male,No,Kano,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+50,46-64,Female,No,Kano,No,0,No,Yes,No,No,No,No,0
+65,65+,Female,No,Kano,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+29,18-45,Male,No,FCT,Yes,4,Yes,Yes,No,Yes,No,No,1
+28,18-45,Female,No,Niger,Yes,1,No,Yes,No,Yes,No,Yes,0
+34,18-45,Female,Yes,Oyo,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+28,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+33,18-45,Female,No,Kaduna,No,0,No,No,No,No,No,No,0
+12,5-17,Male,No,Lagos,Yes,8,Yes,Yes,No,Yes,Yes,No,1
+27,18-45,Male,No,Benue,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+33,18-45,Male,No,Rivers,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+21,18-45,Male,No,Delta,Yes,1,Yes,Yes,No,No,No,Yes,1
+15,5-17,Female,No,FCT,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+42,18-45,Male,No,Plateau,No,0,No,No,No,No,Yes,No,0
+25,18-45,Female,No,Kano,No,0,No,No,No,No,No,No,0
+39,18-45,Male,No,Benue,Yes,3,Yes,Yes,No,No,No,No,1
+25,18-45,Male,No,Kano North,Yes,3,Yes,No,No,No,No,No,0
+17,5-17,Male,No,Rivers,No,0,No,Yes,No,Yes,No,No,0
+14,5-17,Female,No,Benue,Yes,14,No,Yes,Yes,Yes,No,Yes,1
+5,5-17,Male,No,Enugu,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+60,46-64,Female,No,Benue,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+19,18-45,Female,No,Plateau,No,2,No,No,No,No,No,No,0
+19,18-45,Male,No,Kano,Yes,0,Yes,Yes,No,Yes,No,No,1
+23,18-45,Female,No,Kano,Yes,4,Yes,Yes,No,Yes,No,No,1
+19,18-45,Male,No,Jos,Yes,5,No,Yes,No,No,Yes,Yes,1
+66,65+,Male,No,Niger,Yes,1,Yes,No,No,No,No,No,0
+33,18-45,Female,No,Enugu,Yes,1,No,Yes,No,Yes,No,Yes,1
+10,5-17,Female,No,Kaduna,Yes,0,Yes,No,Yes,No,No,Yes,1
+12,5-17,Female,No,Kano North,Yes,1,No,No,No,Yes,Yes,Yes,0
+44,18-45,Male,No,Cross River,Yes,2,No,Yes,Yes,No,Yes,No,1
+35,18-45,Male,No,Kano,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+24,18-45,Female,No,Benue,No,0,No,No,No,No,No,Yes,0
+16,5-17,Male,No,Kano North,No,2,No,No,No,No,No,No,0
+15,5-17,Male,No,Rivers,Yes,8,Yes,Yes,No,Yes,Yes,Yes,1
+23,18-45,Female,No,Niger,Yes,0,Yes,Yes,No,No,No,No,1
+24,18-45,Male,No,Delta,Yes,6,Yes,Yes,Yes,No,Yes,No,1
+44,18-45,Female,No,Jos,Yes,0,Yes,Yes,No,No,No,Yes,1
+5,5-17,Female,No,Plateau,Yes,9,No,Yes,Yes,Yes,Yes,Yes,1
+15,5-17,Male,No,Kaduna,Yes,1,No,Yes,No,No,No,No,1
+34,18-45,Female,Yes,Lagos,No,3,Yes,No,No,No,No,No,0
+85,65+,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+42,18-45,Male,No,Kaduna,Yes,1,No,Yes,No,No,No,No,0
+57,46-64,Female,No,Jos,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+19,18-45,Male,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+43,18-45,Female,Yes,Kano North,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+17,5-17,Male,No,Plateau,Yes,3,No,No,No,No,No,No,0
+9,5-17,Male,No,Benue,Yes,1,No,No,No,No,No,No,0
+23,18-45,Female,No,Niger,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+46,46-64,Male,No,Lagos,Yes,3,Yes,Yes,Yes,No,No,Yes,1
+11,5-17,Male,No,Plateau,Yes,4,Yes,No,Yes,Yes,Yes,No,1
+10,5-17,Female,No,Rivers,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+24,18-45,Female,No,Jos,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+54,46-64,Female,No,Jos,No,0,No,No,Yes,Yes,No,No,0
+10,5-17,Female,No,Plateau,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+56,46-64,Male,No,Kano North,No,0,No,No,No,No,No,Yes,0
+7,5-17,Female,No,Rivers,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+85,65+,Male,No,Niger,Yes,1,Yes,Yes,No,No,No,Yes,1
+22,18-45,Female,Yes,Cross River,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+31,18-45,Female,No,Niger,Yes,1,No,No,No,Yes,Yes,Yes,1
+63,46-64,Female,No,Delta,Yes,7,Yes,Yes,No,No,Yes,Yes,1
+45,46-64,Female,No,Oyo,No,1,Yes,No,No,No,No,No,0
+10,5-17,Male,No,Lagos,Yes,2,Yes,No,Yes,Yes,No,Yes,1
+39,18-45,Male,No,Lagos,Yes,2,Yes,No,No,No,No,Yes,1
+1,Under 5,Female,No,Kano North,Yes,2,No,Yes,Yes,No,Yes,Yes,1
+7,5-17,Male,No,Delta,Yes,1,No,Yes,Yes,No,No,Yes,1
+21,18-45,Male,No,Plateau,Yes,0,Yes,No,No,Yes,No,Yes,0
+7,5-17,Female,No,Kaduna,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+14,5-17,Male,No,Benue,Yes,3,Yes,No,Yes,No,Yes,Yes,1
+26,18-45,Female,No,Cross River,Yes,2,Yes,Yes,Yes,No,Yes,No,1
+31,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+28,18-45,Male,No,Niger,Yes,2,Yes,Yes,No,Yes,No,No,1
+60,46-64,Female,No,Jos,No,0,No,Yes,No,No,No,No,0
+60,46-64,Male,No,Benue,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+16,5-17,Female,No,Lagos,Yes,2,Yes,No,No,Yes,Yes,Yes,1
+6,5-17,Male,No,Oyo,Yes,1,Yes,Yes,No,Yes,No,No,1
+12,5-17,Male,No,Kaduna,No,0,No,No,No,No,No,No,0
+52,46-64,Male,No,Rivers,Yes,1,Yes,Yes,No,Yes,No,No,1
+47,46-64,Female,No,Lagos,No,0,No,No,Yes,No,No,No,0
+85,65+,Male,No,FCT,Yes,1,Yes,No,No,Yes,No,Yes,0
+9,5-17,Female,No,Plateau,No,2,No,No,No,Yes,No,No,0
+18,18-45,Female,No,Cross River,Yes,0,No,Yes,No,Yes,No,Yes,0
+23,18-45,Female,No,Benue,Yes,6,Yes,No,No,Yes,Yes,Yes,1
+41,18-45,Male,No,Lagos,Yes,6,No,Yes,Yes,No,No,Yes,1
+52,46-64,Female,No,Enugu,Yes,0,No,Yes,No,Yes,No,Yes,1
+23,18-45,Male,No,Lagos,Yes,3,Yes,Yes,No,Yes,No,No,1
+29,18-45,Female,No,Cross River,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+40,18-45,Male,No,Oyo,Yes,5,No,Yes,No,No,No,No,1
+71,65+,Female,No,Oyo,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+28,18-45,Male,No,Benue,Yes,9,Yes,No,Yes,No,Yes,Yes,1
+40,18-45,Female,No,Delta,No,0,No,No,No,No,No,No,0
+21,18-45,Male,No,Kano North,No,1,Yes,No,No,Yes,No,No,0
+21,18-45,Male,No,Cross River,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+71,65+,Male,No,Kaduna,No,4,No,No,No,No,Yes,No,0
+9,5-17,Female,No,Oyo,Yes,0,No,No,No,No,No,Yes,0
+45,46-64,Male,No,Niger,Yes,3,Yes,Yes,No,No,Yes,No,1
+40,18-45,Male,No,Benue,Yes,0,No,No,Yes,Yes,Yes,Yes,1
+4,Under 5,Male,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+21,18-45,Female,Yes,Rivers,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+46,46-64,Female,No,Oyo,Yes,3,Yes,Yes,No,No,Yes,No,1
+20,18-45,Female,Yes,Jos,No,0,No,No,No,No,No,No,0
+19,18-45,Female,No,Kano North,Yes,0,Yes,No,Yes,No,No,No,1
+32,18-45,Female,No,Oyo,Yes,0,No,No,No,Yes,No,Yes,1
+24,18-45,Female,No,Enugu,Yes,7,No,Yes,No,No,No,No,1
+55,46-64,Female,No,Oyo,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+32,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+31,18-45,Female,No,Oyo,Yes,3,No,No,No,Yes,Yes,Yes,1
+10,5-17,Female,No,Lagos,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+6,5-17,Male,No,Oyo,No,1,Yes,No,No,No,No,No,0
+35,18-45,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+22,18-45,Female,No,Lagos,Yes,0,No,Yes,No,Yes,No,Yes,1
+27,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+16,5-17,Male,No,Jos,No,0,No,No,No,Yes,No,No,0
+58,46-64,Male,No,FCT,No,1,Yes,No,No,No,No,No,0
+45,46-64,Female,No,Kaduna,No,0,No,Yes,No,No,No,No,0
+42,18-45,Male,No,FCT,No,1,No,No,No,No,No,No,0
+33,18-45,Male,No,Niger,Yes,4,No,No,Yes,Yes,Yes,Yes,1
+13,5-17,Male,No,Cross River,Yes,0,No,No,No,No,No,Yes,0
+48,46-64,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+21,18-45,Female,No,Cross River,Yes,6,Yes,Yes,No,No,Yes,Yes,1
+26,18-45,Male,No,Lagos,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+44,18-45,Male,No,Jos,No,1,No,No,No,No,No,No,0
+12,5-17,Male,No,Enugu,No,0,No,No,No,No,No,No,0
+10,5-17,Female,No,Kano North,Yes,1,Yes,Yes,No,No,Yes,No,1
+85,65+,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+41,18-45,Female,No,Jos,No,4,No,No,No,No,No,No,0
+59,46-64,Male,No,Kano,Yes,2,Yes,Yes,No,No,No,Yes,1
+30,18-45,Female,No,Niger,Yes,6,Yes,No,Yes,Yes,Yes,No,1
+52,46-64,Female,No,Jos,Yes,2,Yes,Yes,Yes,Yes,Yes,Yes,1
+30,18-45,Female,No,Cross River,Yes,3,Yes,No,No,No,No,No,0
+31,18-45,Female,Yes,Cross River,Yes,0,Yes,No,Yes,Yes,Yes,No,1
+48,46-64,Male,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+22,18-45,Male,No,Plateau,Yes,4,Yes,Yes,Yes,Yes,Yes,Yes,1
+30,18-45,Female,No,Oyo,Yes,2,Yes,Yes,No,Yes,No,No,1
+10,5-17,Female,No,Enugu,Yes,7,Yes,Yes,Yes,No,Yes,No,1
+10,5-17,Male,No,Jos,No,0,No,No,No,No,Yes,No,0
+24,18-45,Female,No,Oyo,Yes,0,No,Yes,No,Yes,Yes,No,1
+17,5-17,Male,No,Jos,No,1,No,Yes,No,No,No,No,0
+69,65+,Male,No,FCT,No,1,No,Yes,No,Yes,No,Yes,0
+29,18-45,Female,Yes,Enugu,Yes,0,No,No,No,Yes,Yes,Yes,1
+69,65+,Male,No,Plateau,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+8,5-17,Male,No,Rivers,No,0,Yes,Yes,No,No,Yes,No,0
+85,65+,Male,No,Niger,Yes,5,Yes,No,No,Yes,Yes,No,1
+4,Under 5,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+7,5-17,Male,No,Delta,Yes,8,Yes,Yes,Yes,Yes,Yes,Yes,1
+5,5-17,Female,No,Niger,Yes,1,Yes,No,Yes,No,Yes,Yes,1
+69,65+,Female,No,Cross River,Yes,1,No,No,No,Yes,Yes,No,1
+38,18-45,Male,No,Jos,Yes,1,Yes,No,No,No,No,Yes,0
+38,18-45,Male,No,Cross River,Yes,2,No,Yes,Yes,Yes,Yes,Yes,1
+30,18-45,Male,No,Enugu,No,0,Yes,No,No,Yes,No,No,0
+2,Under 5,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,No,No,1
+27,18-45,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+24,18-45,Male,No,Oyo,No,0,No,No,No,Yes,No,No,0
+26,18-45,Female,Yes,Plateau,No,2,No,No,No,No,No,No,0
+12,5-17,Female,No,FCT,No,0,No,Yes,No,No,Yes,No,0
+47,46-64,Male,No,Rivers,Yes,3,No,Yes,No,Yes,Yes,Yes,1
+55,46-64,Male,No,FCT,No,3,No,Yes,No,No,Yes,No,0
+38,18-45,Male,No,Kano North,No,0,No,Yes,No,No,No,No,0
+42,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+25,18-45,Female,No,Enugu,Yes,0,Yes,Yes,No,Yes,No,No,1
+20,18-45,Male,No,Plateau,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+56,46-64,Male,No,Plateau,No,1,Yes,No,No,No,No,No,0
+8,5-17,Male,No,Jos,Yes,1,Yes,Yes,No,No,Yes,No,1
+27,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+19,18-45,Female,No,Kaduna,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+12,5-17,Male,No,Benue,Yes,5,Yes,Yes,No,No,No,Yes,1
+18,18-45,Female,No,Kano,Yes,0,Yes,No,Yes,Yes,No,No,1
+23,18-45,Female,No,FCT,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+18,18-45,Male,No,Kano North,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+18,18-45,Male,No,Benue,Yes,0,No,No,No,Yes,Yes,No,1
+55,46-64,Male,No,Lagos,Yes,6,Yes,Yes,No,Yes,Yes,No,1
+20,18-45,Male,No,Kaduna,Yes,13,Yes,No,No,Yes,Yes,Yes,1
+23,18-45,Female,No,Delta,Yes,2,Yes,Yes,Yes,No,Yes,No,1
+24,18-45,Male,No,Niger,Yes,0,Yes,No,No,No,No,No,0
+57,46-64,Female,No,Lagos,Yes,1,No,Yes,Yes,Yes,Yes,Yes,1
+3,Under 5,Female,No,FCT,No,0,No,No,Yes,No,No,No,0
+57,46-64,Male,No,FCT,No,2,No,No,No,Yes,No,No,0
+40,18-45,Male,No,Kano,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+21,18-45,Female,Yes,Niger,No,0,No,No,No,No,Yes,No,0
+14,5-17,Male,No,Kano,Yes,4,Yes,Yes,No,No,Yes,Yes,1
+52,46-64,Female,No,Niger,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+4,Under 5,Female,No,Cross River,Yes,0,Yes,No,Yes,Yes,No,Yes,1
+8,5-17,Male,No,Cross River,Yes,2,Yes,Yes,No,Yes,No,No,1
+52,46-64,Male,No,Oyo,Yes,5,Yes,No,No,Yes,Yes,Yes,1
+2,Under 5,Male,No,Enugu,Yes,2,Yes,No,No,No,Yes,No,1
+33,18-45,Female,No,FCT,No,0,No,Yes,No,No,Yes,No,0
+24,18-45,Female,No,Kano,Yes,0,Yes,Yes,No,No,No,Yes,1
+23,18-45,Male,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,No,1
+29,18-45,Female,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+43,18-45,Female,No,Jos,Yes,0,No,Yes,No,No,Yes,Yes,0
+3,Under 5,Female,No,Rivers,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+85,65+,Female,No,Lagos,Yes,8,Yes,Yes,Yes,Yes,Yes,No,1
+34,18-45,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+17,5-17,Female,No,Benue,Yes,0,No,Yes,No,Yes,Yes,No,1
+15,5-17,Male,No,Niger,Yes,9,Yes,Yes,No,No,No,No,1
+65,65+,Male,No,Benue,Yes,6,Yes,No,No,Yes,No,No,1
+14,5-17,Female,No,Benue,Yes,3,Yes,No,Yes,Yes,Yes,Yes,1
+17,5-17,Male,No,Cross River,Yes,1,Yes,No,No,Yes,No,Yes,1
+46,46-64,Male,No,Benue,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+13,5-17,Male,No,Oyo,No,1,No,Yes,No,No,No,No,0
+17,5-17,Female,No,Kano,Yes,0,No,Yes,No,No,Yes,No,1
+76,65+,Female,No,Kano North,Yes,0,No,Yes,No,Yes,Yes,No,0
+34,18-45,Male,No,Cross River,Yes,1,Yes,No,Yes,Yes,No,No,1
+20,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+52,46-64,Female,No,Kano North,No,0,No,No,No,Yes,No,No,0
+13,5-17,Male,No,Rivers,Yes,2,No,Yes,No,Yes,No,Yes,1
+55,46-64,Male,No,Cross River,No,0,No,No,No,Yes,No,No,0
+5,5-17,Female,No,Oyo,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+18,18-45,Male,No,Kano North,No,3,No,No,No,No,No,No,0
+56,46-64,Female,No,Rivers,No,1,No,Yes,No,No,No,No,0
+9,5-17,Female,No,Oyo,Yes,1,Yes,No,No,Yes,Yes,No,1
+42,18-45,Male,No,Cross River,Yes,4,Yes,No,No,Yes,No,Yes,1
+37,18-45,Male,No,Rivers,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+27,18-45,Female,No,Cross River,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+49,46-64,Male,No,Plateau,No,0,No,No,Yes,No,No,No,0
+7,5-17,Female,No,Jos,Yes,2,No,Yes,No,Yes,Yes,Yes,0
+65,65+,Female,No,Kaduna,Yes,2,No,No,No,Yes,Yes,Yes,1
+48,46-64,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+20,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+23,18-45,Female,Yes,Delta,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+19,18-45,Male,No,Cross River,No,0,No,No,No,No,No,No,0
+35,18-45,Female,Yes,Niger,Yes,3,Yes,Yes,Yes,Yes,No,No,1
+48,46-64,Female,No,Benue,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+2,Under 5,Female,No,Kano North,No,1,No,No,No,No,No,No,0
+25,18-45,Male,No,Kano,Yes,2,No,Yes,Yes,Yes,No,No,1
+37,18-45,Male,No,Benue,Yes,1,No,Yes,No,Yes,No,Yes,1
+10,5-17,Female,No,Benue,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+42,18-45,Male,No,Lagos,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+20,18-45,Male,No,Enugu,Yes,2,No,Yes,No,No,Yes,Yes,1
+26,18-45,Male,No,FCT,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+15,5-17,Male,No,Lagos,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+62,46-64,Female,No,Jos,No,0,No,No,No,No,Yes,No,0
+31,18-45,Female,No,Kano North,Yes,0,Yes,Yes,No,Yes,No,No,1
+34,18-45,Female,No,Niger,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+36,18-45,Male,No,Lagos,Yes,0,No,No,Yes,Yes,Yes,Yes,1
+38,18-45,Female,No,Plateau,No,0,No,No,No,Yes,No,No,0
+34,18-45,Male,No,Oyo,Yes,5,Yes,Yes,No,Yes,Yes,No,1
+36,18-45,Female,Yes,Kano North,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+18,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+33,18-45,Female,No,Rivers,Yes,0,No,No,No,Yes,No,Yes,1
+10,5-17,Male,No,Plateau,No,1,No,No,No,Yes,Yes,No,0
+17,5-17,Male,No,Cross River,Yes,3,Yes,Yes,Yes,No,Yes,No,1
+50,46-64,Female,No,Kano,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+71,65+,Female,No,Niger,Yes,0,No,No,No,Yes,No,Yes,0
+59,46-64,Male,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,No,1
+59,46-64,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+32,18-45,Female,No,Lagos,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+13,5-17,Female,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+64,46-64,Male,No,Plateau,Yes,3,Yes,Yes,Yes,Yes,Yes,Yes,1
+79,65+,Male,No,Benue,Yes,2,Yes,No,No,Yes,Yes,Yes,1
+14,5-17,Male,No,Oyo,Yes,1,No,Yes,No,No,No,Yes,1
+3,Under 5,Female,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+24,18-45,Male,No,Kano,Yes,6,Yes,No,Yes,Yes,Yes,No,1
+30,18-45,Male,No,Rivers,Yes,2,Yes,No,Yes,Yes,No,Yes,1
+44,18-45,Male,No,Kano,Yes,3,Yes,Yes,Yes,Yes,Yes,Yes,1
+55,46-64,Female,No,Lagos,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+10,5-17,Male,No,Lagos,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+25,18-45,Female,No,Delta,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+52,46-64,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,No,1
+72,65+,Female,No,Niger,Yes,6,No,Yes,No,Yes,Yes,No,1
+65,65+,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+25,18-45,Male,No,Benue,Yes,3,Yes,Yes,Yes,No,Yes,No,1
+39,18-45,Male,No,Kano,No,0,No,No,No,No,No,Yes,0
+33,18-45,Female,Yes,Kaduna,No,0,No,No,No,Yes,No,Yes,0
+42,18-45,Female,No,Delta,Yes,1,Yes,No,No,Yes,No,Yes,1
+21,18-45,Female,No,Delta,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+18,18-45,Female,No,FCT,Yes,2,No,No,Yes,No,Yes,Yes,1
+25,18-45,Female,Yes,Rivers,Yes,2,Yes,No,No,No,Yes,Yes,1
+20,18-45,Male,No,Kano,Yes,3,Yes,Yes,Yes,No,No,Yes,1
+51,46-64,Male,No,Cross River,No,0,No,No,No,No,No,No,0
+10,5-17,Female,No,Lagos,No,1,No,Yes,No,Yes,No,No,0
+29,18-45,Female,No,Enugu,Yes,12,Yes,Yes,No,Yes,Yes,No,1
+5,5-17,Female,No,Niger,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+26,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+44,18-45,Female,No,Benue,Yes,8,Yes,Yes,No,No,No,No,1
+27,18-45,Female,No,Delta,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+23,18-45,Female,No,Niger,Yes,1,Yes,No,No,Yes,No,Yes,1
+15,5-17,Male,No,FCT,No,0,No,No,Yes,No,No,No,0
+30,18-45,Male,No,Enugu,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+18,18-45,Female,Yes,Plateau,No,0,No,No,No,No,No,No,0
+66,65+,Male,No,Niger,No,0,No,No,No,No,No,No,0
+51,46-64,Female,No,Delta,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+38,18-45,Male,No,Cross River,Yes,2,Yes,No,No,No,No,Yes,1
+39,18-45,Male,No,Kaduna,No,0,Yes,Yes,No,No,No,No,0
+45,46-64,Male,No,Rivers,Yes,0,Yes,No,No,No,Yes,Yes,1
+14,5-17,Female,No,Benue,Yes,2,Yes,No,Yes,No,Yes,Yes,1
+6,5-17,Male,No,Jos,No,0,No,Yes,No,No,No,No,0
+33,18-45,Male,No,Kano,Yes,5,Yes,Yes,No,No,Yes,No,1
+37,18-45,Female,No,FCT,Yes,0,Yes,No,No,No,No,No,0
+50,46-64,Female,No,Benue,Yes,6,Yes,No,Yes,Yes,Yes,Yes,1
+18,18-45,Female,No,Rivers,Yes,9,Yes,No,No,Yes,No,Yes,1
+54,46-64,Female,No,Enugu,Yes,3,Yes,Yes,Yes,No,No,Yes,1
+51,46-64,Male,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+55,46-64,Male,No,Cross River,Yes,5,Yes,No,No,No,No,Yes,1
+80,65+,Female,No,Niger,Yes,2,Yes,No,No,Yes,No,No,1
+23,18-45,Female,No,FCT,Yes,1,No,Yes,Yes,No,Yes,No,1
+27,18-45,Male,No,Rivers,Yes,6,Yes,Yes,Yes,Yes,No,No,1
+67,65+,Female,No,Benue,No,0,No,No,No,Yes,No,No,0
+52,46-64,Male,No,FCT,No,0,No,No,No,No,No,No,0
+29,18-45,Male,No,Niger,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+28,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+57,46-64,Male,No,Lagos,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+25,18-45,Female,Yes,Rivers,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+37,18-45,Female,Yes,FCT,No,0,No,No,No,Yes,No,No,0
+32,18-45,Male,No,Benue,Yes,3,Yes,No,No,No,No,No,1
+51,46-64,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+40,18-45,Male,No,Kano,Yes,4,Yes,Yes,No,No,No,Yes,1
+48,46-64,Male,No,Oyo,Yes,1,Yes,No,No,No,No,No,0
+4,Under 5,Male,No,Kano North,No,3,Yes,No,No,No,No,No,0
+1,Under 5,Female,No,Plateau,No,0,Yes,No,No,No,Yes,No,0
+25,18-45,Female,No,Kano,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+7,5-17,Female,No,FCT,No,0,No,Yes,No,Yes,No,No,0
+14,5-17,Male,No,Oyo,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+32,18-45,Female,No,Oyo,Yes,3,No,No,Yes,Yes,No,No,1
+14,5-17,Female,No,Kano North,No,2,Yes,No,No,No,No,Yes,0
+10,5-17,Male,No,Niger,Yes,2,Yes,No,No,No,Yes,No,1
+39,18-45,Male,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+33,18-45,Male,No,Enugu,Yes,2,Yes,Yes,Yes,No,No,No,1
+39,18-45,Female,No,Plateau,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+14,5-17,Female,No,Kaduna,Yes,4,No,Yes,Yes,No,No,No,1
+8,5-17,Male,No,Jos,No,0,No,No,No,No,No,No,0
+9,5-17,Male,No,Lagos,No,4,No,No,No,No,Yes,No,0
+74,65+,Male,No,Oyo,Yes,4,No,No,Yes,Yes,Yes,Yes,1
+5,5-17,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+33,18-45,Male,No,Niger,No,0,No,No,No,No,No,No,0
+55,46-64,Female,No,Plateau,No,1,No,No,No,No,Yes,No,0
+33,18-45,Male,No,FCT,No,0,No,Yes,No,Yes,No,No,0
+28,18-45,Female,No,Cross River,Yes,5,Yes,No,No,Yes,Yes,Yes,1
+19,18-45,Female,No,Oyo,Yes,0,Yes,No,No,Yes,No,Yes,1
+36,18-45,Male,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+38,18-45,Male,No,Cross River,Yes,0,No,Yes,No,No,No,No,0
+17,5-17,Female,No,Niger,No,2,No,No,No,Yes,No,No,0
+24,18-45,Female,No,Rivers,Yes,2,Yes,Yes,No,No,No,No,1
+31,18-45,Male,No,Jos,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+10,5-17,Female,No,Jos,Yes,2,Yes,Yes,Yes,Yes,Yes,Yes,1
+16,5-17,Male,No,Rivers,Yes,2,Yes,Yes,No,Yes,No,No,1
+13,5-17,Female,No,Kano North,Yes,2,Yes,Yes,Yes,Yes,No,No,1
+46,46-64,Male,No,Enugu,Yes,0,Yes,Yes,No,Yes,No,No,1
+68,65+,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+36,18-45,Male,No,Kano North,Yes,0,Yes,No,No,Yes,No,No,0
+7,5-17,Female,No,Cross River,No,1,No,No,No,No,No,Yes,0
+29,18-45,Male,No,Niger,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+85,65+,Male,No,Enugu,No,0,No,No,No,Yes,No,No,0
+0,Under 5,Male,No,Niger,Yes,1,Yes,Yes,No,No,No,No,1
+26,18-45,Male,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+16,5-17,Female,No,Kaduna,Yes,0,Yes,No,No,Yes,No,Yes,1
+17,5-17,Female,No,Kaduna,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+25,18-45,Female,Yes,Oyo,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+31,18-45,Female,No,Niger,Yes,2,Yes,Yes,No,Yes,No,No,1
+7,5-17,Male,No,Rivers,Yes,1,No,Yes,No,No,Yes,Yes,1
+18,18-45,Female,No,Enugu,Yes,0,Yes,Yes,No,No,Yes,No,1
+11,5-17,Female,No,Rivers,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+37,18-45,Male,No,Lagos,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+33,18-45,Male,No,Jos,Yes,1,Yes,Yes,No,Yes,No,No,1
+21,18-45,Male,No,Kano North,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+13,5-17,Male,No,Kaduna,No,0,No,No,No,No,No,No,0
+26,18-45,Male,No,Niger,Yes,6,Yes,No,No,Yes,No,No,1
+7,5-17,Male,No,Cross River,No,0,No,Yes,No,Yes,No,Yes,0
+77,65+,Male,No,Oyo,No,1,Yes,No,Yes,No,No,No,0
+28,18-45,Female,No,Cross River,Yes,5,Yes,No,No,Yes,No,Yes,1
+20,18-45,Female,No,Rivers,Yes,3,Yes,Yes,Yes,Yes,Yes,Yes,1
+10,5-17,Female,No,Jos,No,0,No,Yes,No,Yes,No,No,0
+61,46-64,Male,No,Niger,Yes,8,No,No,No,Yes,Yes,Yes,1
+37,18-45,Female,No,Niger,Yes,1,Yes,No,Yes,Yes,Yes,No,1
+8,5-17,Male,No,Benue,Yes,6,No,Yes,Yes,Yes,Yes,Yes,1
+80,65+,Male,No,FCT,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+15,5-17,Male,No,Benue,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+54,46-64,Female,No,Benue,Yes,3,Yes,Yes,No,No,Yes,No,1
+19,18-45,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,No,No,1
+27,18-45,Male,No,Kaduna,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+25,18-45,Female,No,Benue,Yes,5,Yes,Yes,No,Yes,No,No,1
+26,18-45,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,No,No,1
+20,18-45,Male,No,Enugu,Yes,3,Yes,No,No,Yes,Yes,No,1
+43,18-45,Female,No,FCT,No,1,No,No,No,No,No,No,0
+11,5-17,Male,No,Cross River,Yes,1,No,Yes,Yes,No,Yes,No,1
+75,65+,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+23,18-45,Female,No,Kano North,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+15,5-17,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+71,65+,Male,No,Kaduna,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+85,65+,Male,No,Rivers,Yes,7,Yes,No,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Kaduna,Yes,0,No,No,No,Yes,Yes,No,1
+5,5-17,Male,No,Enugu,Yes,12,Yes,Yes,No,Yes,No,No,1
+51,46-64,Male,No,Lagos,Yes,6,No,Yes,No,Yes,No,No,1
+22,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,No,Yes,No,1
+4,Under 5,Male,No,Kaduna,Yes,1,Yes,Yes,Yes,No,No,No,1
+41,18-45,Male,No,Rivers,Yes,4,Yes,No,No,No,Yes,Yes,1
+37,18-45,Female,No,Niger,No,0,No,Yes,No,No,No,No,0
+35,18-45,Female,Yes,Cross River,No,1,No,No,No,No,No,No,0
+31,18-45,Female,No,Kaduna,No,0,No,Yes,No,No,No,No,0
+50,46-64,Male,No,Niger,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+26,18-45,Male,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+77,65+,Female,No,Lagos,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+16,5-17,Male,No,Kaduna,Yes,1,No,No,Yes,Yes,No,Yes,1
+10,5-17,Male,No,Jos,No,0,No,Yes,No,Yes,No,No,0
+14,5-17,Male,No,Plateau,No,1,No,Yes,No,Yes,No,Yes,0
+31,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+17,5-17,Female,No,Kaduna,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+17,5-17,Male,No,FCT,No,0,Yes,No,No,Yes,No,No,0
+62,46-64,Female,No,Benue,Yes,0,Yes,No,No,Yes,Yes,No,1
+37,18-45,Female,No,FCT,No,2,No,Yes,No,No,No,No,0
+13,5-17,Female,No,Niger,Yes,6,Yes,Yes,Yes,No,Yes,Yes,1
+29,18-45,Male,No,Kaduna,Yes,0,Yes,Yes,Yes,No,No,No,1
+0,Under 5,Male,No,Kaduna,Yes,0,Yes,Yes,No,Yes,No,No,1
+32,18-45,Male,No,Plateau,No,1,No,No,Yes,Yes,No,Yes,0
+26,18-45,Female,Yes,Kano,No,1,No,Yes,No,Yes,Yes,No,0
+30,18-45,Female,Yes,Benue,Yes,4,Yes,No,No,Yes,Yes,Yes,1
+18,18-45,Female,No,Kaduna,Yes,1,Yes,No,Yes,Yes,Yes,No,1
+17,5-17,Female,No,FCT,No,0,No,No,No,No,No,No,0
+36,18-45,Female,No,Niger,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+5,5-17,Female,No,Kano North,Yes,0,No,Yes,No,No,No,Yes,0
+76,65+,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+18,18-45,Female,No,Kaduna,Yes,2,Yes,No,Yes,No,Yes,Yes,1
+13,5-17,Female,No,Cross River,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+25,18-45,Male,No,Kano North,Yes,0,Yes,Yes,No,Yes,No,No,1
+42,18-45,Male,No,Kano North,No,0,Yes,No,No,No,No,No,0
+85,65+,Female,No,Plateau,No,0,No,No,No,Yes,No,No,0
+63,46-64,Male,No,Lagos,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+12,5-17,Male,No,Rivers,No,1,No,No,No,No,No,No,0
+8,5-17,Female,No,Rivers,Yes,2,Yes,Yes,Yes,No,No,Yes,1
+85,65+,Female,No,Lagos,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+43,18-45,Male,No,Lagos,Yes,0,Yes,No,No,Yes,No,Yes,1
+27,18-45,Male,No,Kano North,No,0,Yes,Yes,No,No,No,No,0
+62,46-64,Female,No,Kaduna,Yes,2,Yes,No,Yes,Yes,Yes,Yes,1
+36,18-45,Female,No,Kano North,No,2,No,No,No,No,No,No,0
+24,18-45,Male,No,Niger,Yes,2,No,No,Yes,No,Yes,No,1
+34,18-45,Female,No,Kaduna,No,0,No,Yes,No,No,No,No,0
+85,65+,Female,No,Plateau,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+21,18-45,Female,No,Delta,Yes,1,Yes,Yes,No,No,No,No,1
+30,18-45,Male,No,Kano North,No,1,No,Yes,No,No,No,No,0
+22,18-45,Female,No,Enugu,Yes,3,Yes,Yes,No,No,Yes,Yes,1
+16,5-17,Female,Yes,Niger,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+7,5-17,Male,No,Benue,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+10,5-17,Female,No,Lagos,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+17,5-17,Male,No,Benue,Yes,3,No,Yes,No,Yes,No,Yes,1
+8,5-17,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+16,5-17,Male,No,Jos,No,0,No,No,No,No,No,No,0
+13,5-17,Male,No,Jos,No,2,No,No,No,No,No,No,0
+30,18-45,Male,No,FCT,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+71,65+,Female,No,Niger,No,0,No,Yes,No,Yes,No,No,0
+21,18-45,Male,No,Kano North,No,0,No,Yes,No,No,Yes,No,0
+1,Under 5,Male,No,Kano,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+23,18-45,Female,No,Kaduna,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+20,18-45,Female,No,Kano North,No,0,No,Yes,Yes,No,No,No,0
+45,46-64,Female,No,FCT,No,1,No,No,No,Yes,No,No,0
+11,5-17,Male,No,Benue,Yes,1,Yes,Yes,Yes,No,Yes,No,1
+18,18-45,Female,No,Kano,Yes,0,No,Yes,No,No,Yes,Yes,1
+8,5-17,Male,No,Jos,No,1,Yes,No,No,No,No,No,0
+17,5-17,Female,Yes,Plateau,Yes,3,Yes,Yes,No,No,No,No,1
+34,18-45,Female,No,Kano North,Yes,1,Yes,Yes,No,Yes,No,Yes,0
+32,18-45,Female,No,FCT,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+27,18-45,Male,No,Lagos,No,0,No,No,Yes,No,Yes,No,0
+3,Under 5,Female,No,Benue,Yes,1,No,No,Yes,Yes,Yes,No,1
+25,18-45,Female,No,Jos,No,3,No,No,No,No,No,No,0
+52,46-64,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,No,No,1
+60,46-64,Female,No,Kano North,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+18,18-45,Female,No,Enugu,Yes,2,Yes,No,No,Yes,No,No,1
+25,18-45,Male,No,Cross River,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+36,18-45,Male,No,Oyo,Yes,8,No,Yes,Yes,Yes,Yes,No,1
+45,46-64,Female,No,Kano North,No,1,Yes,No,Yes,No,No,No,0
+17,5-17,Male,No,Lagos,Yes,0,No,No,Yes,Yes,Yes,No,1
+20,18-45,Female,Yes,Lagos,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+38,18-45,Female,No,Benue,Yes,8,Yes,Yes,No,Yes,No,Yes,1
+19,18-45,Female,No,Benue,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+27,18-45,Female,No,Delta,Yes,1,No,No,No,Yes,Yes,Yes,1
+42,18-45,Male,No,FCT,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+26,18-45,Male,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+19,18-45,Male,No,Plateau,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+14,5-17,Female,No,Kaduna,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+31,18-45,Female,No,FCT,No,0,No,No,No,No,No,No,0
+7,5-17,Female,No,Kaduna,Yes,5,Yes,Yes,Yes,Yes,Yes,No,1
+11,5-17,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,Yes,No,0
+22,18-45,Female,No,Kaduna,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+13,5-17,Male,No,Niger,Yes,2,Yes,Yes,No,No,Yes,No,1
+25,18-45,Female,No,Kano North,Yes,1,Yes,Yes,No,Yes,No,No,1
+6,5-17,Female,No,Jos,Yes,2,Yes,Yes,No,Yes,No,No,1
+32,18-45,Male,No,Kaduna,Yes,0,Yes,No,No,No,Yes,Yes,1
+10,5-17,Female,No,Jos,Yes,4,Yes,Yes,No,Yes,Yes,Yes,1
+72,65+,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+49,46-64,Male,No,Niger,No,0,Yes,Yes,No,Yes,No,No,0
+7,5-17,Female,No,Benue,Yes,0,Yes,Yes,No,No,No,No,1
+41,18-45,Male,No,Niger,Yes,1,No,Yes,Yes,Yes,No,Yes,1
+7,5-17,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+25,18-45,Male,No,Plateau,No,0,No,No,No,Yes,No,No,0
+31,18-45,Male,No,Enugu,Yes,0,Yes,Yes,No,No,Yes,No,1
+22,18-45,Female,Yes,Lagos,Yes,0,No,Yes,No,Yes,No,No,1
+25,18-45,Male,No,Plateau,No,1,No,No,Yes,No,No,No,0
+12,5-17,Female,No,Benue,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+25,18-45,Female,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+51,46-64,Female,No,Cross River,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+62,46-64,Female,No,Benue,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+28,18-45,Female,No,FCT,No,1,No,No,No,No,Yes,No,0
+85,65+,Female,No,FCT,No,0,No,No,No,No,No,No,0
+40,18-45,Male,No,Benue,Yes,4,Yes,No,No,No,No,Yes,1
+26,18-45,Female,Yes,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+34,18-45,Female,Yes,Kano,Yes,3,Yes,No,No,Yes,No,Yes,1
+8,5-17,Female,No,Kaduna,Yes,0,No,Yes,No,No,No,No,1
+69,65+,Male,No,Plateau,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+44,18-45,Female,No,Cross River,No,0,No,No,No,No,No,No,0
+5,5-17,Female,No,Cross River,Yes,5,No,Yes,No,No,No,No,1
+11,5-17,Male,No,Niger,Yes,2,Yes,No,Yes,Yes,Yes,No,1
+21,18-45,Female,Yes,Jos,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+62,46-64,Female,No,Plateau,Yes,2,No,Yes,Yes,Yes,No,No,1
+44,18-45,Female,No,Rivers,Yes,14,Yes,Yes,Yes,Yes,No,Yes,1
+37,18-45,Male,No,Plateau,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+21,18-45,Female,No,Cross River,Yes,1,Yes,No,No,Yes,No,Yes,1
+4,Under 5,Male,No,Benue,Yes,3,Yes,No,Yes,Yes,Yes,No,1
+74,65+,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+6,5-17,Female,No,Kano,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+17,5-17,Female,No,Cross River,Yes,2,Yes,Yes,No,No,No,Yes,1
+37,18-45,Male,No,FCT,No,0,No,No,No,Yes,No,No,0
+77,65+,Male,No,Benue,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+24,18-45,Female,No,FCT,Yes,7,Yes,Yes,No,Yes,No,No,1
+22,18-45,Male,No,Rivers,No,2,No,No,Yes,No,Yes,No,0
+18,18-45,Female,No,Lagos,Yes,3,No,Yes,Yes,Yes,Yes,Yes,1
+50,46-64,Female,No,Jos,Yes,1,Yes,Yes,No,Yes,No,No,1
+24,18-45,Female,No,FCT,Yes,5,Yes,Yes,No,No,Yes,Yes,1
+46,46-64,Female,No,Rivers,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+25,18-45,Female,Yes,Delta,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+11,5-17,Male,No,Kaduna,Yes,8,Yes,No,No,Yes,No,Yes,1
+5,5-17,Female,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+13,5-17,Male,No,Delta,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+10,5-17,Male,No,Kano North,Yes,3,No,No,Yes,Yes,No,Yes,1
+39,18-45,Male,No,Kano North,No,0,No,No,No,Yes,No,No,0
+31,18-45,Female,No,Oyo,Yes,3,No,Yes,No,No,Yes,Yes,1
+12,5-17,Female,No,Enugu,Yes,6,Yes,Yes,No,Yes,No,No,1
+63,46-64,Male,No,Cross River,Yes,1,No,Yes,No,No,No,Yes,1
+59,46-64,Male,No,Cross River,Yes,13,Yes,Yes,No,Yes,No,Yes,1
+16,5-17,Male,No,Enugu,Yes,5,No,Yes,No,No,Yes,Yes,1
+16,5-17,Female,No,FCT,No,1,Yes,Yes,No,No,No,No,0
+50,46-64,Female,No,Lagos,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+28,18-45,Male,No,FCT,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+35,18-45,Female,No,Niger,Yes,9,Yes,No,No,Yes,No,No,1
+14,5-17,Female,No,Delta,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+52,46-64,Female,No,Lagos,Yes,0,Yes,Yes,No,No,No,Yes,1
+10,5-17,Female,No,Cross River,No,0,No,No,No,No,No,No,0
+33,18-45,Male,No,Oyo,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+16,5-17,Female,No,FCT,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+38,18-45,Male,No,Kano,Yes,0,Yes,No,Yes,No,Yes,No,1
+53,46-64,Male,No,Cross River,Yes,3,Yes,No,Yes,Yes,Yes,Yes,1
+41,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+38,18-45,Male,No,Niger,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+52,46-64,Male,No,Kano North,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+16,5-17,Male,No,Plateau,Yes,3,No,No,No,Yes,No,Yes,1
+20,18-45,Female,No,Jos,No,0,Yes,No,No,No,No,No,0
+7,5-17,Male,No,Niger,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+85,65+,Female,No,Kano,No,2,Yes,Yes,No,No,Yes,No,0
+27,18-45,Female,No,Plateau,No,0,No,No,No,No,Yes,No,0
+41,18-45,Female,No,FCT,No,4,No,No,Yes,No,No,Yes,0
+22,18-45,Male,No,Benue,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+19,18-45,Female,No,Benue,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+35,18-45,Female,No,Kaduna,Yes,1,No,Yes,Yes,Yes,Yes,Yes,1
+22,18-45,Female,No,Benue,Yes,1,Yes,No,Yes,Yes,Yes,No,1
+50,46-64,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+15,5-17,Female,No,Kano North,No,1,No,Yes,No,No,No,No,0
+6,5-17,Female,No,Rivers,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+85,65+,Female,No,Plateau,No,0,No,No,Yes,Yes,Yes,No,0
+42,18-45,Female,No,Kaduna,Yes,3,Yes,Yes,No,No,No,Yes,1
+25,18-45,Male,No,Plateau,No,0,Yes,No,No,No,No,No,0
+48,46-64,Male,No,Benue,No,1,No,Yes,No,No,No,No,0
+34,18-45,Male,No,Rivers,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+19,18-45,Male,No,Kaduna,No,0,No,No,No,Yes,No,No,0
+45,46-64,Male,No,Kano,Yes,1,No,No,No,No,Yes,No,1
+13,5-17,Female,No,Kano North,No,0,No,Yes,No,No,No,No,0
+24,18-45,Female,No,Benue,Yes,1,No,Yes,No,Yes,No,Yes,1
+31,18-45,Female,No,Niger,Yes,2,Yes,Yes,Yes,No,No,Yes,1
+18,18-45,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+19,18-45,Female,No,Benue,Yes,6,No,Yes,Yes,Yes,Yes,Yes,1
+44,18-45,Male,No,Kaduna,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+20,18-45,Female,No,Lagos,Yes,1,No,No,Yes,No,Yes,Yes,1
+25,18-45,Female,No,Kaduna,Yes,4,Yes,Yes,No,No,No,No,1
+8,5-17,Female,No,Plateau,No,0,No,No,No,No,Yes,No,0
+22,18-45,Female,No,Kaduna,Yes,2,Yes,No,No,No,Yes,Yes,1
+23,18-45,Female,No,Kaduna,Yes,7,No,No,No,Yes,No,No,1
+38,18-45,Female,Yes,Benue,No,0,No,Yes,No,No,No,No,0
+56,46-64,Male,No,Rivers,Yes,0,No,Yes,Yes,No,No,No,1
+6,5-17,Female,No,Kano North,No,0,No,Yes,No,No,No,No,0
+23,18-45,Female,No,Kaduna,Yes,2,No,No,Yes,Yes,Yes,No,1
+70,65+,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+19,18-45,Female,No,Delta,No,0,No,No,No,No,Yes,No,0
+13,5-17,Female,No,Plateau,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+24,18-45,Male,No,Lagos,No,1,Yes,No,No,No,No,No,0
+12,5-17,Female,No,Rivers,Yes,2,No,No,No,Yes,No,No,1
+30,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+29,18-45,Female,No,Delta,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+32,18-45,Male,No,Benue,Yes,6,No,Yes,No,Yes,No,Yes,1
+44,18-45,Male,No,Jos,No,0,Yes,No,No,No,No,Yes,0
+11,5-17,Male,No,Lagos,Yes,2,Yes,Yes,No,No,No,No,1
+28,18-45,Female,No,Niger,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+21,18-45,Male,No,Oyo,No,1,No,No,No,No,No,No,0
+24,18-45,Male,No,FCT,Yes,1,Yes,Yes,No,No,No,Yes,1
+12,5-17,Male,No,Kaduna,No,1,No,No,No,Yes,No,No,0
+46,46-64,Female,No,Cross River,Yes,1,Yes,No,Yes,No,Yes,No,1
+16,5-17,Male,No,Plateau,No,0,No,No,No,No,Yes,No,0
+29,18-45,Female,Yes,Rivers,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+7,5-17,Female,No,Enugu,Yes,0,No,No,Yes,Yes,No,Yes,1
+52,46-64,Male,No,Benue,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+74,65+,Female,No,Jos,No,1,No,No,No,Yes,No,No,0
+20,18-45,Male,No,Plateau,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+47,46-64,Female,No,Enugu,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+44,18-45,Female,No,Jos,No,1,No,No,No,Yes,No,No,0
+12,5-17,Male,No,Enugu,Yes,4,No,No,Yes,Yes,Yes,Yes,1
+26,18-45,Female,No,Jos,Yes,0,Yes,Yes,No,No,No,No,0
+41,18-45,Female,No,Oyo,Yes,0,Yes,Yes,No,No,Yes,No,1
+10,5-17,Female,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+29,18-45,Female,Yes,Niger,Yes,1,No,Yes,Yes,No,No,No,1
+15,5-17,Male,No,Jos,Yes,4,Yes,Yes,Yes,Yes,No,Yes,1
+20,18-45,Male,No,Niger,Yes,2,No,No,No,Yes,No,No,0
+39,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+29,18-45,Male,No,Cross River,Yes,1,Yes,Yes,Yes,No,Yes,Yes,1
+42,18-45,Male,No,Plateau,No,0,No,No,No,Yes,No,No,0
+59,46-64,Male,No,Kano,Yes,1,Yes,Yes,No,No,Yes,No,1
+30,18-45,Female,No,Benue,No,0,No,No,No,No,No,Yes,0
+34,18-45,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+6,5-17,Male,No,Benue,Yes,3,Yes,No,No,Yes,Yes,No,1
+34,18-45,Male,No,FCT,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+67,65+,Male,No,Benue,No,0,No,No,No,No,No,No,0
+32,18-45,Male,No,Enugu,No,1,No,No,No,No,No,Yes,0
+40,18-45,Male,No,Rivers,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+49,46-64,Female,No,Rivers,Yes,2,Yes,No,No,No,Yes,Yes,1
+11,5-17,Female,No,Benue,No,1,No,No,No,No,No,No,0
+74,65+,Female,No,Delta,Yes,7,Yes,Yes,No,No,Yes,Yes,1
+36,18-45,Female,No,Plateau,No,1,No,No,No,No,Yes,No,0
+6,5-17,Male,No,Plateau,No,0,No,No,No,No,Yes,No,0
+24,18-45,Male,No,Oyo,Yes,6,No,Yes,Yes,Yes,No,No,1
+25,18-45,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+20,18-45,Male,No,Plateau,Yes,1,Yes,No,No,Yes,No,No,0
+43,18-45,Male,No,Delta,Yes,0,No,Yes,Yes,Yes,No,No,1
+13,5-17,Male,No,Enugu,No,0,No,No,No,No,No,No,0
+25,18-45,Female,No,FCT,No,1,No,No,Yes,Yes,No,No,0
+21,18-45,Female,No,Kano North,No,3,No,No,No,No,No,Yes,0
+25,18-45,Female,No,Kano North,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+51,46-64,Male,No,Niger,Yes,2,No,Yes,Yes,No,Yes,No,1
+32,18-45,Female,No,Plateau,No,1,Yes,No,No,No,No,No,0
+13,5-17,Male,No,Kaduna,Yes,2,No,No,No,Yes,Yes,No,1
+27,18-45,Male,No,Kaduna,Yes,0,Yes,No,No,No,Yes,Yes,1
+26,18-45,Female,No,Plateau,No,0,No,No,Yes,No,No,No,0
+21,18-45,Male,No,Jos,No,0,Yes,Yes,No,No,No,No,0
+16,5-17,Female,No,Plateau,Yes,1,Yes,Yes,No,Yes,Yes,Yes,0
+17,5-17,Male,No,Plateau,No,1,No,Yes,No,No,No,No,0
+53,46-64,Female,No,Enugu,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+60,46-64,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+62,46-64,Male,No,Delta,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+6,5-17,Female,No,Kano North,No,1,No,No,No,No,No,Yes,0
+85,65+,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+63,46-64,Female,No,Enugu,No,0,No,No,No,No,No,No,0
+37,18-45,Female,No,FCT,Yes,0,No,Yes,Yes,Yes,Yes,No,1
+85,65+,Male,No,FCT,No,0,Yes,No,No,No,No,No,0
+8,5-17,Female,No,Delta,No,0,No,Yes,No,No,No,No,0
+11,5-17,Female,No,Kano,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+15,5-17,Female,No,Enugu,Yes,3,No,Yes,Yes,Yes,Yes,Yes,1
+36,18-45,Male,No,FCT,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+8,5-17,Male,No,Benue,Yes,7,Yes,Yes,Yes,Yes,Yes,Yes,1
+39,18-45,Female,No,Plateau,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+8,5-17,Female,No,Kaduna,Yes,3,Yes,No,Yes,No,No,Yes,1
+32,18-45,Female,Yes,Oyo,Yes,0,Yes,Yes,No,No,Yes,No,1
+15,5-17,Female,No,Jos,Yes,1,Yes,Yes,No,No,No,No,0
+81,65+,Female,No,Cross River,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+53,46-64,Male,No,Oyo,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+35,18-45,Male,No,Delta,Yes,1,No,No,No,No,No,No,0
+48,46-64,Male,No,Plateau,Yes,6,Yes,Yes,No,Yes,No,No,1
+40,18-45,Female,No,Cross River,Yes,1,Yes,Yes,No,No,Yes,Yes,1
+23,18-45,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,No,No,1
+8,5-17,Male,No,Rivers,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+61,46-64,Female,No,Rivers,Yes,2,No,Yes,No,No,No,No,0
+44,18-45,Male,No,Rivers,No,0,No,No,No,Yes,No,No,0
+52,46-64,Female,No,Niger,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+4,Under 5,Female,No,Jos,Yes,0,No,Yes,No,No,No,Yes,1
+17,5-17,Male,No,Cross River,Yes,0,No,Yes,Yes,Yes,No,No,0
+22,18-45,Female,No,Jos,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+25,18-45,Male,No,Kaduna,Yes,4,Yes,No,Yes,Yes,Yes,Yes,1
+26,18-45,Male,No,Jos,Yes,1,Yes,Yes,Yes,No,Yes,No,1
+48,46-64,Female,No,Niger,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+43,18-45,Male,No,Niger,Yes,1,Yes,Yes,No,No,No,Yes,1
+33,18-45,Female,Yes,Benue,Yes,3,Yes,Yes,No,Yes,No,Yes,1
+71,65+,Male,No,Kaduna,No,0,Yes,No,No,No,No,No,0
+25,18-45,Female,No,Lagos,Yes,1,Yes,Yes,Yes,No,No,No,1
+8,5-17,Female,No,Plateau,No,0,No,Yes,No,Yes,No,No,0
+27,18-45,Male,No,Kano North,Yes,1,Yes,No,No,Yes,Yes,No,1
+28,18-45,Male,No,Kano,Yes,1,Yes,No,Yes,No,Yes,Yes,1
+27,18-45,Female,No,Enugu,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+11,5-17,Female,No,Niger,No,0,No,No,No,No,No,No,0
+11,5-17,Female,No,Kaduna,No,0,Yes,No,No,Yes,No,Yes,0
+19,18-45,Female,Yes,Kaduna,No,0,No,No,No,No,Yes,No,0
+61,46-64,Female,No,Kano North,Yes,1,Yes,No,Yes,Yes,No,No,1
+34,18-45,Female,No,Delta,Yes,1,Yes,No,No,Yes,No,Yes,1
+19,18-45,Male,No,Rivers,Yes,3,No,Yes,Yes,No,Yes,Yes,1
+80,65+,Male,No,Plateau,Yes,0,Yes,Yes,No,Yes,No,No,0
+20,18-45,Male,No,Niger,Yes,3,Yes,No,No,No,No,Yes,1
+38,18-45,Female,No,Plateau,Yes,0,No,Yes,No,Yes,Yes,Yes,1
+5,5-17,Female,No,FCT,No,0,No,No,No,No,No,No,0
+24,18-45,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+12,5-17,Female,No,Delta,No,2,Yes,No,No,No,No,No,0
+70,65+,Male,No,Plateau,No,1,No,Yes,No,No,Yes,No,0
+10,5-17,Male,No,Plateau,No,2,No,No,No,No,Yes,No,0
+52,46-64,Male,No,Jos,No,0,No,No,No,No,No,No,0
+48,46-64,Female,No,Kano North,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+22,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+23,18-45,Male,No,Kano North,Yes,1,Yes,Yes,No,Yes,No,No,0
+30,18-45,Male,No,Kano,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+5,5-17,Male,No,Enugu,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+21,18-45,Female,No,Cross River,Yes,2,No,Yes,No,Yes,No,Yes,1
+12,5-17,Male,No,Plateau,Yes,3,Yes,No,Yes,Yes,Yes,No,1
+12,5-17,Male,No,Rivers,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+28,18-45,Female,No,Kano,Yes,2,Yes,Yes,Yes,Yes,Yes,No,1
+54,46-64,Female,No,Jos,No,0,No,No,No,No,No,Yes,0
+14,5-17,Female,No,FCT,Yes,3,Yes,No,Yes,Yes,No,No,1
+50,46-64,Female,No,FCT,No,1,No,No,No,No,No,No,0
+11,5-17,Male,No,Lagos,Yes,0,Yes,No,Yes,Yes,No,No,1
+67,65+,Female,No,Kano,No,2,No,Yes,No,No,No,No,0
+11,5-17,Male,No,Lagos,Yes,10,Yes,No,Yes,Yes,No,Yes,1
+42,18-45,Male,No,Rivers,Yes,2,Yes,No,Yes,No,Yes,No,1
+59,46-64,Female,No,Jos,Yes,4,Yes,Yes,Yes,Yes,No,Yes,1
+32,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+30,18-45,Female,No,Enugu,Yes,0,Yes,No,No,No,No,No,0
+17,5-17,Female,No,Oyo,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+24,18-45,Female,No,Kano North,Yes,0,Yes,No,No,No,No,Yes,0
+37,18-45,Female,Yes,Cross River,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+15,5-17,Female,Yes,Kaduna,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+37,18-45,Male,No,Delta,Yes,1,Yes,No,Yes,No,Yes,No,1
+15,5-17,Female,No,Benue,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+3,Under 5,Male,No,Kaduna,Yes,0,No,Yes,No,Yes,No,Yes,1
+22,18-45,Female,No,Rivers,No,2,Yes,No,No,Yes,No,No,0
+43,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+24,18-45,Female,No,Plateau,No,1,No,Yes,No,No,Yes,No,0
+16,5-17,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+8,5-17,Male,No,Delta,No,0,No,Yes,No,No,No,No,0
+25,18-45,Male,No,FCT,Yes,0,No,Yes,No,Yes,No,No,0
+56,46-64,Female,No,Delta,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+40,18-45,Male,No,Kaduna,No,0,No,No,No,Yes,Yes,No,0
+35,18-45,Female,No,Kano,No,0,No,Yes,No,No,No,No,0
+42,18-45,Female,No,Rivers,Yes,0,No,No,No,Yes,Yes,No,1
+10,5-17,Female,No,Kano,Yes,2,No,Yes,No,Yes,No,Yes,1
+17,5-17,Male,No,Plateau,No,2,No,No,No,No,No,No,0
+11,5-17,Male,No,Kaduna,No,5,No,No,No,Yes,No,No,0
+61,46-64,Male,No,Kano,Yes,0,Yes,No,No,Yes,Yes,No,1
+19,18-45,Male,No,Jos,No,0,No,Yes,No,No,No,Yes,0
+11,5-17,Female,No,Kaduna,Yes,0,Yes,Yes,No,Yes,No,No,1
+19,18-45,Female,No,Kano,Yes,0,No,Yes,Yes,No,Yes,No,1
+64,46-64,Female,No,Niger,No,1,No,Yes,No,No,No,No,0
+36,18-45,Male,No,Enugu,Yes,0,No,No,No,No,No,No,0
+33,18-45,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+49,46-64,Male,No,Plateau,Yes,0,No,Yes,No,Yes,Yes,No,0
+19,18-45,Male,No,Oyo,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+85,65+,Female,No,Delta,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+39,18-45,Male,No,Lagos,Yes,0,Yes,No,No,Yes,No,Yes,1
+3,Under 5,Male,No,Niger,Yes,0,Yes,No,No,No,No,Yes,1
+11,5-17,Female,No,Kano North,Yes,1,No,No,No,No,Yes,Yes,0
+50,46-64,Female,No,Oyo,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+27,18-45,Male,No,Benue,Yes,5,Yes,Yes,Yes,Yes,Yes,No,1
+40,18-45,Male,No,Kano North,Yes,2,Yes,Yes,Yes,No,No,Yes,1
+21,18-45,Male,No,Rivers,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+57,46-64,Male,No,Oyo,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+49,46-64,Male,No,Niger,Yes,1,No,Yes,No,No,No,Yes,1
+38,18-45,Male,No,Delta,Yes,4,No,Yes,No,Yes,No,No,1
+49,46-64,Female,No,Cross River,Yes,4,No,Yes,No,No,No,No,1
+47,46-64,Female,No,Plateau,No,1,No,No,No,No,No,No,0
+13,5-17,Male,No,Rivers,Yes,3,Yes,Yes,No,Yes,Yes,No,1
+20,18-45,Male,No,Enugu,Yes,0,No,Yes,Yes,No,No,Yes,1
+21,18-45,Female,No,Plateau,Yes,2,Yes,No,No,Yes,No,Yes,1
+14,5-17,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+71,65+,Male,No,Jos,No,0,No,No,No,No,No,No,0
+26,18-45,Male,No,Kano North,Yes,0,No,Yes,No,No,No,Yes,0
+52,46-64,Male,No,Niger,No,0,No,No,No,No,No,No,0
+3,Under 5,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+18,18-45,Male,No,FCT,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+15,5-17,Female,No,Kano,Yes,10,Yes,Yes,Yes,Yes,No,Yes,1
+38,18-45,Female,Yes,Jos,No,3,No,No,Yes,No,Yes,No,0
+29,18-45,Male,No,Cross River,Yes,0,Yes,Yes,Yes,No,No,No,1
+11,5-17,Female,No,Plateau,No,0,No,No,No,No,Yes,No,0
+10,5-17,Male,No,Plateau,No,0,No,No,No,Yes,No,No,0
+4,Under 5,Female,No,Lagos,Yes,2,No,Yes,Yes,Yes,Yes,No,1
+1,Under 5,Female,No,Oyo,Yes,0,Yes,No,No,Yes,No,Yes,1
+26,18-45,Male,No,Benue,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+83,65+,Female,No,Kano North,Yes,3,Yes,No,No,No,Yes,Yes,1
+28,18-45,Male,No,Jos,No,2,Yes,Yes,No,No,No,No,0
+12,5-17,Female,No,Jos,No,2,No,Yes,No,No,No,No,0
+27,18-45,Male,No,Plateau,No,0,Yes,No,No,No,No,No,0
+19,18-45,Male,No,Benue,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+52,46-64,Male,No,Niger,Yes,2,Yes,No,No,Yes,No,No,1
+13,5-17,Female,No,Kano North,No,0,Yes,No,Yes,No,No,No,0
+29,18-45,Male,No,FCT,Yes,1,No,Yes,No,Yes,No,No,0
+22,18-45,Male,No,Lagos,Yes,6,Yes,Yes,Yes,No,Yes,Yes,1
+50,46-64,Female,No,Plateau,No,1,No,No,Yes,No,No,No,0
+12,5-17,Male,No,Rivers,No,0,No,Yes,No,No,No,No,0
+3,Under 5,Male,No,Rivers,No,0,No,Yes,No,No,No,No,0
+6,5-17,Male,No,Oyo,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+10,5-17,Female,No,Rivers,Yes,7,Yes,Yes,No,No,Yes,No,1
+32,18-45,Male,No,Enugu,Yes,14,Yes,No,Yes,Yes,Yes,Yes,1
+33,18-45,Male,No,Enugu,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+5,5-17,Male,No,Delta,Yes,3,No,Yes,No,Yes,Yes,No,1
+30,18-45,Female,No,Delta,No,0,No,No,No,No,Yes,No,0
+20,18-45,Male,No,Niger,Yes,2,No,No,Yes,No,No,Yes,1
+17,5-17,Male,No,Oyo,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+18,18-45,Male,No,Kano North,No,0,No,No,No,No,No,Yes,0
+85,65+,Male,No,Plateau,No,5,No,No,Yes,No,Yes,No,0
+17,5-17,Male,No,FCT,Yes,0,Yes,Yes,No,Yes,No,No,1
+23,18-45,Male,No,Oyo,Yes,1,No,Yes,No,No,Yes,Yes,1
+24,18-45,Female,No,Lagos,No,0,No,No,No,Yes,No,Yes,0
+9,5-17,Male,No,Jos,No,0,No,No,No,Yes,No,No,0
+56,46-64,Male,No,Rivers,Yes,3,No,Yes,No,Yes,Yes,No,0
+18,18-45,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+49,46-64,Male,No,Kaduna,Yes,1,No,Yes,No,No,No,Yes,1
+85,65+,Male,No,Rivers,No,0,No,Yes,No,Yes,No,No,0
+65,65+,Male,No,Oyo,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+27,18-45,Male,No,Benue,No,5,Yes,No,No,No,No,No,0
+18,18-45,Female,No,Niger,Yes,4,Yes,Yes,No,Yes,No,Yes,1
+54,46-64,Male,No,Delta,Yes,7,Yes,No,No,No,Yes,Yes,1
+15,5-17,Male,No,Jos,Yes,1,Yes,Yes,No,Yes,No,No,1
+22,18-45,Female,No,Oyo,Yes,2,Yes,No,Yes,Yes,Yes,Yes,1
+53,46-64,Female,No,Lagos,Yes,1,No,Yes,No,No,No,Yes,0
+3,Under 5,Female,No,Enugu,No,0,No,No,No,No,No,No,0
+26,18-45,Male,No,Benue,Yes,0,No,No,No,Yes,Yes,No,1
+39,18-45,Male,No,Cross River,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+17,5-17,Male,No,Oyo,Yes,0,No,No,No,No,No,Yes,0
+3,Under 5,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+32,18-45,Male,No,Niger,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+53,46-64,Female,No,Enugu,No,0,No,No,No,No,No,No,0
+25,18-45,Male,No,Lagos,Yes,13,Yes,Yes,Yes,Yes,Yes,Yes,1
+31,18-45,Female,No,Kano North,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+80,65+,Male,No,Kaduna,No,1,No,Yes,No,No,No,No,0
+41,18-45,Male,No,Kano,Yes,3,Yes,Yes,No,Yes,No,No,1
+20,18-45,Male,No,Jos,No,0,No,No,No,No,No,No,0
+27,18-45,Male,No,Jos,No,1,No,No,No,Yes,No,No,0
+17,5-17,Male,No,Kano,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+39,18-45,Female,No,Lagos,Yes,1,Yes,Yes,No,No,No,No,1
+23,18-45,Male,No,Kano North,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+26,18-45,Female,No,Kano North,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+6,5-17,Female,No,Benue,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+7,5-17,Male,No,Plateau,No,0,No,No,No,Yes,Yes,No,0
+58,46-64,Male,No,FCT,No,1,No,No,Yes,No,No,No,0
+43,18-45,Male,No,Kaduna,Yes,0,Yes,Yes,No,No,No,No,1
+37,18-45,Female,No,Delta,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+55,46-64,Female,No,Cross River,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+23,18-45,Female,No,Plateau,Yes,1,No,Yes,No,No,Yes,Yes,1
+1,Under 5,Female,No,Delta,Yes,0,Yes,No,No,Yes,Yes,No,1
+12,5-17,Female,No,Kaduna,Yes,5,Yes,Yes,Yes,No,Yes,Yes,1
+22,18-45,Female,No,Niger,Yes,12,Yes,Yes,Yes,Yes,No,No,1
+26,18-45,Female,No,Enugu,Yes,4,Yes,Yes,Yes,No,Yes,Yes,1
+41,18-45,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+23,18-45,Female,No,Delta,No,2,No,No,Yes,No,No,No,0
+18,18-45,Male,No,Enugu,Yes,3,Yes,Yes,No,No,No,No,1
+41,18-45,Male,No,Kano North,No,0,No,Yes,No,No,No,No,0
+29,18-45,Female,No,Niger,Yes,0,Yes,Yes,Yes,No,No,No,1
+38,18-45,Female,No,FCT,No,1,Yes,No,No,No,No,No,0
+30,18-45,Female,No,Oyo,Yes,7,Yes,Yes,No,Yes,No,Yes,1
+55,46-64,Female,No,Niger,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+3,Under 5,Male,No,Lagos,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+9,5-17,Female,No,Kaduna,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+81,65+,Female,No,Oyo,Yes,1,Yes,Yes,Yes,Yes,Yes,No,1
+8,5-17,Male,No,Rivers,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+25,18-45,Female,No,Rivers,No,0,No,Yes,No,No,No,No,0
+14,5-17,Female,No,Benue,Yes,6,Yes,Yes,No,Yes,Yes,Yes,1
+44,18-45,Female,No,Plateau,No,1,No,Yes,No,No,No,No,0
+17,5-17,Male,No,Kano,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+9,5-17,Female,No,Lagos,No,0,No,Yes,No,No,No,No,0
+18,18-45,Male,No,Cross River,Yes,1,Yes,No,Yes,Yes,Yes,Yes,1
+27,18-45,Female,No,Lagos,Yes,10,Yes,Yes,Yes,Yes,Yes,No,1
+38,18-45,Female,No,Oyo,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+51,46-64,Female,No,Oyo,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+53,46-64,Female,No,Cross River,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+9,5-17,Male,No,Lagos,Yes,0,Yes,No,No,Yes,No,No,1
+48,46-64,Female,No,Lagos,Yes,2,Yes,No,No,Yes,Yes,Yes,1
+11,5-17,Male,No,Benue,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+46,46-64,Female,No,Kano North,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+39,18-45,Male,No,Rivers,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+22,18-45,Male,No,Jos,Yes,0,Yes,Yes,No,No,No,Yes,0
+21,18-45,Male,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+5,5-17,Female,No,FCT,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+4,Under 5,Female,No,Niger,No,0,No,No,No,No,No,No,0
+85,65+,Female,No,Lagos,Yes,1,Yes,Yes,No,Yes,No,No,1
+21,18-45,Male,No,Lagos,Yes,2,Yes,Yes,No,No,No,No,1
+54,46-64,Female,No,Kano North,No,1,No,No,No,No,No,No,0
+31,18-45,Female,No,Oyo,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+4,Under 5,Female,No,Oyo,Yes,1,Yes,Yes,No,No,Yes,No,1
+32,18-45,Male,No,Lagos,Yes,2,No,No,No,No,No,Yes,1
+7,5-17,Female,No,Oyo,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+33,18-45,Male,No,Niger,Yes,1,No,No,No,No,Yes,Yes,1
+4,Under 5,Male,No,Rivers,Yes,1,Yes,Yes,No,No,No,Yes,1
+27,18-45,Female,No,FCT,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+7,5-17,Male,No,Kano North,Yes,1,Yes,Yes,Yes,No,No,Yes,1
+11,5-17,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+30,18-45,Male,No,Kaduna,Yes,2,No,Yes,Yes,Yes,No,No,1
+12,5-17,Female,No,Jos,No,3,No,No,No,No,No,No,0
+85,65+,Male,No,Benue,Yes,4,No,No,No,Yes,No,No,1
+5,5-17,Male,No,Jos,No,0,No,Yes,No,No,No,No,0
+12,5-17,Female,No,Oyo,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+39,18-45,Female,Yes,Niger,Yes,0,Yes,No,No,No,No,No,1
+24,18-45,Female,No,Cross River,Yes,3,Yes,Yes,No,No,No,No,1
+23,18-45,Female,No,Oyo,Yes,8,No,Yes,No,No,Yes,No,1
+35,18-45,Female,Yes,Benue,Yes,4,Yes,Yes,Yes,Yes,Yes,Yes,1
+46,46-64,Male,No,Niger,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+85,65+,Female,No,Plateau,Yes,1,Yes,Yes,No,Yes,No,No,0
+74,65+,Female,No,Jos,No,0,No,No,No,No,No,No,0
+21,18-45,Male,No,Lagos,Yes,2,Yes,No,No,No,No,No,1
+18,18-45,Female,No,Kaduna,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+30,18-45,Male,No,Delta,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+13,5-17,Male,No,Oyo,No,0,No,No,No,Yes,Yes,No,0
+24,18-45,Female,Yes,Benue,Yes,1,Yes,No,No,Yes,No,No,1
+12,5-17,Female,No,FCT,No,1,No,No,No,No,No,No,0
+5,5-17,Female,No,Cross River,Yes,0,Yes,No,Yes,No,Yes,No,1
+33,18-45,Female,No,Cross River,Yes,4,No,Yes,Yes,No,No,No,1
+39,18-45,Male,No,FCT,Yes,0,Yes,Yes,Yes,No,No,Yes,1
+35,18-45,Male,No,Jos,No,2,No,No,Yes,Yes,No,No,0
+38,18-45,Male,No,Rivers,No,0,No,Yes,No,No,No,No,0
+25,18-45,Male,No,Kano North,No,1,No,No,No,No,No,No,0
+13,5-17,Female,No,Cross River,Yes,2,Yes,No,No,Yes,No,Yes,1
+32,18-45,Female,No,FCT,Yes,1,Yes,Yes,No,No,Yes,No,0
+52,46-64,Male,No,Niger,Yes,2,Yes,Yes,No,No,No,Yes,1
+3,Under 5,Male,No,Delta,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+14,5-17,Female,No,Benue,Yes,8,No,No,No,No,No,No,1
+39,18-45,Female,No,Plateau,No,2,No,No,No,No,No,No,0
+9,5-17,Male,No,Rivers,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+1,Under 5,Female,No,Lagos,No,0,Yes,No,No,No,No,No,0
+40,18-45,Male,No,Rivers,Yes,6,Yes,Yes,No,Yes,Yes,Yes,1
+79,65+,Male,No,Jos,No,0,No,Yes,No,No,No,No,0
+13,5-17,Male,No,Plateau,No,0,No,Yes,No,No,No,No,0
+35,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,No,No,No,1
+37,18-45,Male,No,Lagos,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+59,46-64,Female,No,Kaduna,No,0,No,No,No,Yes,No,No,0
+27,18-45,Male,No,Kaduna,No,0,No,No,No,Yes,No,No,0
+21,18-45,Male,No,Delta,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+34,18-45,Female,No,FCT,No,0,No,No,No,No,Yes,No,0
+52,46-64,Female,No,Cross River,Yes,5,Yes,Yes,No,Yes,Yes,Yes,1
+12,5-17,Male,No,Kaduna,Yes,0,Yes,No,No,No,Yes,No,1
+47,46-64,Female,No,Enugu,Yes,1,No,Yes,No,No,No,Yes,1
+12,5-17,Male,No,Enugu,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+13,5-17,Female,No,Rivers,No,0,No,No,No,Yes,No,No,0
+45,46-64,Male,No,Niger,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+17,5-17,Female,No,Kano,Yes,6,Yes,Yes,Yes,Yes,No,Yes,1
+67,65+,Female,No,Delta,Yes,0,Yes,No,No,Yes,No,No,1
+57,46-64,Male,No,FCT,No,0,No,No,No,No,No,No,0
+4,Under 5,Female,No,Benue,Yes,0,Yes,No,No,Yes,No,No,1
+6,5-17,Female,No,Niger,Yes,2,No,Yes,Yes,Yes,Yes,No,1
+38,18-45,Male,No,Kaduna,No,1,No,No,No,Yes,No,No,0
+77,65+,Female,No,Jos,Yes,1,Yes,Yes,No,No,No,Yes,1
+12,5-17,Male,No,Delta,No,1,No,Yes,Yes,No,Yes,No,0
+30,18-45,Female,No,Enugu,No,0,No,Yes,No,No,No,No,0
+30,18-45,Male,No,Niger,Yes,1,Yes,No,No,No,Yes,Yes,1
+17,5-17,Female,No,Plateau,No,0,Yes,Yes,No,No,No,No,0
+7,5-17,Female,No,Rivers,No,0,Yes,No,No,No,No,Yes,0
+29,18-45,Female,Yes,Cross River,No,0,No,No,No,Yes,No,No,0
+56,46-64,Female,No,Kano North,Yes,0,Yes,No,No,No,No,Yes,0
+85,65+,Female,No,FCT,No,0,Yes,No,No,Yes,No,No,0
+16,5-17,Male,No,Cross River,No,0,No,Yes,No,No,No,No,0
+36,18-45,Female,No,Cross River,Yes,2,Yes,Yes,No,Yes,No,No,1
+65,65+,Male,No,Jos,Yes,1,No,Yes,No,No,Yes,No,0
+58,46-64,Female,No,Delta,Yes,0,Yes,Yes,No,No,Yes,No,1
+18,18-45,Male,No,Rivers,No,0,No,No,No,No,No,No,0
+34,18-45,Female,No,Cross River,Yes,2,Yes,No,No,No,Yes,Yes,1
+39,18-45,Female,No,FCT,No,1,Yes,Yes,No,No,No,No,0
+30,18-45,Female,No,Rivers,Yes,1,Yes,Yes,Yes,Yes,No,Yes,1
+13,5-17,Male,No,FCT,Yes,0,Yes,Yes,No,No,No,No,1
+27,18-45,Female,Yes,FCT,No,0,No,No,No,No,No,No,0
+43,18-45,Male,No,Kano,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+14,5-17,Male,No,Jos,No,0,No,No,No,No,No,No,0
+15,5-17,Female,No,Niger,Yes,0,Yes,No,No,Yes,No,Yes,1
+37,18-45,Female,No,Cross River,No,0,No,Yes,No,No,No,No,0
+18,18-45,Male,No,Cross River,Yes,3,Yes,No,No,Yes,Yes,Yes,1
+13,5-17,Female,No,Rivers,Yes,1,No,Yes,No,No,No,Yes,0
+17,5-17,Female,No,Lagos,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+29,18-45,Female,No,Jos,No,0,No,No,No,No,No,No,0
+12,5-17,Male,No,Benue,Yes,1,Yes,No,No,No,No,No,0
+7,5-17,Female,No,Enugu,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+26,18-45,Male,No,Benue,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+84,65+,Male,No,Enugu,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+39,18-45,Female,No,Lagos,Yes,2,Yes,Yes,No,Yes,No,Yes,1
+23,18-45,Male,No,Kano,No,0,No,No,No,Yes,No,No,0
+19,18-45,Male,No,FCT,No,0,No,No,No,No,No,No,0
+45,46-64,Female,No,Cross River,Yes,1,Yes,No,Yes,Yes,No,No,1
+52,46-64,Female,No,Jos,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+4,Under 5,Male,No,Kano,Yes,1,Yes,No,Yes,Yes,No,No,1
+43,18-45,Female,Yes,FCT,No,0,Yes,Yes,No,Yes,No,No,0
+67,65+,Female,No,Delta,Yes,1,Yes,Yes,Yes,No,Yes,Yes,1
+29,18-45,Male,No,Lagos,Yes,0,Yes,No,No,No,Yes,No,1
+49,46-64,Female,No,Oyo,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+16,5-17,Female,No,Cross River,Yes,0,Yes,Yes,Yes,No,Yes,Yes,1
+44,18-45,Male,No,Benue,No,0,No,Yes,No,No,No,Yes,0
+20,18-45,Female,No,Plateau,No,0,No,No,No,No,No,No,0
+37,18-45,Male,No,Oyo,Yes,0,No,Yes,Yes,No,Yes,No,1
+11,5-17,Male,No,Rivers,No,0,No,No,No,No,No,No,0
+23,18-45,Female,No,Oyo,Yes,2,No,Yes,No,Yes,Yes,No,1
+43,18-45,Male,No,Oyo,Yes,0,No,Yes,Yes,Yes,No,No,1
+14,5-17,Male,No,Kaduna,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+16,5-17,Male,No,Plateau,Yes,2,No,Yes,Yes,Yes,No,Yes,1
+39,18-45,Male,No,FCT,Yes,3,Yes,Yes,Yes,Yes,Yes,Yes,1
+13,5-17,Female,No,Plateau,No,3,No,No,Yes,Yes,No,No,0
+9,5-17,Male,No,Jos,Yes,3,Yes,No,No,No,No,Yes,1
+25,18-45,Male,No,Kano,Yes,0,Yes,No,No,Yes,No,No,1
+56,46-64,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+12,5-17,Male,No,Benue,No,0,No,No,No,No,No,No,0
+15,5-17,Male,No,Rivers,Yes,5,Yes,Yes,No,Yes,No,No,1
+10,5-17,Male,No,Kaduna,Yes,5,Yes,Yes,No,Yes,No,Yes,1
+28,18-45,Female,No,Plateau,No,0,No,No,No,Yes,No,Yes,0
+25,18-45,Female,No,Kaduna,Yes,1,Yes,No,No,Yes,No,Yes,1
+53,46-64,Female,No,Cross River,Yes,2,No,Yes,Yes,Yes,No,No,1
+76,65+,Male,No,Rivers,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+53,46-64,Female,No,Cross River,Yes,4,Yes,Yes,Yes,No,Yes,Yes,1
+66,65+,Female,No,FCT,No,0,No,No,No,No,No,No,0
+44,18-45,Male,No,Delta,Yes,3,Yes,Yes,Yes,No,Yes,Yes,1
+41,18-45,Female,No,Rivers,No,1,No,No,Yes,No,No,No,0
+10,5-17,Male,No,Delta,Yes,0,Yes,No,No,Yes,No,Yes,1
+16,5-17,Female,Yes,Enugu,Yes,0,Yes,Yes,Yes,No,No,No,1
+12,5-17,Female,No,FCT,Yes,1,Yes,Yes,No,No,No,Yes,1
+7,5-17,Male,No,Kano North,No,0,No,No,No,No,No,No,0
+37,18-45,Male,No,Plateau,No,0,No,No,No,No,No,No,0
+12,5-17,Female,No,Cross River,No,0,No,No,Yes,No,No,No,0
+20,18-45,Female,No,Kano,Yes,2,No,No,No,Yes,Yes,No,1
+41,18-45,Male,No,Oyo,No,2,Yes,Yes,No,No,No,No,0
+2,Under 5,Male,No,Delta,No,0,No,No,No,No,No,No,0
+45,46-64,Male,No,Niger,Yes,3,Yes,No,Yes,No,Yes,No,1
+16,5-17,Male,No,Kaduna,Yes,2,No,No,Yes,Yes,No,No,1
+16,5-17,Female,No,Plateau,No,0,Yes,No,No,No,Yes,No,0
+18,18-45,Male,No,Kano North,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+21,18-45,Male,No,Niger,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+17,5-17,Female,Yes,Rivers,Yes,4,No,Yes,Yes,No,No,No,1
+1,Under 5,Male,No,Kano North,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+27,18-45,Male,No,Benue,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+23,18-45,Male,No,Kano North,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+78,65+,Male,No,Niger,Yes,1,No,No,No,No,No,Yes,0
+36,18-45,Male,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+27,18-45,Male,No,Lagos,Yes,1,Yes,Yes,No,Yes,Yes,Yes,1
+18,18-45,Female,No,Enugu,Yes,4,Yes,Yes,Yes,Yes,Yes,Yes,1
+18,18-45,Female,No,Niger,Yes,8,Yes,Yes,No,Yes,No,No,1
+78,65+,Female,No,Oyo,Yes,2,Yes,Yes,Yes,Yes,Yes,Yes,1
+21,18-45,Male,No,Rivers,Yes,0,Yes,Yes,No,Yes,No,No,1
+32,18-45,Female,Yes,Kano North,No,0,No,Yes,No,No,No,No,0
+38,18-45,Female,No,Cross River,Yes,0,Yes,Yes,No,No,Yes,No,1
+3,Under 5,Female,No,Delta,Yes,2,No,Yes,Yes,Yes,No,No,1
+3,Under 5,Male,No,Cross River,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+11,5-17,Male,No,Enugu,Yes,6,Yes,Yes,No,Yes,No,Yes,1
+29,18-45,Female,Yes,Enugu,Yes,0,Yes,Yes,No,No,No,Yes,1
+30,18-45,Female,No,Benue,Yes,0,Yes,Yes,No,No,No,Yes,1
+32,18-45,Male,No,Plateau,No,0,No,No,No,No,No,Yes,0
+34,18-45,Male,No,Kano,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+33,18-45,Female,No,Rivers,No,0,No,No,No,No,No,No,0
+25,18-45,Female,No,FCT,No,0,No,Yes,No,No,No,No,0
+34,18-45,Male,No,Kaduna,No,0,No,No,No,No,No,Yes,0
+28,18-45,Male,No,Delta,Yes,0,Yes,Yes,No,No,No,Yes,1
+20,18-45,Female,No,Jos,Yes,1,Yes,No,No,Yes,No,No,0
+82,65+,Male,No,Enugu,Yes,4,No,No,No,No,Yes,Yes,1
+14,5-17,Male,No,Cross River,No,1,No,Yes,No,No,No,No,0
+43,18-45,Female,No,Kano North,Yes,7,No,Yes,Yes,Yes,Yes,No,1
+48,46-64,Male,No,Niger,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+38,18-45,Female,No,FCT,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+18,18-45,Female,No,Rivers,Yes,0,Yes,Yes,Yes,Yes,No,No,1
+22,18-45,Male,No,Plateau,No,0,No,No,Yes,No,No,No,0
+45,46-64,Female,No,Lagos,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+45,46-64,Female,No,Benue,Yes,1,No,No,No,No,Yes,Yes,0
+50,46-64,Female,No,Delta,Yes,0,Yes,No,No,Yes,No,No,1
+19,18-45,Female,No,Delta,No,0,No,No,No,No,No,No,0
+10,5-17,Male,No,Rivers,No,0,Yes,No,No,Yes,No,No,0
+22,18-45,Female,No,Plateau,No,0,No,Yes,No,No,No,Yes,0
+43,18-45,Female,Yes,Kaduna,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+27,18-45,Male,No,FCT,No,0,Yes,Yes,No,No,No,No,0
+10,5-17,Female,No,Kano North,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+16,5-17,Male,No,Kaduna,Yes,3,No,No,No,Yes,Yes,No,1
+35,18-45,Female,No,Niger,No,0,No,Yes,No,Yes,No,No,0
+37,18-45,Female,Yes,FCT,No,0,No,No,No,No,No,No,0
+45,46-64,Female,No,FCT,No,1,No,No,No,No,No,No,0
+23,18-45,Male,No,Cross River,No,0,No,No,No,No,No,No,0
+16,5-17,Female,No,Kano North,No,1,No,No,No,No,No,No,0
+17,5-17,Female,No,Plateau,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+39,18-45,Female,No,Kaduna,No,5,No,Yes,No,Yes,No,No,0
+18,18-45,Female,No,Plateau,No,0,Yes,Yes,No,No,No,No,0
+69,65+,Male,No,Kano North,No,1,No,No,No,No,No,No,0
+51,46-64,Male,No,Lagos,Yes,0,Yes,Yes,No,No,No,No,1
+27,18-45,Female,No,Kano,Yes,3,Yes,No,Yes,Yes,Yes,Yes,1
+23,18-45,Male,No,Kano North,No,1,Yes,No,No,No,No,No,0
+15,5-17,Female,No,Cross River,Yes,5,Yes,Yes,No,No,Yes,No,1
+45,46-64,Male,No,Benue,No,0,No,No,No,No,No,No,0
+34,18-45,Male,No,Cross River,Yes,6,No,No,Yes,Yes,Yes,Yes,1
+34,18-45,Male,No,FCT,No,1,No,No,No,No,No,No,0
+54,46-64,Female,No,Plateau,No,1,No,Yes,Yes,Yes,No,No,0
+23,18-45,Female,No,Plateau,No,1,No,No,No,No,No,No,0
+17,5-17,Female,No,Enugu,Yes,2,Yes,Yes,No,No,No,Yes,1
+47,46-64,Male,No,Delta,No,0,No,No,No,Yes,No,No,0
+15,5-17,Male,No,Enugu,No,0,No,No,No,No,No,No,0
+4,Under 5,Male,No,Kaduna,Yes,5,Yes,Yes,No,No,Yes,No,1
+24,18-45,Female,No,Lagos,No,2,No,No,No,No,No,No,0
+44,18-45,Male,No,Jos,Yes,0,Yes,No,No,Yes,Yes,No,1
+24,18-45,Male,No,Delta,Yes,1,No,No,Yes,No,No,No,0
+24,18-45,Female,No,Niger,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+10,5-17,Female,No,Delta,Yes,3,Yes,Yes,Yes,Yes,No,Yes,1
+20,18-45,Male,No,Kaduna,Yes,0,No,No,Yes,No,Yes,No,1
+8,5-17,Male,No,Cross River,Yes,1,Yes,No,Yes,No,Yes,No,1
+26,18-45,Female,No,Oyo,No,1,No,Yes,No,No,No,No,0
+58,46-64,Female,No,Enugu,Yes,6,No,Yes,No,Yes,No,No,1
+85,65+,Female,No,Jos,No,0,No,Yes,No,No,Yes,No,0
+26,18-45,Female,No,Lagos,Yes,1,No,Yes,No,Yes,No,No,1
+3,Under 5,Male,No,Jos,No,1,No,Yes,No,Yes,No,No,0
+46,46-64,Male,No,Enugu,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+7,5-17,Female,No,Kano North,No,0,No,No,No,Yes,No,No,0
+15,5-17,Female,No,Kano,No,1,No,No,No,Yes,No,No,0
+12,5-17,Female,No,Niger,Yes,6,No,No,Yes,No,Yes,No,1
+6,5-17,Male,No,FCT,No,0,No,No,No,No,No,No,0
+13,5-17,Female,No,Rivers,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+20,18-45,Male,No,Oyo,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+39,18-45,Male,No,Plateau,Yes,4,Yes,Yes,No,Yes,Yes,No,1
+27,18-45,Male,No,Kaduna,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+18,18-45,Female,No,Kano,Yes,0,Yes,No,Yes,Yes,No,Yes,1
+46,46-64,Female,No,Kano,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+13,5-17,Female,No,Enugu,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+43,18-45,Male,No,Enugu,Yes,4,Yes,Yes,Yes,No,No,No,1
+35,18-45,Female,No,Cross River,No,2,No,No,No,No,No,No,0
+18,18-45,Female,Yes,Kano North,No,1,No,No,No,No,No,No,0
+54,46-64,Female,No,Rivers,Yes,2,Yes,Yes,No,Yes,No,No,1
+27,18-45,Female,Yes,Kaduna,Yes,1,Yes,No,No,Yes,Yes,Yes,1
+12,5-17,Male,No,Enugu,Yes,1,Yes,No,No,No,Yes,Yes,1
+12,5-17,Female,No,Enugu,Yes,0,Yes,No,Yes,Yes,Yes,Yes,1
+13,5-17,Female,No,Delta,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+27,18-45,Female,No,Niger,Yes,9,Yes,Yes,No,No,No,Yes,1
+14,5-17,Female,No,Niger,Yes,0,Yes,Yes,No,No,No,No,1
+44,18-45,Female,No,Kano North,No,0,No,No,No,Yes,No,No,0
+9,5-17,Female,No,Niger,Yes,3,No,Yes,No,Yes,Yes,No,1
+41,18-45,Female,No,Cross River,Yes,0,No,Yes,No,Yes,No,No,1
+13,5-17,Male,No,Benue,Yes,5,Yes,Yes,No,Yes,Yes,Yes,1
+72,65+,Male,No,Plateau,No,0,No,Yes,No,Yes,No,No,0
+33,18-45,Female,No,Kano,Yes,1,Yes,Yes,Yes,No,Yes,No,1
+3,Under 5,Female,No,Benue,Yes,0,Yes,Yes,Yes,Yes,Yes,No,1
+17,5-17,Female,Yes,Enugu,Yes,2,Yes,No,No,Yes,Yes,No,1
+44,18-45,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+30,18-45,Male,No,Cross River,Yes,2,Yes,Yes,No,No,No,No,1
+40,18-45,Female,No,Rivers,No,0,No,No,No,No,No,No,0
+82,65+,Female,No,Delta,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+16,5-17,Female,No,Lagos,Yes,5,Yes,Yes,No,No,No,Yes,1
+10,5-17,Female,No,Plateau,No,1,No,No,No,No,No,No,0
+24,18-45,Female,Yes,Jos,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+11,5-17,Male,No,Lagos,Yes,4,Yes,Yes,Yes,Yes,Yes,Yes,1
+41,18-45,Female,No,Rivers,Yes,3,Yes,Yes,Yes,Yes,Yes,Yes,1
+4,Under 5,Male,No,Kano,Yes,5,No,No,Yes,Yes,No,Yes,1
+14,5-17,Male,No,Rivers,Yes,0,Yes,Yes,No,No,Yes,Yes,1
+25,18-45,Female,No,FCT,No,0,No,Yes,No,No,No,No,0
+62,46-64,Male,No,Kaduna,Yes,2,No,Yes,Yes,Yes,Yes,Yes,1
+1,Under 5,Male,No,Niger,Yes,4,Yes,No,Yes,Yes,No,No,1
+43,18-45,Female,No,FCT,Yes,1,Yes,Yes,No,Yes,No,No,0
+17,5-17,Female,No,Kano,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+29,18-45,Female,No,Kano,Yes,2,Yes,Yes,No,No,No,No,0
+34,18-45,Female,Yes,Benue,Yes,8,Yes,Yes,No,Yes,Yes,Yes,1
+17,5-17,Male,No,Oyo,No,0,No,No,No,No,Yes,No,0
+6,5-17,Female,No,Enugu,Yes,1,No,Yes,No,No,Yes,Yes,1
+31,18-45,Male,No,Niger,No,0,No,No,No,No,No,No,0
+36,18-45,Female,No,Niger,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,1
+28,18-45,Male,No,Kano,Yes,2,Yes,No,No,Yes,No,Yes,1
+41,18-45,Male,No,Kano North,Yes,3,No,No,No,No,No,Yes,0
+13,5-17,Male,No,Rivers,Yes,0,No,Yes,Yes,Yes,Yes,Yes,1
+42,18-45,Female,No,Kano North,No,0,No,No,No,No,No,No,0
+21,18-45,Female,No,Kaduna,Yes,2,Yes,Yes,No,Yes,Yes,Yes,1
+44,18-45,Male,No,Plateau,Yes,1,Yes,Yes,Yes,Yes,No,No,1
+32,18-45,Female,No,Lagos,No,1,Yes,No,No,Yes,No,No,0
+6,5-17,Female,No,Delta,No,0,No,No,No,Yes,No,No,0
+28,18-45,Female,No,Kano North,No,0,No,No,No,No,No,Yes,0
+49,46-64,Female,No,Rivers,No,0,Yes,No,No,No,No,No,0
+16,5-17,Female,No,Jos,No,1,No,No,No,No,No,No,0
+38,18-45,Female,Yes,Delta,No,0,No,No,No,No,No,No,0
+57,46-64,Female,No,Kaduna,Yes,0,Yes,Yes,Yes,Yes,No,Yes,1
+24,18-45,Male,No,Oyo,Yes,2,Yes,Yes,No,Yes,Yes,No,1
+32,18-45,Female,No,Kano,Yes,0,Yes,Yes,Yes,Yes,Yes,Yes,1
+50,46-64,Male,No,Rivers,No,0,No,No,No,No,Yes,No,0
+71,65+,Male,No,FCT,No,0,Yes,Yes,No,No,Yes,No,0
+29,18-45,Female,No,Rivers,Yes,0,Yes,Yes,No,Yes,Yes,No,1
+9,5-17,Female,No,Kano North,No,1,No,Yes,No,No,No,Yes,0
+32,18-45,Female,Yes,Niger,Yes,2,Yes,Yes,Yes,No,Yes,No,1
+56,46-64,Female,No,Rivers,Yes,4,Yes,No,No,No,Yes,Yes,1
+43,18-45,Male,No,Enugu,Yes,0,Yes,Yes,No,Yes,Yes,Yes,1
+14,5-17,Male,No,Plateau,No,2,No,No,No,No,No,No,0
+21,18-45,Female,Yes,Jos,No,0,No,No,Yes,No,Yes,No,0
+42,18-45,Female,No,Jos,No,0,Yes,No,No,No,No,No,0
+33,18-45,Female,Yes,Rivers,Yes,1,No,Yes,No,Yes,Yes,Yes,1
+21,18-45,Male,No,Niger,Yes,5,No,Yes,No,Yes,No,No,1
+22,18-45,Male,No,Kano,Yes,1,Yes,No,Yes,Yes,No,No,1
+42,18-45,Female,No,Plateau,Yes,1,Yes,No,No,Yes,Yes,No,0
+80,65+,Female,No,Enugu,Yes,2,Yes,Yes,No,No,Yes,Yes,1
+9,5-17,Female,No,Kaduna,Yes,0,Yes,No,Yes,No,No,Yes,1
+48,46-64,Male,No,Plateau,No,1,No,No,No,No,No,No,0
+9,5-17,Male,No,Niger,Yes,1,Yes,Yes,No,Yes,Yes,No,1
+21,18-45,Male,No,Cross River,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+36,18-45,Female,Yes,Jos,No,1,No,No,No,No,No,No,0
+22,18-45,Male,No,Jos,No,0,No,No,No,Yes,No,No,0
+23,18-45,Male,No,Oyo,Yes,2,Yes,Yes,Yes,Yes,No,Yes,1
+7,5-17,Female,No,Plateau,No,1,No,No,No,No,No,No,0
+6,5-17,Male,No,Rivers,Yes,1,Yes,No,No,No,No,Yes,1
+30,18-45,Male,No,Cross River,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+14,5-17,Male,No,Enugu,Yes,1,Yes,Yes,No,Yes,No,Yes,1
+19,18-45,Male,No,Kaduna,No,2,No,No,No,No,No,No,0
+15,5-17,Male,No,Jos,No,3,No,Yes,No,Yes,No,No,0
+28,18-45,Female,No,Enugu,Yes,1,No,Yes,No,No,No,Yes,1
+4,Under 5,Female,No,Jos,No,0,No,No,No,Yes,No,No,0
+16,5-17,Male,No,Jos,No,0,No,No,No,No,No,No,0
+72,65+,Female,No,Lagos,Yes,0,Yes,No,No,Yes,Yes,Yes,1
+26,18-45,Male,No,FCT,No,0,No,Yes,No,Yes,No,No,0
+25,18-45,Female,No,Jos,No,0,No,No,No,No,No,No,0
+22,18-45,Male,No,FCT,No,2,Yes,No,No,No,No,No,0
+24,18-45,Female,No,Benue,Yes,0,Yes,Yes,No,Yes,No,Yes,1
+43,18-45,Female,No,Kano North,No,0,No,Yes,No,No,No,No,0
+57,46-64,Male,No,Niger,Yes,2,Yes,No,Yes,Yes,No,No,1
+52,46-64,Male,No,FCT,No,1,No,No,Yes,No,No,No,0
+33,18-45,Male,No,Plateau,Yes,0,Yes,Yes,Yes,No,Yes,No,1
+4,Under 5,Male,No,Kaduna,Yes,5,No,Yes,No,Yes,No,No,1
+12,5-17,Male,No,Kaduna,Yes,3,Yes,Yes,No,Yes,Yes,Yes,1
+18,18-45,Female,No,Oyo,Yes,1,Yes,No,No,Yes,No,No,1
